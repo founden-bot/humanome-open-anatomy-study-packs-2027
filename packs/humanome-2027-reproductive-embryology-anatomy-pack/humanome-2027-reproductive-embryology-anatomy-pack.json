@@ -1,0 +1,378 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-reproductive-embryology-anatomy-pack",
+  "title": "2027 Reproductive Anatomy, Ovarian/Uterine Cycles & Embryology Pack",
+  "subtitle": "Male and female pelvic anatomy, hormonal cycle timelines, gametogenesis, early embryology, and practice questions.",
+  "exam_focus": "College A&P II, Pre-Nursing, MCAT & OB/GYN Foundations",
+  "subjects": [
+    "Reproductive System",
+    "Ovarian Cycle",
+    "Embryology",
+    "Pelvic Anatomy",
+    "A&P II 2027"
+  ],
+  "columns": [
+    "Structure / Phase",
+    "Timing / Axis",
+    "Hormonal Control",
+    "High-Yield Exam Correlation"
+  ],
+  "records": [
+    {
+      "term": "Ovarian Cycle: Follicular vs Luteal Phase",
+      "col2": "Days 1-14 vs Days 15-28",
+      "col3": "Estrogen Dominant vs Progesterone Dominant",
+      "col4": "Mid-cycle estrogen peak triggers positive feedback LH surge -> ovulation ~24-36 hours later."
+    },
+    {
+      "term": "Uterine (Endometrial) Cycle",
+      "col2": "Menstrual / Proliferative / Secretory",
+      "col3": "Estrogen builds / Progesterone maintains",
+      "col4": "Corpus luteum degeneration drops progesterone, causing spiral artery vasospasm and menstruation."
+    },
+    {
+      "term": "Spermatogenesis vs Oogenesis",
+      "col2": "Gametogenesis",
+      "col3": "4 Sperm continuous vs 1 Ovum + Polar Bodies",
+      "col4": "Primary oocytes arrest in Prophase I until puberty; secondary oocytes arrest in Metaphase II until fertilization."
+    },
+    {
+      "term": "Sertoli vs Leydig Cells",
+      "col2": "Male Reproductive Axis",
+      "col3": "FSH -> Sertoli | LH -> Leydig",
+      "col4": "Sertoli cells form blood-testis barrier, secrete Inhibin B & ABP; Leydig cells secrete Testosterone."
+    },
+    {
+      "term": "Female Pelvic Ligaments",
+      "col2": "Gross Anatomy",
+      "col3": "Suspensory, Cardinal, Broad, Round",
+      "col4": "Suspensory ligament carries ovarian vessels; Cardinal ligament carries uterine artery ('water under bridge' ureter)."
+    },
+    {
+      "term": "Early Embryology Milestones",
+      "col2": "Weeks 1 to 3",
+      "col3": "Fertilization -> Blastocyst -> Gastrulation",
+      "col4": "Fertilization in ampulla of fallopian tube; Week 3 gastrulation forms Ectoderm, Mesoderm, Endoderm."
+    },
+    {
+      "term": "Placental Hormones (hCG, hPL, Progesterone)",
+      "col2": "Pregnancy Physiology",
+      "col3": "Syncytiotrophoblast",
+      "col4": "hCG maintains corpus luteum in first trimester; placenta takes over progesterone synthesis by week 8-10."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The male reproductive system",
+      "prompt": "In what order do sperm travel from where they are made to the outside?",
+      "options": [
+        "Epididymis, seminiferous tubules, urethra, ductus deferens, ejaculatory duct",
+        "Ductus deferens, epididymis, urethra, seminiferous tubules, ejaculatory duct",
+        "Seminiferous tubules, ductus deferens, epididymis, urethra, ejaculatory duct",
+        "Seminiferous tubules, epididymis, ductus deferens, ejaculatory duct, urethra"
+      ],
+      "answerIndex": 3,
+      "answerText": "Seminiferous tubules, epididymis, ductus deferens, ejaculatory duct, urethra",
+      "rationale": "Sperm made in the seminiferous tubules mature in the epididymis, travel up the ductus (vas) deferens, pass through the ejaculatory duct in the prostate and leave through the urethra."
+    },
+    {
+      "section": "The male reproductive system",
+      "prompt": "Why do the testes hang in the scrotum, outside the body cavity?",
+      "options": [
+        "To be near the bladder",
+        "Sperm develop best a few degrees below core body temperature",
+        "To make more testosterone",
+        "To protect them from injury"
+      ],
+      "answerIndex": 1,
+      "answerText": "Sperm develop best a few degrees below core body temperature",
+      "rationale": "Sperm production needs about 2 to 3 degrees Celsius below core temperature; muscles in the scrotum move the testes closer or farther to adjust it."
+    },
+    {
+      "section": "The male reproductive system",
+      "prompt": "Which glands add a fructose-rich fluid that makes up most of the volume of semen?",
+      "options": [
+        "Prostate",
+        "Bulbourethral glands",
+        "Seminal vesicles",
+        "Epididymis"
+      ],
+      "answerIndex": 2,
+      "answerText": "Seminal vesicles",
+      "rationale": "The seminal vesicles provide about 60% of the semen, with fructose to fuel the sperm; the prostate adds a milky fluid."
+    },
+    {
+      "section": "The male reproductive system",
+      "prompt": "Which gland surrounds the urethra just below the bladder in males?",
+      "options": [
+        "Seminal vesicle",
+        "Prostate",
+        "Bulbourethral gland",
+        "Testis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Prostate",
+      "rationale": "The prostate encircles the first part of the urethra; when it enlarges with age it can squeeze the urethra and slow urination."
+    },
+    {
+      "section": "The male reproductive system",
+      "prompt": "A vasectomy cuts the:",
+      "options": [
+        "Ductus deferens",
+        "Urethra",
+        "Epididymis",
+        "Seminal vesicles"
+      ],
+      "answerIndex": 0,
+      "answerText": "Ductus deferens",
+      "rationale": "Cutting each ductus (vas) deferens keeps sperm out of the semen; the testes go on making hormones."
+    },
+    {
+      "section": "The male reproductive system",
+      "prompt": "Which cells nourish developing sperm and form the blood-testis barrier?",
+      "options": [
+        "Interstitial (Leydig) cells",
+        "Spermatogonia",
+        "Sustentacular (Sertoli) cells",
+        "Granulosa cells"
+      ],
+      "answerIndex": 2,
+      "answerText": "Sustentacular (Sertoli) cells",
+      "rationale": "Sertoli cells surround the developing sperm, nourish them and form the barrier; Leydig cells between the tubules make testosterone."
+    },
+    {
+      "section": "The female reproductive system",
+      "prompt": "Where does a fertilized egg normally implant?",
+      "options": [
+        "In the endometrium of the uterus",
+        "In the uterine tube",
+        "In the ovary",
+        "In the cervix"
+      ],
+      "answerIndex": 0,
+      "answerText": "In the endometrium of the uterus",
+      "rationale": "The early embryo implants in the endometrium about a week after fertilization; implantation anywhere else is an ectopic pregnancy."
+    },
+    {
+      "section": "The female reproductive system",
+      "prompt": "Which layer of the uterine wall is shed during menstruation?",
+      "options": [
+        "The functional layer of the endometrium",
+        "The myometrium",
+        "The perimetrium",
+        "The basal layer of the endometrium"
+      ],
+      "answerIndex": 0,
+      "answerText": "The functional layer of the endometrium",
+      "rationale": "The functional layer builds up each cycle and is shed; the basal layer regrows it. The myometrium is the muscle that contracts in labor."
+    },
+    {
+      "section": "The female reproductive system",
+      "prompt": "The finger-like projections at the end of the uterine tube that sweep the ovulated egg inside are the:",
+      "options": [
+        "Villi",
+        "Rugae",
+        "Fimbriae",
+        "Microvilli"
+      ],
+      "answerIndex": 2,
+      "answerText": "Fimbriae",
+      "rationale": "The fimbriae at the open end of the tube brush over the ovary and draw the egg into the tube."
+    },
+    {
+      "section": "The female reproductive system",
+      "prompt": "The narrow lower part of the uterus, which opens into the vagina, is the:",
+      "options": [
+        "Fundus",
+        "Body of the uterus",
+        "Cervix",
+        "Infundibulum"
+      ],
+      "answerIndex": 2,
+      "answerText": "Cervix",
+      "rationale": "The cervix is the neck of the uterus; its mucus changes through the cycle, and it opens wide in labor."
+    },
+    {
+      "section": "The female reproductive system",
+      "prompt": "After ovulation, the emptied follicle becomes the ____, which secretes progesterone.",
+      "options": [
+        "corpus albicans",
+        "primary follicle",
+        "corpus luteum",
+        "antrum"
+      ],
+      "answerIndex": 2,
+      "answerText": "corpus luteum",
+      "rationale": "The ruptured follicle becomes the corpus luteum; without a pregnancy it breaks down into the corpus albicans after about 10 to 14 days."
+    },
+    {
+      "section": "Gametes and hormones",
+      "prompt": "Meiosis produces cells with:",
+      "options": [
+        "The same chromosome number (diploid)",
+        "Twice the chromosome number",
+        "No chromosomes",
+        "Half the chromosome number (haploid)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Half the chromosome number (haploid)",
+      "rationale": "Meiosis halves the chromosome number to 23 in human gametes, so fertilization restores 46."
+    },
+    {
+      "section": "Gametes and hormones",
+      "prompt": "Which pituitary hormone makes the ovarian follicles grow?",
+      "options": [
+        "Prolactin",
+        "Oxytocin",
+        "Thyroid-stimulating hormone",
+        "Follicle-stimulating hormone (FSH)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Follicle-stimulating hormone (FSH)",
+      "rationale": "FSH drives the growth of the follicles (and, in males, sperm production); a surge of LH then triggers ovulation."
+    },
+    {
+      "section": "Gametes and hormones",
+      "prompt": "In males, luteinizing hormone (LH) stimulates:",
+      "options": [
+        "The prostate to grow",
+        "The seminal vesicles to secrete",
+        "The epididymis to store sperm",
+        "The interstitial cells to make testosterone"
+      ],
+      "answerIndex": 3,
+      "answerText": "The interstitial cells to make testosterone",
+      "rationale": "In males LH acts on the interstitial (Leydig) cells of the testes, which make testosterone."
+    },
+    {
+      "section": "Gametes and hormones",
+      "prompt": "Oogenesis in one cycle usually produces:",
+      "options": [
+        "Four eggs",
+        "Millions of eggs",
+        "One mature egg and small polar bodies",
+        "Exactly two eggs"
+      ],
+      "answerIndex": 2,
+      "answerText": "One mature egg and small polar bodies",
+      "rationale": "The divisions of oogenesis are unequal: one large egg keeps most of the cytoplasm, and the small polar bodies break down."
+    },
+    {
+      "section": "Gametes and hormones",
+      "prompt": "What causes menopause?",
+      "options": [
+        "The pituitary stopping all hormone production",
+        "The uterus shrinking",
+        "Too much progesterone",
+        "The ovaries running out of follicles, so estrogen falls"
+      ],
+      "answerIndex": 3,
+      "answerText": "The ovaries running out of follicles, so estrogen falls",
+      "rationale": "As the follicles run out, estrogen and progesterone fall and the cycles stop; FSH and LH rise because negative feedback is lost."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "Which hormone, detected by pregnancy tests, keeps the corpus luteum alive in early pregnancy?",
+      "options": [
+        "Human chorionic gonadotropin (hCG)",
+        "Oxytocin",
+        "Prolactin",
+        "Follicle-stimulating hormone"
+      ],
+      "answerIndex": 0,
+      "answerText": "Human chorionic gonadotropin (hCG)",
+      "rationale": "The early embryo makes hCG, which keeps the corpus luteum making progesterone until the placenta can take over."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "Which organ exchanges gases, nutrients and wastes between the mother and the fetus?",
+      "options": [
+        "Amnion",
+        "Yolk sac",
+        "Umbilical cord alone",
+        "Placenta"
+      ],
+      "answerIndex": 3,
+      "answerText": "Placenta",
+      "rationale": "In the placenta the fetal and maternal blood come close without mixing; the umbilical vein carries oxygen-rich blood to the fetus."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "The fluid-filled sac that cushions the fetus is the:",
+      "options": [
+        "Chorion",
+        "Placenta",
+        "Amnion",
+        "Allantois"
+      ],
+      "answerIndex": 2,
+      "answerText": "Amnion",
+      "rationale": "The amnion holds the amniotic fluid, which cushions the fetus and keeps its temperature steady."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "For about how long after ovulation can an egg be fertilized?",
+      "options": [
+        "About 12 to 24 hours",
+        "About 2 weeks",
+        "About 5 days",
+        "About a month"
+      ],
+      "answerIndex": 0,
+      "answerText": "About 12 to 24 hours",
+      "rationale": "An egg can be fertilized for about 12 to 24 hours after ovulation, while sperm can survive in the female tract for several days."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "The period from fertilization to the end of the eighth week, when the organs form, is the:",
+      "options": [
+        "Fetal period",
+        "Neonatal period",
+        "Puberty",
+        "Embryonic period"
+      ],
+      "answerIndex": 3,
+      "answerText": "Embryonic period",
+      "rationale": "The embryo forms all its main organ systems in the first eight weeks; from the ninth week it is a fetus, and mostly grows."
+    },
+    {
+      "section": "Pregnancy and birth",
+      "prompt": "Which hormone makes milk flow (let-down) when a baby nurses?",
+      "options": [
+        "Prolactin",
+        "Estrogen",
+        "Progesterone",
+        "Oxytocin"
+      ],
+      "answerIndex": 3,
+      "answerText": "Oxytocin",
+      "rationale": "Suckling releases oxytocin from the posterior pituitary, which squeezes the milk out of the glands; prolactin is what makes the milk."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Interactive 3D Reproductive System Atlas",
+      "url": "https://humanome.co/female-reproductive-system?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-reproductive"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-reproductive"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Nursing Exam Study Plans (NurseLearn)",
+      "url": "https://humanome.co/go/nurselearn?surface=openweb_pack_repro"
+    },
+    {
+      "label": "Humanome Recommended Anatomy Books (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop?surface=openweb_pack_repro"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

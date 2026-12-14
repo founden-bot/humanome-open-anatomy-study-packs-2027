@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-abdominal-aorta-portal-caval-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-abdominal-aorta-portal-caval-pack",
+  "title": "2027 Abdominal Aorta Branches, Foregut/Midgut/Hindgut & Portal-Caval Pack",
+  "subtitle": "Celiac, SMA, IMA arterial territories, vertebral levels, retroperitoneal organs, and portal hypertension anastomoses.",
+  "exam_focus": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+  "subjects": [
+    "Abdominal Aorta",
+    "GI Vascular Supply",
+    "Portal Hypertension",
+    "USMLE Step 1",
+    "Spring 2027 A&P II"
+  ],
+  "columns": [
+    "Vessel / Anastomosis",
+    "Vertebral Level / Gut Region",
+    "Branches / Tributaries",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Celiac Trunk",
+      "col2": "T12 (Foregut: lower esophagus to mid-duodenum)",
+      "col3": "Left gastric, splenic, common hepatic arteries",
+      "col4": "Supplies liver, gallbladder, stomach, spleen, proximal duodenum, upper pancreas."
+    },
+    {
+      "term": "Superior Mesenteric Artery (SMA)",
+      "col2": "L1 (Midgut: distal duodenum to proximal 2/3 transverse colon)",
+      "col3": "Inferior pancreaticoduodenal, jejunal/ileal, ileocolic, right & middle colic",
+      "col4": "Nutcracker syndrome: SMA compresses left renal vein against aorta; SMA syndrome compresses 3rd duodenum."
+    },
+    {
+      "term": "Inferior Mesenteric Artery (IMA)",
+      "col2": "L3 (Hindgut: distal 1/3 transverse colon to upper rectum)",
+      "col3": "Left colic, sigmoid, superior rectal arteries",
+      "col4": "Splenic flexure (Griffith point) is the classic watershed ischemic zone between SMA and IMA."
+    },
+    {
+      "term": "Renal Arteries",
+      "col2": "L1-L2 (Paired lateral branches)",
+      "col3": "Right renal artery longer (passes behind IVC); left renal vein longer",
+      "col4": "Left gonadal vein drains into left renal vein (90 deg) -> left varicocele far more common."
+    },
+    {
+      "term": "Aortic Bifurcation",
+      "col2": "L4 (Level of iliac crests)",
+      "col3": "Splits into left & right common iliac arteries",
+      "col4": "IVC forms just below at L5 by union of common iliac veins."
+    },
+    {
+      "term": "Esophageal Portal-Caval Shunt",
+      "col2": "Distal esophagus",
+      "col3": "Left gastric vein (portal) <-> Esophageal veins to azygos (caval)",
+      "col4": "Portal hypertension -> esophageal varices (life-threatening hematemesis)."
+    },
+    {
+      "term": "Umbilical Portal-Caval Shunt",
+      "col2": "Anterior abdominal wall",
+      "col3": "Paraumbilical veins (portal) <-> Superficial epigastric veins (caval)",
+      "col4": "Portal hypertension -> Caput medusae radiating around umbilicus."
+    },
+    {
+      "term": "Rectal Portal-Caval Shunt",
+      "col2": "Anal canal (pectinate line)",
+      "col3": "Superior rectal vein (portal) <-> Middle/inferior rectal veins (caval)",
+      "col4": "Above pectinate line = internal hemorrhoids (painless, visceral); below = external (painful, somatic)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "Which colonic landmark is the classic watershed ischemia zone between the SMA and IMA?",
+      "options": [
+        "Cecum",
+        "Hepatic flexure",
+        "Splenic flexure",
+        "Ascending colon"
+      ],
+      "answerIndex": 2,
+      "answerText": "Splenic flexure",
+      "rationale": "The splenic flexure sits at the distal boundary of the middle colic (SMA) and left colic (IMA) arteries."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "A patient with cirrhosis develops painless upper GI bleeding from esophageal varices. Which portal vein tributary directly feeds these varices?",
+      "options": [
+        "Splenic vein only",
+        "Left gastric vein",
+        "Inferior mesenteric vein",
+        "Right renal vein"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left gastric vein",
+      "rationale": "The left gastric vein (portal) anastomoses with esophageal veins draining into the azygos system (systemic)."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "Why do varicoceles occur predominantly on the LEFT side?",
+      "options": [
+        "Left testicular artery is blocked by aorta",
+        "Left gonadal vein enters the left renal vein at a 90-degree angle",
+        "Right gonadal vein drains into the portal vein",
+        "Left inguinal canal is narrower"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left gonadal vein enters the left renal vein at a 90-degree angle",
+      "rationale": "The left gonadal vein drains at a right angle into the left renal vein (which also passes between SMA and aorta), raising venous pressure."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "At which vertebral level does the abdominal aorta give off the celiac trunk?",
+      "options": [
+        "T10",
+        "T12",
+        "L2",
+        "L4"
+      ],
+      "answerIndex": 1,
+      "answerText": "T12",
+      "rationale": "Celiac = T12, SMA = L1, Renal = L1-L2, IMA = L3, Aortic bifurcation = L4."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "Compression of the third part of the duodenum between the abdominal aorta and which artery causes SMA syndrome?",
+      "options": [
+        "Celiac trunk",
+        "Superior mesenteric artery",
+        "Inferior mesenteric artery",
+        "Splenic artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "Superior mesenteric artery",
+      "rationale": "Rapid weight loss shrinks the mesenteric fat pad, pinching the 3rd duodenum and left renal vein between SMA and aorta."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, MCAT B/B",
+      "prompt": "Internal hemorrhoids occur above the pectinate line and are typically painless because they receive:",
+      "options": [
+        "Somatic pudendal innervation",
+        "Visceral autonomic innervation",
+        "Femoral nerve branches",
+        "Sciatic nerve branches"
+      ],
+      "answerIndex": 1,
+      "answerText": "Visceral autonomic innervation",
+      "rationale": "Above the pectinate line is endoderm-derived with visceral innervation (insensitive to sharp pain); below is ectoderm with somatic pudendal fibers."
+    }
+  ]
+}

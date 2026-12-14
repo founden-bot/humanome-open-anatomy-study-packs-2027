@@ -1,0 +1,158 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-mcat-immunology-innate-adaptive-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-mcat-immunology-innate-adaptive-pack",
+  "title": "2027 MCAT & USMLE Immunology: Innate, Adaptive, MHC & Hypersensitivity Pack",
+  "subtitle": "MHC I vs MHC II, B/T cell maturation, antibody classes (GAMED), and Type I-IV hypersensitivity mechanisms.",
+  "exam_focus": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+  "subjects": [
+    "Immunology",
+    "MHC Pathways",
+    "Antibodies",
+    "Hypersensitivity",
+    "MCAT B/B",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Immune Component",
+    "Cellular Location / Marker",
+    "Core Mechanism",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "MHC Class I",
+      "col2": "ALL nucleated cells (+ platelets; NOT mature RBCs)",
+      "col3": "Presents endogenous/viral peptides to CD8+ Cytotoxic T cells",
+      "col4": "Rule of 8: MHC I x CD8 = 8; viruses downregulating MHC I trigger NK cell killing."
+    },
+    {
+      "term": "MHC Class II",
+      "col2": "Professional APCs ONLY (Macrophages, Dendritic cells, B cells)",
+      "col3": "Presents exogenous phagocytosed peptides to CD4+ Helper T cells",
+      "col4": "Rule of 8: MHC II x CD4 = 8; dendritic cells are the strongest naive T-cell activators."
+    },
+    {
+      "term": "IgG Antibody",
+      "col2": "Most abundant serum Ig (~75-80%); monomer",
+      "col3": "Opsonization, complement fixation, ONLY Ig that crosses placenta",
+      "col4": "Dominates secondary (anamnestic) immune response."
+    },
+    {
+      "term": "IgM Antibody",
+      "col2": "Pentamer in serum; monomer on naive B-cell surface",
+      "col3": "First antibody produced in acute primary infection; strongest complement fixer",
+      "col4": "Does NOT cross placenta; newborn IgM proves congenital in-utero infection."
+    },
+    {
+      "term": "IgA Antibody",
+      "col2": "Dimer with secretory component in mucosal secretions",
+      "col3": "Protects GI, respiratory, GU mucosa & breast milk",
+      "col4": "Selective IgA deficiency -> recurrent sinopulmonary/Giardia infections & transfusion anaphylaxis."
+    },
+    {
+      "term": "IgE Antibody",
+      "col2": "Binds Fc receptors on mast cells & basophils",
+      "col3": "Mediates Type I anaphylaxis and anti-parasite (helminth) defense",
+      "col4": "Cross-linking of surface IgE triggers immediate histamine degranulation."
+    },
+    {
+      "term": "Type I, II, III Hypersensitivity",
+      "col2": "Antibody-mediated: I (IgE), II (IgG/IgM cytotoxic), III (Immune complexes)",
+      "col3": "I: Anaphylaxis/asthma; II: Transfusion/Graves/MG; III: SLE/PSGN",
+      "col4": "Type III serum sickness & Arthus reaction activate complement via deposited antigen-antibody complexes."
+    },
+    {
+      "term": "Type IV Hypersensitivity",
+      "col2": "T-CELL mediated (ZERO antibodies involved!)",
+      "col3": "Delayed (48-72 hr): CD4+ Th1 cytokines or CD8+ cytotoxicity",
+      "col4": "PPD/Mantoux TB skin test, poison ivy contact dermatitis, Guillain-Barre, Type 1 DM."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which class of MHC molecule is expressed on ALL nucleated human cells and presents intracellular viral antigens to CD8+ T cells?",
+      "options": [
+        "MHC Class I",
+        "MHC Class II",
+        "CD4",
+        "IgM"
+      ],
+      "answerIndex": 0,
+      "answerText": "MHC Class I",
+      "rationale": "MHC Class I (on all nucleated cells) presents endogenous peptides to CD8+ cytotoxic T lymphocytes (1 x 8 = 8)."
+    },
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which immunoglobulin is the ONLY class able to cross the human placenta to confer passive immunity to the fetus?",
+      "options": [
+        "IgA",
+        "IgM",
+        "IgG",
+        "IgE"
+      ],
+      "answerIndex": 2,
+      "answerText": "IgG",
+      "rationale": "IgG crosses the placenta via FcRn receptors; elevated newborn IgM indicates fetal synthesis from congenital infection."
+    },
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "A poison ivy rash develops 48 hours after hiking. Which immune mechanism mediates this reaction?",
+      "options": [
+        "Type I (IgE mast cell)",
+        "Type II (cytotoxic antibody)",
+        "Type III (immune complex)",
+        "Type IV (T-cell mediated delayed hypersensitivity)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Type IV (T-cell mediated delayed hypersensitivity)",
+      "rationale": "Contact dermatitis (urushiol/nickel) and the PPD skin test are classic Type IV T-cell reactions with zero antibody involvement."
+    },
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which cell type destroys virus-infected or tumor cells specifically when they DOWNREGULATE MHC Class I expression?",
+      "options": [
+        "CD4+ T helper cell",
+        "Natural Killer (NK) cell",
+        "Plasma cell",
+        "Eosinophil"
+      ],
+      "answerIndex": 1,
+      "answerText": "Natural Killer (NK) cell",
+      "rationale": "MHC I normally inhibits NK cells; missing-self (low MHC I) activates NK perforin/granzyme killing."
+    },
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which antibody class exists as a secretory dimer protecting intestinal and respiratory mucosal surfaces?",
+      "options": [
+        "IgG",
+        "IgA",
+        "IgD",
+        "IgE"
+      ],
+      "answerIndex": 1,
+      "answerText": "IgA",
+      "rationale": "Secretory IgA dimers prevent pathogen adherence across mucosal epithelia and are abundant in colostrum."
+    },
+    {
+      "section": "2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Positive and negative selection of developing T lymphocytes occurs in which primary lymphoid organ?",
+      "options": [
+        "Bone marrow",
+        "Thymus",
+        "Spleen",
+        "Peyer patches"
+      ],
+      "answerIndex": 1,
+      "answerText": "Thymus",
+      "rationale": "B cells mature in bone marrow; T cells undergo positive (cortex) and negative (medulla) selection in the thymus."
+    }
+  ]
+}

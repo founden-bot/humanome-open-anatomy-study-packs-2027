@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-spring-ap1-ap2-histology-microscopy-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-1-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-spring-ap1-ap2-histology-microscopy-pack",
+  "title": "2027 Spring A&P I & II Organ & Epithelial Histology Bell-Ringer Pack",
+  "subtitle": "Real microscopy identification keys for epithelia, connective tissue, muscle, bone, kidney, GI, and lymphoid slides.",
+  "exam_focus": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+  "subjects": [
+    "Histology",
+    "Microscopy Slides",
+    "Epithelial Tissue",
+    "Organ Histology",
+    "Spring 2027 A&P"
+  ],
+  "columns": [
+    "Histology Slide",
+    "Defining Visual Cue Under Microscope",
+    "Primary Anatomical Location",
+    "Common Practical Look-Alike Trap"
+  ],
+  "records": [
+    {
+      "term": "Simple Squamous Epithelium",
+      "col2": "Single layer of flat tile-like cells with flattened nuclei",
+      "col3": "Alveoli, Bowman capsule, vascular endothelium",
+      "col4": "Do not confuse with smooth muscle (spindle cells in thick bundles)."
+    },
+    {
+      "term": "Pseudostratified Ciliated Columnar",
+      "col2": "All cells touch basement membrane; staggered nuclei + apical cilia + goblet cells",
+      "col3": "Trachea and primary bronchi",
+      "col4": "Looks stratified at low power, but cilia + goblet cells confirm respiratory pseudostratified."
+    },
+    {
+      "term": "Transitional Epithelium (Urothelium)",
+      "col2": "Dome-shaped (umbrella) apical cells, sometimes binucleate",
+      "col3": "Renal calyces, ureters, urinary bladder",
+      "col4": "Distinguished from stratified squamous by rounded dome surface cells (never flat/keratinized)."
+    },
+    {
+      "term": "Hyaline Cartilage",
+      "col2": "Glassy smooth matrix with chondrocytes in lacunae (often pairs)",
+      "col3": "Tracheal rings, articular cartilage, costal cartilage",
+      "col4": "Elastic cartilage shows dark branching elastic fibers; fibrocartilage shows thick parallel collagen."
+    },
+    {
+      "term": "Compact Bone (Osteons)",
+      "col2": "Concentric lamellae around central Haversian canal + lacunae/canaliculi",
+      "col3": "Diaphysis of long bones (femur, humerus)",
+      "col4": "Unmistakable tree-ring target appearance under ground-bone microscopy."
+    },
+    {
+      "term": "Skeletal vs Cardiac vs Smooth Muscle",
+      "col2": "Skeletal: multinucleated peripheral, striated | Cardiac: branched, central nucleus, intercalated discs",
+      "col3": "Smooth: fusiform spindle cells, single central nucleus, NO striations",
+      "col4": "Intercalated discs are the single definitive cue for cardiac muscle."
+    },
+    {
+      "term": "Renal Cortex vs Medulla",
+      "col2": "Cortex: round glomeruli + convoluted tubules | Medulla: straight collecting ducts & loops",
+      "col3": "Kidney parenchymal zones",
+      "col4": "PCT has fuzzy brush border (narrow lumen); DCT has clean clear lumen."
+    },
+    {
+      "term": "Small Intestine vs Colon",
+      "col2": "Small intestine: finger-like villi + Brunner glands (duodenum) or Peyer patches (ileum)",
+      "col3": "Colon: NO villi, deep straight crypts packed with goblet cells",
+      "col4": "Presence of villi immediately rules out large intestine (colon)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "Under 400x light microscopy, a slide shows branching striated muscle fibers with single central nuclei and dark step-like transverse lines. What tissue is this?",
+      "options": [
+        "Skeletal muscle",
+        "Cardiac muscle",
+        "Smooth muscle",
+        "Dense regular connective tissue"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cardiac muscle",
+      "rationale": "Branching striated fibers joined by intercalated discs are unique to cardiac muscle."
+    },
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "Which epithelial tissue lines the urinary bladder and features rounded dome-shaped apical umbrella cells?",
+      "options": [
+        "Stratified squamous",
+        "Pseudostratified columnar",
+        "Transitional epithelium",
+        "Simple cuboidal"
+      ],
+      "answerIndex": 2,
+      "answerText": "Transitional epithelium",
+      "rationale": "Transitional epithelium (urothelium) stretches as the bladder fills and displays rounded dome cells when relaxed."
+    },
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "How do you distinguish a slide of the colon from the small intestine at low magnification?",
+      "options": [
+        "Colon has tall villi; small intestine lacks villi",
+        "Small intestine has mucosal villi; colon has NO villi and abundant goblet-cell crypts",
+        "Colon has Brunner glands",
+        "Small intestine lacks smooth muscle"
+      ],
+      "answerIndex": 1,
+      "answerText": "Small intestine has mucosal villi; colon has NO villi and abundant goblet-cell crypts",
+      "rationale": "Villi are present throughout the small intestine (duodenum, jejunum, ileum) and absent in the colon."
+    },
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "Which cartilage type displays a smooth, glassy, homogeneous basophilic matrix supporting the tracheal rings?",
+      "options": [
+        "Fibrocartilage",
+        "Elastic cartilage",
+        "Hyaline cartilage",
+        "Dense irregular connective tissue"
+      ],
+      "answerIndex": 2,
+      "answerText": "Hyaline cartilage",
+      "rationale": "Hyaline cartilage has fine Type II collagen invisible under standard H&E, giving a glassy matrix."
+    },
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "Which histological landmark distinguishes a proximal convoluted tubule (PCT) from a distal convoluted tubule (DCT) in the renal cortex?",
+      "options": [
+        "PCT has a prominent apical brush border (microvilli) and narrower lumen",
+        "DCT has taller microvilli",
+        "PCT contains glomeruli inside its lumen",
+        "DCT has ciliated cells"
+      ],
+      "answerIndex": 0,
+      "answerText": "PCT has a prominent apical brush border (microvilli) and narrower lumen",
+      "rationale": "PCT cells carry dense microvilli for maximal reabsorption, creating a fuzzy apical border."
+    },
+    {
+      "section": "Spring 2027 A&P I & II Lab Practicals, Medical Histology",
+      "prompt": "Concentric rings of calcified matrix surrounding a central Haversian canal identify which tissue?",
+      "options": [
+        "Spongy bone",
+        "Compact bone (osteon)",
+        "Hyaline cartilage",
+        "Peripheral nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Compact bone (osteon)",
+      "rationale": "Osteons (Haversian systems) are the cylindrical functional units of compact bone."
+    }
+  ]
+}

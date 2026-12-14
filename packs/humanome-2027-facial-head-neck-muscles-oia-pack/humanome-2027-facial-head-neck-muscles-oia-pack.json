@@ -1,0 +1,156 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-facial-head-neck-muscles-oia-pack",
+  "quiz_url": "https://humanome.co/?quiz=muscles-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-facial-head-neck-muscles-oia-pack",
+  "title": "2027 Facial Expression, Mastication & Neck Muscles OIA Pack",
+  "subtitle": "CN VII facial expression vs CN V3 mastication muscles, SCM/scalenes, and suprahyoid/infrahyoid practical tables.",
+  "exam_focus": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+  "subjects": [
+    "Facial Muscles",
+    "Muscles of Mastication",
+    "Head & Neck OIA",
+    "Spring 2027 A&P I"
+  ],
+  "columns": [
+    "Muscle",
+    "Origin & Insertion",
+    "Primary Action",
+    "Innervation & Clinical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Temporalis",
+      "col2": "Temporal fossa -> Coronoid process of mandible",
+      "col3": "Elevates & retracts mandible",
+      "col4": "CN V3 (mandibular); anterior fibers elevate, posterior fibers retract."
+    },
+    {
+      "term": "Masseter",
+      "col2": "Zygomatic arch -> Lateral angle/ramus of mandible",
+      "col3": "Elevates mandible (strongest bite force)",
+      "col4": "CN V3; palpable at jaw angle when clenching teeth."
+    },
+    {
+      "term": "Lateral Pterygoid",
+      "col2": "Sphenoid -> Mandibular neck & TMJ disc",
+      "col3": "ONLY mastication muscle that OPENS (depresses) & protrudes jaw",
+      "col4": "CN V3; unilateral CN V3 lesion deviates jaw TOWARD lesion side."
+    },
+    {
+      "term": "Medial Pterygoid",
+      "col2": "Medial lateral pterygoid plate -> Medial angle of mandible",
+      "col3": "Elevates & protrudes mandible (synergist with masseter)",
+      "col4": "CN V3; forms muscular sling around mandibular angle with masseter."
+    },
+    {
+      "term": "Orbicularis Oculi",
+      "col2": "Medial orbital margin -> Skin around eyelid",
+      "col3": "Closes eyelids forcefully & gently",
+      "col4": "CN VII; Bell palsy -> inability to close eye (risk of corneal ulceration)."
+    },
+    {
+      "term": "Buccinator",
+      "col2": "Alveolar processes of maxilla/mandible -> Orbicularis oris",
+      "col3": "Compresses cheek against teeth while chewing/blowing",
+      "col4": "CN VII (NOT V3!); pierced by Stensen (parotid) duct."
+    },
+    {
+      "term": "Sternocleidomastoid (SCM)",
+      "col2": "Manubrium & medial clavicle -> Mastoid process",
+      "col3": "Unilateral: tilts ipsi, rotates CONTRA; Bilateral: flexes neck",
+      "col4": "CN XI (Spinal accessory); divides neck into anterior & posterior triangles."
+    },
+    {
+      "term": "Anterior Scalene",
+      "col2": "C3-C6 transverse processes -> 1st rib (scalene tubercle)",
+      "col3": "Elevates 1st rib & flexes neck",
+      "col4": "Phrenic nerve runs ANTERIOR to it; brachial plexus & subclavian artery pass POSTERIOR."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "Which muscle of mastication is the ONLY one that depresses (opens) the mandible?",
+      "options": [
+        "Masseter",
+        "Temporalis",
+        "Lateral pterygoid",
+        "Medial pterygoid"
+      ],
+      "answerIndex": 2,
+      "answerText": "Lateral pterygoid",
+      "rationale": "Lateral pterygoid protrudes and depresses the mandible; the other three elevate it."
+    },
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "Which cranial nerve innervates the buccinator muscle?",
+      "options": [
+        "CN V2",
+        "CN V3",
+        "CN VII (Facial)",
+        "CN XII"
+      ],
+      "answerIndex": 2,
+      "answerText": "CN VII (Facial)",
+      "rationale": "Though it assists chewing by keeping food between teeth, buccinator is a facial expression muscle supplied by CN VII."
+    },
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "When the right sternocleidomastoid contracts alone, which way does the chin rotate?",
+      "options": [
+        "To the right",
+        "To the left (contralateral)",
+        "Straight down",
+        "Straight back"
+      ],
+      "answerIndex": 1,
+      "answerText": "To the left (contralateral)",
+      "rationale": "Unilateral SCM contraction laterally flexes ipsilaterally and rotates the chin contralaterally."
+    },
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "Which nerve runs directly across the anterior surface of the anterior scalene muscle?",
+      "options": [
+        "Vagus nerve",
+        "Phrenic nerve",
+        "Brachial plexus",
+        "Recurrent laryngeal nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Phrenic nerve",
+      "rationale": "Phrenic nerve descends on the anterior scalene; subclavian artery and brachial plexus emerge between anterior and middle scalenes."
+    },
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "Which duct pierces the buccinator muscle opposite the upper second molar?",
+      "options": [
+        "Submandibular (Wharton) duct",
+        "Parotid (Stensen) duct",
+        "Nasolacrimal duct",
+        "Thoracic duct"
+      ],
+      "answerIndex": 1,
+      "answerText": "Parotid (Stensen) duct",
+      "rationale": "Stensen duct pierces buccinator to empty into the oral vestibule opposite the maxillary 2nd molar."
+    },
+    {
+      "section": "Spring 2027 A&P I, Dental INBDE, USMLE Step 1",
+      "prompt": "In Bell palsy (peripheral CN VII paralysis), which eye complication is the most urgent risk?",
+      "options": [
+        "Ptosis",
+        "Corneal drying/ulceration from inability to close eyelid (orbicularis oculi)",
+        "Loss of pupillary light reflex",
+        "Bitemporal hemianopia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Corneal drying/ulceration from inability to close eyelid (orbicularis oculi)",
+      "rationale": "Orbicularis oculi (CN VII) closes the eye; levator palpebrae superioris (CN III) opens it."
+    }
+  ]
+}

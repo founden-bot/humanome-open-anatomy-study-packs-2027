@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-usmle-head-neck-triangles-lymphatics-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-usmle-head-neck-triangles-lymphatics-pack",
+  "title": "2027 USMLE Step 1 Head & Neck Triangles, Larynx & Lymph Drainage Pack",
+  "subtitle": "Anterior and posterior neck triangles, laryngeal muscles/nerves, carotid sheath, and cervical lymph node drainage.",
+  "exam_focus": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+  "subjects": [
+    "Head & Neck Anatomy",
+    "Neck Triangles",
+    "Larynx",
+    "USMLE Step 1",
+    "Dental INBDE"
+  ],
+  "columns": [
+    "Region / Structure",
+    "Boundaries / Contents",
+    "Innervation / Supply",
+    "Clinical & Surgical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Carotid Sheath",
+      "col2": "Internal jugular vein (lat), Common/internal carotid artery (med), Vagus nerve (post)",
+      "col3": "Ansa cervicalis embedded in anterior wall",
+      "col4": "IJV central line placed lateral to carotid artery pulsation."
+    },
+    {
+      "term": "Posterior Triangle of Neck",
+      "col2": "SCM (ant), Trapezius (post), Clavicle (inf)",
+      "col3": "Spinal accessory nerve (CN XI), brachial plexus trunks, external jugular vein",
+      "col4": "Superficial biopsy in posterior triangle risks CN XI -> shoulder droop & weak abduction >90 deg."
+    },
+    {
+      "term": "Carotid Triangle",
+      "col2": "SCM, superior belly of omohyoid, posterior digastric",
+      "col3": "Carotid bifurcation, hypoglossal nerve (CN XII), CN X",
+      "col4": "Carotid sinus (CN IX) = baroreceptor; Carotid body (CN IX) = chemoreceptor."
+    },
+    {
+      "term": "Intrinsic Laryngeal Muscles",
+      "col2": "ALL supplied by Recurrent Laryngeal Nerve EXCEPT Cricothyroid",
+      "col3": "Cricothyroid = External branch of Superior Laryngeal Nerve (CN X)",
+      "col4": "Posterior cricoarytenoid is the ONLY vocal cord abductor (opens glottis for breathing)."
+    },
+    {
+      "term": "Cricothyrotomy Landmark",
+      "col2": "Cricothyroid membrane between thyroid & cricoid cartilages",
+      "col3": "Midline avascular entry below vocal cords",
+      "col4": "Emergency surgical airway; avoids thyroid isthmus (sits over tracheal rings 2-4)."
+    },
+    {
+      "term": "Cavernous Sinus Contents",
+      "col2": "Internal carotid artery + CN VI run INSIDE; CN III, IV, V1, V2 in lateral wall",
+      "col3": "Receives ophthalmic veins (valveless!)",
+      "col4": "Facial danger-triangle infection spreads via angular/ophthalmic veins -> cavernous sinus thrombosis (CN VI affected first)."
+    },
+    {
+      "term": "Parotid Gland Structures",
+      "col2": "Superficial to deep: Facial nerve (CN VII), Retromandibular vein, External carotid artery",
+      "col3": "Secretomotor via CN IX (otic ganglion -> auriculotemporal nerve)",
+      "col4": "CN VII divides into 5 motor branches INSIDE parotid without innervating the gland itself."
+    },
+    {
+      "term": "Cervical Lymph Node Mapping",
+      "col2": "Virchow node (left supraclavicular) = GI/thoracic malignancy",
+      "col3": "Tip of tongue -> Submental; Lateral tongue -> Submandibular -> Deep cervical",
+      "col4": "Tonsils drain directly to jugulodigastric (tonsillar) lymph node."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "Which single intrinsic laryngeal muscle is the ONLY abductor of the vocal folds?",
+      "options": [
+        "Cricothyroid",
+        "Lateral cricoarytenoid",
+        "Posterior cricoarytenoid",
+        "Thyroarytenoid"
+      ],
+      "answerIndex": 2,
+      "answerText": "Posterior cricoarytenoid",
+      "rationale": "Posterior cricoarytenoids abduct the vocal folds to open the airway; bilateral RLN paralysis causes airway obstruction."
+    },
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "Which cranial nerve runs directly INSIDE the cavernous sinus beside the internal carotid artery, making it the first nerve affected in cavernous sinus thrombosis?",
+      "options": [
+        "CN III",
+        "CN IV",
+        "CN V1",
+        "CN VI (Abducens)"
+      ],
+      "answerIndex": 3,
+      "answerText": "CN VI (Abducens)",
+      "rationale": "CN VI travels freely within the cavernous sinus adjacent to the ICA; CN III, IV, V1, V2 run in the lateral dural wall."
+    },
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "Which nerve provides parasympathetic secretomotor innervation to the parotid gland?",
+      "options": [
+        "Facial nerve (CN VII)",
+        "Glossopharyngeal nerve (CN IX)",
+        "Trigeminal nerve (CN V3) directly",
+        "Vagus nerve (CN X)"
+      ],
+      "answerIndex": 1,
+      "answerText": "Glossopharyngeal nerve (CN IX)",
+      "rationale": "CN IX -> lesser petrosal nerve -> otic ganglion -> auriculotemporal nerve (V3) carries secretomotor fibers to the parotid."
+    },
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "A patient cannot pitch their voice high after superior thyroid artery ligation during thyroidectomy. Which nerve was injured?",
+      "options": [
+        "Recurrent laryngeal nerve",
+        "External branch of superior laryngeal nerve",
+        "Internal branch of superior laryngeal nerve",
+        "Hypoglossal nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "External branch of superior laryngeal nerve",
+      "rationale": "The external branch of the superior laryngeal nerve runs alongside the superior thyroid artery and innervates the cricothyroid (vocal fold tensor)."
+    },
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "Lymph node biopsy in the posterior triangle of the neck causes inability to shrug the ipsilateral shoulder. Which nerve was damaged?",
+      "options": [
+        "Phrenic nerve",
+        "Spinal accessory nerve (CN XI)",
+        "Long thoracic nerve",
+        "Ansa cervicalis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Spinal accessory nerve (CN XI)",
+      "rationale": "CN XI courses superficially across the floor of the posterior triangle on its way to the trapezius."
+    },
+    {
+      "section": "USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy",
+      "prompt": "What is the relationship of the internal jugular vein, carotid artery, and vagus nerve inside the carotid sheath?",
+      "options": [
+        "Artery lateral, vein medial, nerve anterior",
+        "Vein lateral, artery medial, vagus nerve posterior",
+        "Vagus lateral, vein medial",
+        "All lie anterior to SCM"
+      ],
+      "answerIndex": 1,
+      "answerText": "Vein lateral, artery medial, vagus nerve posterior",
+      "rationale": "Inside the carotid sheath: IJV lies lateral, carotid artery lies medial, and the vagus nerve sits posteriorly between them."
+    }
+  ]
+}

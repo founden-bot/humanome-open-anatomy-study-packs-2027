@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-circle-of-willis-stroke-syndromes-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-circle-of-willis-stroke-syndromes-pack",
+  "title": "2027 Circle of Willis, Cerebral Arteries & Stroke Territories Pack",
+  "subtitle": "ACA, MCA, PCA, basilar, PICA, and berry aneurysm localizations for USMLE Step 1, NCLEX-RN, and Neuroanatomy.",
+  "exam_focus": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+  "subjects": [
+    "Circle of Willis",
+    "Stroke Syndromes",
+    "Neurovascular Anatomy",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "Cerebral Artery",
+    "Cortical / Brainstem Territory",
+    "Classic Clinical Deficit",
+    "High-Yield Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Anterior Cerebral Artery (ACA)",
+      "col2": "Medial frontal & parietal cortex",
+      "col3": "Contralateral LOWER limb weakness & sensory loss, abulia",
+      "col4": "Motor/sensory homunculus places leg & foot on the medial longitudinal fissure."
+    },
+    {
+      "term": "Middle Cerebral Artery (MCA)",
+      "col2": "Lateral frontal, parietal & temporal cortex",
+      "col3": "Contralateral FACE & ARM weakness/sensory loss + aphasia",
+      "col4": "Dominant (left) MCA: Broca (superior) or Wernicke (inferior); non-dominant: hemineglect."
+    },
+    {
+      "term": "Posterior Cerebral Artery (PCA)",
+      "col2": "Occipital lobe, inferior temporal cortex",
+      "col3": "Contralateral homonymous hemianopia WITH macular sparing",
+      "col4": "Macular pole receives dual collateral supply from MCA branches."
+    },
+    {
+      "term": "Lenticulostriate Arteries",
+      "col2": "Internal capsule & basal ganglia (off MCA)",
+      "col3": "Pure motor hemiparesis (face, arm, leg equally affected)",
+      "col4": "Most common site of hypertensive lacunar strokes and Charcot-Bouchard microaneurysm bleeds."
+    },
+    {
+      "term": "Anterior Communicating Artery (ACom)",
+      "col2": "Connects left & right ACAs",
+      "col3": "Most common site of saccular (berry) aneurysm",
+      "col4": "Rupture -> thunderclap headache (SAH); unruptured aneurysm can compress optic chiasm (bitemporal hemianopia)."
+    },
+    {
+      "term": "Posterior Communicating Artery (PCom)",
+      "col2": "Connects ICA to PCA near CN III",
+      "col3": "Aneurysm compresses CN III -> blown pupil + down-and-out eye",
+      "col4": "Outer parasympathetic fibers on CN III are compressed first (pupil-involving CN III palsy)."
+    },
+    {
+      "term": "PICA (Lateral Medullary / Wallenberg)",
+      "col2": "Lateral medulla (spinothalamic, vestibular, nucleus ambiguus)",
+      "col3": "Dysphagia, hoarseness, ipsilateral Horner + facial pain/temp loss",
+      "col4": "Specific for PICA: dysphagia/hoarseness from nucleus ambiguus (CN IX/X)."
+    },
+    {
+      "term": "Basilar Artery",
+      "col2": "Ventral pons (corticospinal & corticobulbar tracts)",
+      "col3": "Locked-in syndrome: quadriplegia, preserved vertical eye gaze",
+      "col4": "Reticular activating system stays intact so consciousness is preserved."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "A patient presents with sudden right-sided leg weakness and urinary incontinence, while face and arm strength are spared. Which artery is occluded?",
+      "options": [
+        "Left MCA",
+        "Left ACA",
+        "Right ACA",
+        "Left PCA"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left ACA",
+      "rationale": "The anterior cerebral artery supplies the medial cortex (lower extremity homunculus); left ACA stroke causes contralateral (right) leg weakness."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "An unruptured berry aneurysm causes a dilated, unreactive right pupil with ptosis and a 'down and out' right eye. Which vessel carries this aneurysm?",
+      "options": [
+        "Anterior communicating artery",
+        "Right posterior communicating artery",
+        "Basilar tip",
+        "Right PICA"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right posterior communicating artery",
+      "rationale": "A posterior communicating artery (PCom) aneurysm compresses the adjacent oculomotor nerve (CN III), affecting superficial parasympathetic pupillary fibers first."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "Occlusion of which artery produces contralateral homonymous hemianopia with macular sparing?",
+      "options": [
+        "ACA",
+        "MCA",
+        "PCA",
+        "Anterior choroidal artery"
+      ],
+      "answerIndex": 2,
+      "answerText": "PCA",
+      "rationale": "The PCA supplies the visual cortex in the occipital lobe; macular fibers are spared via MCA collaterals."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "A hypertensive patient has sudden weakness affecting the left face, arm, and leg equally with NO sensory loss or aphasia. Where is the lacunar infarct?",
+      "options": [
+        "Right MCA cortical branch",
+        "Right posterior limb of internal capsule (lenticulostriate)",
+        "Left ACA",
+        "Ventral pons"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right posterior limb of internal capsule (lenticulostriate)",
+      "rationale": "Lenticulostriate arterial occlusion in the posterior limb of the internal capsule causes pure motor hemiparesis."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "Which vessel is the single most common location for saccular (berry) aneurysms in the Circle of Willis?",
+      "options": [
+        "Middle cerebral bifurcation",
+        "Anterior communicating artery",
+        "Basilar artery",
+        "Vertebral artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "Anterior communicating artery",
+      "rationale": "The junction of the ACA and anterior communicating artery (ACom) is the #1 site for berry aneurysms."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy",
+      "prompt": "A stroke causes dysphagia, hoarseness, vertigo, ipsilateral facial pain/temp loss, and contralateral body pain/temp loss. Which artery is occluded?",
+      "options": [
+        "AICA",
+        "PICA",
+        "Anterior spinal artery",
+        "Superior cerebellar artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "PICA",
+      "rationale": "PICA occlusion causes lateral medullary (Wallenberg) syndrome involving nucleus ambiguus (dysphagia/hoarseness)."
+    }
+  ]
+}

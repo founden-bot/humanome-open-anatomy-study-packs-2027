@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-nclex-cardiac-shock-hemodynamics-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-nclex-cardiac-shock-hemodynamics-pack",
+  "title": "2027 Next-Gen NCLEX-RN Shock Types, Vasopressors & Cardiac Rhythms Pack",
+  "subtitle": "Hemodynamic profiles (CO, SVR, PCWP) for all 4 shock types, ACLS rhythm priorities, and vasoactive nursing protocols.",
+  "exam_focus": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+  "subjects": [
+    "Next-Gen NCLEX-RN",
+    "Shock Hemodynamics",
+    "Cardiac Rhythms",
+    "Critical Care Nursing",
+    "2027 NCLEX"
+  ],
+  "columns": [
+    "Shock / Rhythm",
+    "Hemodynamic Profile (CO / SVR / PCWP)",
+    "First-Line Intervention",
+    "Next-Gen NCLEX Nursing Priority"
+  ],
+  "records": [
+    {
+      "term": "Hypovolemic Shock",
+      "col2": "CO DOWN, SVR UP (compensatory), PCWP/CVP DOWN",
+      "col3": "Isotonic crystalloids (NS/LR) + blood products; stop hemorrhage",
+      "col4": "Early sign: tachycardia & narrowed pulse pressure before BP drops; track urine output >=30 mL/hr."
+    },
+    {
+      "term": "Cardiogenic Shock",
+      "col2": "CO DOWN, SVR UP, PCWP/CVP UP (pulmonary edema)",
+      "col3": "Inotropes (dobutamine), cautious diuresis, PCI/revascularization",
+      "col4": "AVOID large fluid boluses; listen for crackles, S3 gallop, JVD."
+    },
+    {
+      "term": "Distributive (Septic) Shock",
+      "col2": "Early: CO UP, SVR DOWN (warm flushed), PCWP DOWN",
+      "col3": "1-hour bundle: cultures -> broad-spectrum IV abx -> 30 mL/kg fluid -> Norepinephrine",
+      "col4": "Norepinephrine is first-line vasopressor (alpha-1 > beta-1) targeting MAP >=65 mmHg."
+    },
+    {
+      "term": "Anaphylactic Shock",
+      "col2": "SVR sharply DOWN, bronchospasm, laryngeal edema",
+      "col3": "IM Epinephrine 0.3-0.5 mg (vastus lateralis) IMMEDIATELY",
+      "col4": "Airway priority first; give Epi BEFORE antihistamines or steroids."
+    },
+    {
+      "term": "Neurogenic Shock (T6+ SCI)",
+      "col2": "CO DOWN, SVR DOWN, BRADYCARDIA (unopposed vagal)",
+      "col3": "IV fluids, vasopressors (phenylephrine/NE), atropine for HR",
+      "col4": "ONLY shock presenting with hypotension + bradycardia + warm dry skin."
+    },
+    {
+      "term": "Ventricular Fibrillation / Pulseless VT",
+      "col2": "No organized cardiac output (shockable rhythms)",
+      "col3": "Immediate high-quality CPR + unsynchronized DEFIBRILLATION",
+      "col4": "Epinephrine every 3-5 min; amiodarone for refractory VF/pVT."
+    },
+    {
+      "term": "Asystole / PEA",
+      "col2": "Non-shockable rhythms",
+      "col3": "Immediate CPR + Epinephrine + treat H's & T's",
+      "col4": "NEVER defibrillate asystole or PEA; verify lead connections on flatline."
+    },
+    {
+      "term": "Unstable SVT / Afib w/ RVR",
+      "col2": "Pulse present + hypotension, AMS, chest pain",
+      "col3": "Synchronized CARDIOVERSION",
+      "col4": "Stable SVT: vagal maneuvers -> IV Adenosine 6 mg rapid push (warn of brief asystole pause)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "A patient after a T4 spinal cord injury has BP 78/46 mmHg, HR 48 bpm, and warm, dry skin. Which type of shock is present?",
+      "options": [
+        "Hypovolemic shock",
+        "Cardiogenic shock",
+        "Neurogenic shock",
+        "Obstructive shock"
+      ],
+      "answerIndex": 2,
+      "answerText": "Neurogenic shock",
+      "rationale": "Loss of sympathetic tone above T6 produces vasodilation (warm skin) with unopposed parasympathetic bradycardia."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "A patient with sepsis remains hypotensive (MAP 54 mmHg) after a 30 mL/kg crystalloid bolus. Which vasopressor is first-line?",
+      "options": [
+        "Norepinephrine",
+        "Atropine",
+        "Nitroprusside",
+        "Amiodarone"
+      ],
+      "answerIndex": 0,
+      "answerText": "Norepinephrine",
+      "rationale": "Norepinephrine is the first-line vasopressor in septic shock to restore SVR and MAP >=65 mmHg."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "A patient receiving IV penicillin develops stridor, hives, and BP 80/50 mmHg. What is the nurse's FIRST action after stopping the infusion?",
+      "options": [
+        "Administer oral diphenhydramine",
+        "Administer IM epinephrine into the vastus lateralis",
+        "Draw serum tryptase",
+        "Give IV methylprednisolone first"
+      ],
+      "answerIndex": 1,
+      "answerText": "Administer IM epinephrine into the vastus lateralis",
+      "rationale": "IM epinephrine immediately reverses life-threatening airway edema, bronchospasm, and vasodilation."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "Which hemodynamic profile defines cardiogenic shock?",
+      "options": [
+        "Low CO, High SVR, High PCWP",
+        "High CO, Low SVR, Low PCWP",
+        "Low CO, Low SVR, Low PCWP",
+        "Low CO, High SVR, Low PCWP"
+      ],
+      "answerIndex": 0,
+      "answerText": "Low CO, High SVR, High PCWP",
+      "rationale": "Pump failure reduces cardiac output, triggers compensatory vasoconstriction (high SVR), and backs fluid into lungs (high PCWP)."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "A patient's cardiac monitor shows ventricular fibrillation and the patient is unresponsive with no carotid pulse. What is the immediate priority?",
+      "options": [
+        "Synchronized cardioversion",
+        "Immediate CPR and unsynchronized defibrillation",
+        "IV Adenosine 6 mg",
+        "Transcutaneous pacing"
+      ],
+      "answerIndex": 1,
+      "answerText": "Immediate CPR and unsynchronized defibrillation",
+      "rationale": "VF and pulseless VT require immediate CPR and unsynchronized defibrillation."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care",
+      "prompt": "A conscious patient with stable SVT (HR 186 bpm, BP 118/74) fails vagal maneuvers. Which drug is given as a rapid IV push followed by a saline flush?",
+      "options": [
+        "Adenosine",
+        "Lidocaine",
+        "Atropine",
+        "Epinephrine"
+      ],
+      "answerIndex": 0,
+      "answerText": "Adenosine",
+      "rationale": "Adenosine has a <10 second half-life and transiently blocks the AV node to reset SVT."
+    }
+  ]
+}

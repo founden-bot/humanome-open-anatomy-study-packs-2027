@@ -1,0 +1,492 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-teas-7-hesi-a2-nursing-ap-study-pack",
+  "title": "2027 TEAS 7 & HESI A2 Pre-Nursing Anatomy & Physiology Pack",
+  "subtitle": "Complete nursing entrance exam A&P blueprint, directional terms, organ system tables, and 35+ explained practice questions.",
+  "exam_focus": "ATI TEAS 7 & Elsevier HESI A2 Nursing School Entrance Exams",
+  "subjects": [
+    "TEAS 7",
+    "HESI A2",
+    "Pre-Nursing",
+    "Anatomy and Physiology",
+    "Nursing Entrance Exam 2027"
+  ],
+  "columns": [
+    "System / Concept",
+    "Exam Weight",
+    "Must-Know Structures",
+    "Common Entrance Exam Trap"
+  ],
+  "records": [
+    {
+      "term": "Anatomical Planes & Directional Terms",
+      "col2": "TEAS 7 & HESI Core",
+      "col3": "Sagittal, Coronal, Transverse; Proximal/Distal",
+      "col4": "Proximal/distal apply to limbs relative to trunk attachment, not superior/inferior."
+    },
+    {
+      "term": "Body Cavities & Serous Membranes",
+      "col2": "TEAS 7 & HESI Core",
+      "col3": "Dorsal (Cranial/Spinal) vs Ventral (Thoracic/Abdominopelvic)",
+      "col4": "Visceral layer touches the organ; parietal layer lines the cavity wall."
+    },
+    {
+      "term": "Cardiovascular Blood Flow Sequence",
+      "col2": "High-Yield Both",
+      "col3": "Vena Cava -> RA -> Tricuspid -> RV -> Pulm -> Lungs -> LA -> Mitral -> LV -> Aorta",
+      "col4": "Pulmonary artery carries DEOXYGENATED blood; pulmonary veins carry OXYGENATED blood."
+    },
+    {
+      "term": "Respiratory Mechanics (Boyle Law)",
+      "col2": "High-Yield Both",
+      "col3": "Diaphragm contracts (flattens) -> Volume up -> Pressure down",
+      "col4": "Air moves down pressure gradient; expiration at rest is passive elastic recoil."
+    },
+    {
+      "term": "Nephron Filtration & Urine Path",
+      "col2": "High-Yield Both",
+      "col3": "Glomerulus -> Bowman Capsule -> PCT -> Loop -> DCT -> Collecting Duct",
+      "col4": "Functional unit of the kidney is the nephron (~1 million per kidney)."
+    },
+    {
+      "term": "Skeletal & Bone Remodeling Cells",
+      "col2": "High-Yield Both",
+      "col3": "Osteoblasts (build), Osteoclasts (resorb), Osteocytes (maintain)",
+      "col4": "Red bone marrow (hematopoiesis) sits in spongy bone epiphyses and flat bones."
+    },
+    {
+      "term": "Mitosis vs Meiosis",
+      "col2": "TEAS 7 Science",
+      "col3": "2 Diploid (46) vs 4 Haploid (23) Gametes",
+      "col4": "Crossing over occurs in Prophase I of Meiosis, creating genetic variation."
+    },
+    {
+      "term": "Endocrine Master Glands",
+      "col2": "High-Yield Both",
+      "col3": "Hypothalamus -> Pituitary -> Thyroid/Adrenal/Gonads",
+      "col4": "Insulin lowers blood glucose; Glucagon raises it; Calcitonin lowers blood Ca2+; PTH raises it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Body orientation",
+      "prompt": "Which plane divides the body into anterior and posterior parts?",
+      "options": [
+        "Sagittal plane",
+        "Frontal (coronal) plane",
+        "Transverse plane",
+        "Midsagittal plane"
+      ],
+      "answerIndex": 1,
+      "answerText": "Frontal (coronal) plane",
+      "rationale": "The frontal, or coronal, plane runs side to side and separates the front of the body from the back."
+    },
+    {
+      "section": "Body orientation",
+      "prompt": "The knee is ____ to the hip.",
+      "options": [
+        "Proximal",
+        "Distal",
+        "Medial",
+        "Superior"
+      ],
+      "answerIndex": 1,
+      "answerText": "Distal",
+      "rationale": "Distal means farther from where a limb attaches to the trunk; the knee is farther from the trunk than the hip."
+    },
+    {
+      "section": "Body orientation",
+      "prompt": "Which body cavity holds the heart and the lungs?",
+      "options": [
+        "Abdominal cavity",
+        "Pelvic cavity",
+        "Thoracic cavity",
+        "Cranial cavity"
+      ],
+      "answerIndex": 2,
+      "answerText": "Thoracic cavity",
+      "rationale": "The thoracic cavity, inside the rib cage, holds the lungs and, between them in the mediastinum, the heart."
+    },
+    {
+      "section": "Cardiovascular system",
+      "prompt": "Which chamber of the heart pumps oxygen-rich blood into the aorta?",
+      "options": [
+        "Right atrium",
+        "Right ventricle",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "answerIndex": 3,
+      "answerText": "Left ventricle",
+      "rationale": "The left ventricle pumps oxygenated blood through the aortic valve into the aorta and out to the whole body, which is why its wall is the thickest."
+    },
+    {
+      "section": "Cardiovascular system",
+      "prompt": "Which valve keeps blood from flowing back from the left ventricle into the left atrium?",
+      "options": [
+        "Tricuspid valve",
+        "Mitral (bicuspid) valve",
+        "Aortic valve",
+        "Pulmonary valve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mitral (bicuspid) valve",
+      "rationale": "The mitral, or bicuspid, valve lies between the left atrium and the left ventricle and closes when the ventricle contracts."
+    },
+    {
+      "section": "Cardiovascular system",
+      "prompt": "Which vessels carry oxygen-poor blood from the heart to the lungs?",
+      "options": [
+        "Pulmonary arteries",
+        "Pulmonary veins",
+        "Aorta",
+        "Venae cavae"
+      ],
+      "answerIndex": 0,
+      "answerText": "Pulmonary arteries",
+      "rationale": "The pulmonary arteries leave the right ventricle with oxygen-poor blood; arteries are named for carrying blood away from the heart, not for their oxygen."
+    },
+    {
+      "section": "Cardiovascular system",
+      "prompt": "Which structure is the heart's natural pacemaker?",
+      "options": [
+        "Atrioventricular (AV) node",
+        "Sinoatrial (SA) node",
+        "Bundle of His",
+        "Purkinje fibers"
+      ],
+      "answerIndex": 1,
+      "answerText": "Sinoatrial (SA) node",
+      "rationale": "The sinoatrial node, in the wall of the right atrium, fires first and sets the rhythm of each heartbeat."
+    },
+    {
+      "section": "Respiratory system",
+      "prompt": "Where does gas exchange between air and blood take place?",
+      "options": [
+        "Trachea",
+        "Bronchi",
+        "Alveoli",
+        "Larynx"
+      ],
+      "answerIndex": 2,
+      "answerText": "Alveoli",
+      "rationale": "The alveoli are tiny air sacs wrapped in capillaries; oxygen crosses into the blood there and carbon dioxide crosses out."
+    },
+    {
+      "section": "Respiratory system",
+      "prompt": "Which muscle contracts and flattens to draw air into the lungs?",
+      "options": [
+        "Diaphragm",
+        "Internal intercostals",
+        "Rectus abdominis",
+        "Trapezius"
+      ],
+      "answerIndex": 0,
+      "answerText": "Diaphragm",
+      "rationale": "When the diaphragm contracts it flattens, enlarging the thoracic cavity so air flows in; it is the main muscle of quiet breathing."
+    },
+    {
+      "section": "Respiratory system",
+      "prompt": "The epiglottis keeps swallowed food out of the:",
+      "options": [
+        "Esophagus",
+        "Larynx and trachea",
+        "Nasopharynx",
+        "Stomach"
+      ],
+      "answerIndex": 1,
+      "answerText": "Larynx and trachea",
+      "rationale": "During swallowing the epiglottis folds over the entrance to the larynx, so food passes into the esophagus instead of the airway."
+    },
+    {
+      "section": "Digestive system",
+      "prompt": "Where are most nutrients absorbed?",
+      "options": [
+        "Stomach",
+        "Small intestine",
+        "Large intestine",
+        "Esophagus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Small intestine",
+      "rationale": "The small intestine, lined with villi, absorbs nearly all nutrients; the large intestine mainly absorbs water and electrolytes."
+    },
+    {
+      "section": "Digestive system",
+      "prompt": "Bile is made by the ____ and stored in the ____.",
+      "options": [
+        "Pancreas; gallbladder",
+        "Gallbladder; liver",
+        "Liver; gallbladder",
+        "Liver; pancreas"
+      ],
+      "answerIndex": 2,
+      "answerText": "Liver; gallbladder",
+      "rationale": "The liver makes bile, which emulsifies fats; the gallbladder stores and concentrates it until a meal."
+    },
+    {
+      "section": "Digestive system",
+      "prompt": "Which organ releases most of the digestive enzymes that enter the duodenum?",
+      "options": [
+        "Pancreas",
+        "Liver",
+        "Spleen",
+        "Gallbladder"
+      ],
+      "answerIndex": 0,
+      "answerText": "Pancreas",
+      "rationale": "The pancreas secretes enzymes that digest carbohydrates, proteins and fats into the duodenum through the pancreatic duct."
+    },
+    {
+      "section": "Digestive system",
+      "prompt": "The main job of the large intestine is to absorb:",
+      "options": [
+        "Proteins",
+        "Fats",
+        "Water and electrolytes",
+        "Glucose"
+      ],
+      "answerIndex": 2,
+      "answerText": "Water and electrolytes",
+      "rationale": "By the time food reaches the large intestine most nutrients are gone; it reclaims water and electrolytes and forms feces."
+    },
+    {
+      "section": "Nervous system",
+      "prompt": "Which part of the brain coordinates balance and smooth, precise movement?",
+      "options": [
+        "Cerebellum",
+        "Medulla oblongata",
+        "Hypothalamus",
+        "Frontal lobe"
+      ],
+      "answerIndex": 0,
+      "answerText": "Cerebellum",
+      "rationale": "The cerebellum, at the back of the brain under the occipital lobes, coordinates balance, posture and fine movement."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Which term describes a structure closer to the surface of the body?",
+      "options": [
+        "Deep",
+        "Superficial",
+        "Medial",
+        "Proximal"
+      ],
+      "answerIndex": 1,
+      "answerText": "Superficial",
+      "rationale": "Superficial means toward the body's surface; deep means away from it."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Where is the epigastric region of the abdomen?",
+      "options": [
+        "Above the umbilical region",
+        "Below the umbilical region",
+        "Beside the umbilical region",
+        "In the pelvis"
+      ],
+      "answerIndex": 0,
+      "answerText": "Above the umbilical region",
+      "rationale": "Of the nine abdominal regions, the epigastric lies in the upper middle, above the umbilical region; the hypogastric lies below it."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Which plane divides the body into superior and inferior parts?",
+      "options": [
+        "Sagittal plane",
+        "Frontal plane",
+        "Transverse plane",
+        "Coronal plane"
+      ],
+      "answerIndex": 2,
+      "answerText": "Transverse plane",
+      "rationale": "A transverse, or horizontal, plane cuts across the body, separating upper from lower parts."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Which organelle makes most of a cell's ATP?",
+      "options": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Lysosome"
+      ],
+      "answerIndex": 2,
+      "answerText": "Mitochondrion",
+      "rationale": "Mitochondria carry out aerobic respiration, which produces most of the cell's ATP."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Which organelle modifies and packages proteins for secretion?",
+      "options": [
+        "Golgi apparatus",
+        "Smooth endoplasmic reticulum",
+        "Nucleus",
+        "Mitochondrion"
+      ],
+      "answerIndex": 0,
+      "answerText": "Golgi apparatus",
+      "rationale": "The Golgi apparatus receives proteins from the rough endoplasmic reticulum, modifies them and ships them out in vesicles."
+    },
+    {
+      "section": "Terms, cells and tissues",
+      "prompt": "Which tissue covers body surfaces and lines hollow organs and cavities?",
+      "options": [
+        "Connective tissue",
+        "Epithelial tissue",
+        "Muscle tissue",
+        "Nervous tissue"
+      ],
+      "answerIndex": 1,
+      "answerText": "Epithelial tissue",
+      "rationale": "Epithelial tissue covers surfaces and lines cavities, vessels and hollow organs."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "How many pairs of ribs does an adult have?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "14"
+      ],
+      "answerIndex": 2,
+      "answerText": "12",
+      "rationale": "There are 12 pairs: 7 true ribs that join the sternum directly and 5 false ribs, the last 2 of which float."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "Which vertebrae form the lower back?",
+      "options": [
+        "Cervical",
+        "Thoracic",
+        "Lumbar",
+        "Sacral"
+      ],
+      "answerIndex": 2,
+      "answerText": "Lumbar",
+      "rationale": "The five lumbar vertebrae of the lower back are the largest, since they carry the most weight."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "The patella is an example of which kind of bone?",
+      "options": [
+        "Long bone",
+        "Flat bone",
+        "Sesamoid bone",
+        "Irregular bone"
+      ],
+      "answerIndex": 2,
+      "answerText": "Sesamoid bone",
+      "rationale": "A sesamoid bone develops inside a tendon; the patella, in the quadriceps tendon, is the largest."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "Which bone forms the heel?",
+      "options": [
+        "Talus",
+        "Calcaneus",
+        "Navicular",
+        "Cuboid"
+      ],
+      "answerIndex": 1,
+      "answerText": "Calcaneus",
+      "rationale": "The calcaneus is the heel bone, the largest of the tarsal bones; the talus sits above it."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "Which muscle flexes the elbow?",
+      "options": [
+        "Triceps brachii",
+        "Biceps brachii",
+        "Deltoid",
+        "Latissimus dorsi"
+      ],
+      "answerIndex": 1,
+      "answerText": "Biceps brachii",
+      "rationale": "The biceps brachii, with the brachialis, flexes the elbow; the triceps brachii extends it."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "The quadriceps femoris mainly:",
+      "options": [
+        "Flexes the knee",
+        "Extends the knee",
+        "Plantar flexes the ankle",
+        "Abducts the hip"
+      ],
+      "answerIndex": 1,
+      "answerText": "Extends the knee",
+      "rationale": "The four heads of the quadriceps join in the patellar tendon and extend the knee; the hamstrings flex it."
+    },
+    {
+      "section": "Skeletal and muscular systems",
+      "prompt": "Release of which ion from the sarcoplasmic reticulum triggers muscle contraction?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Chloride"
+      ],
+      "answerIndex": 2,
+      "answerText": "Calcium",
+      "rationale": "Calcium released from the sarcoplasmic reticulum binds troponin, which uncovers the binding sites on actin so the myosin heads can pull."
+    },
+    {
+      "section": "Nervous system and senses",
+      "prompt": "Which cranial nerve carries vision?",
+      "options": [
+        "Oculomotor (III)",
+        "Optic (II)",
+        "Trigeminal (V)",
+        "Facial (VII)"
+      ],
+      "answerIndex": 1,
+      "answerText": "Optic (II)",
+      "rationale": "The optic nerve, cranial nerve II, carries visual information from the retina toward the brain."
+    },
+    {
+      "section": "Nervous system and senses",
+      "prompt": "Which part of the eye controls how much light enters?",
+      "options": [
+        "Lens",
+        "Cornea",
+        "Iris",
+        "Retina"
+      ],
+      "answerIndex": 2,
+      "answerText": "Iris",
+      "rationale": "The iris widens or narrows the pupil to let in more or less light."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Free TEAS 7 & HESI A2 Interactive Practice Tests",
+      "url": "https://humanome.co/pre-nursing?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-teas-hesi"
+    },
+    {
+      "label": "Unlock Humanome Pro (3D Body & All Entrance Quizzes)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-teas-hesi"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "ATI TEAS 7 Study Guide (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-teas?surface=openweb_pack_teas"
+    },
+    {
+      "label": "HESI A2 Admission Assessment Review (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-hesi?surface=openweb_pack_hesi"
+    },
+    {
+      "label": "NurseLearn Pre-Nursing & RN Study Plans",
+      "url": "https://humanome.co/go/nurselearn?surface=openweb_pack_teas"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

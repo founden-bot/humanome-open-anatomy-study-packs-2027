@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-pelvis-perineum-inguinal-canal-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-pelvis-perineum-inguinal-canal-pack",
+  "title": "2027 Pelvis, Perineum, Inguinal Canal & Hernia Landmarks Pack",
+  "subtitle": "Direct vs indirect inguinal hernias, Hesselbach triangle, femoral hernias, pelvic floor, and pudendal nerve block.",
+  "exam_focus": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+  "subjects": [
+    "Inguinal Canal",
+    "Pelvic Anatomy",
+    "Hernia Landmarks",
+    "USMLE Step 1",
+    "Spring 2027 A&P II"
+  ],
+  "columns": [
+    "Landmark / Hernia",
+    "Anatomical Boundary / Origin",
+    "Relationship to Inferior Epigastric Vessels",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Indirect Inguinal Hernia",
+      "col2": "Enters deep inguinal ring, exits superficial ring",
+      "col3": "LATERAL to inferior epigastric vessels",
+      "col4": "Most common hernia overall; due to patent processus vaginalis; covered by all 3 spermatic fasciae."
+    },
+    {
+      "term": "Direct Inguinal Hernia",
+      "col2": "Protrudes through Hesselbach triangle",
+      "col3": "MEDIAL to inferior epigastric vessels",
+      "col4": "Acquired transversalis fascia weakness in older men; rarely descends into scrotum."
+    },
+    {
+      "term": "Hesselbach Triangle",
+      "col2": "Inferior epigastric vessels (lat), rectus abdominis (med), inguinal ligament (inf)",
+      "col3": "Contains direct inguinal hernia site",
+      "col4": "Remember 'MDs don't LIe': Medial = Direct, Lateral = Indirect."
+    },
+    {
+      "term": "Femoral Hernia",
+      "col2": "Passes through femoral ring BELOW inguinal ligament",
+      "col3": "Medial to femoral vein",
+      "col4": "Far more common in women; highest risk of incarceration and strangulation."
+    },
+    {
+      "term": "Spermatic Cord Layers",
+      "col2": "External oblique -> Internal oblique -> Transversalis fascia",
+      "col3": "External spermatic, cremasteric, internal spermatic fasciae",
+      "col4": "Transversus abdominis does NOT contribute a fascial layer to the spermatic cord."
+    },
+    {
+      "term": "Pudendal Nerve (S2-S4)",
+      "col2": "Exits greater sciatic, re-enters lesser sciatic foramen",
+      "col3": "Landmark: Ischial spine (transvaginal block)",
+      "col4": "Somatic motor to external urethral/anal sphincters & perineal sensation."
+    },
+    {
+      "term": "Ureter vs Uterine Artery",
+      "col2": "Pelvic floor near cervix",
+      "col3": "'Water under the bridge'",
+      "col4": "Ureter passes INFERIOR to the uterine artery; major surgical injury risk during hysterectomy."
+    },
+    {
+      "term": "Pelvic Lymph Drainage",
+      "col2": "Ovary/testis -> Para-aortic; Distal vagina/scrotum -> Superficial inguinal",
+      "col3": "Follows embryologic arterial origin",
+      "col4": "Testicular tumors metastasize to para-aortic nodes (NOT inguinal!) unless scrotal skin is breached."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "During surgical repair, a hernia sac is found protruding MEDIAL to the inferior epigastric vessels. What type of hernia is this?",
+      "options": [
+        "Indirect inguinal hernia",
+        "Direct inguinal hernia",
+        "Femoral hernia",
+        "Obturator hernia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Direct inguinal hernia",
+      "rationale": "MDs don't LIe: Direct hernias protrude Medial to the inferior epigastric vessels through Hesselbach triangle."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "Which abdominal wall muscle does NOT contribute a covering layer to the spermatic cord?",
+      "options": [
+        "External oblique",
+        "Internal oblique",
+        "Transversus abdominis",
+        "Transversalis fascia"
+      ],
+      "answerIndex": 2,
+      "answerText": "Transversus abdominis",
+      "rationale": "Transversus abdominis arches over the cord without contributing a spermatic fascia layer."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "Which bony landmark is palpated transvaginally to perform a pudendal nerve block during childbirth?",
+      "options": [
+        "Pubic tubercle",
+        "Ischial spine",
+        "Anterior superior iliac spine",
+        "Sacral promontory"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ischial spine",
+      "rationale": "The pudendal nerve hooks around the sacrospinous ligament right beside the ischial spine."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "During a hysterectomy, clamping the uterine artery risks injuring which structure passing directly beneath it?",
+      "options": [
+        "Obturator nerve",
+        "Ureter",
+        "Internal iliac vein",
+        "Round ligament"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ureter",
+      "rationale": "'Water under the bridge': the ureter runs directly inferior to the uterine artery near the cervix."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "Which hernia exits BELOW the inguinal ligament and carries the highest risk of strangulation?",
+      "options": [
+        "Direct inguinal hernia",
+        "Indirect inguinal hernia",
+        "Femoral hernia",
+        "Spigelian hernia"
+      ],
+      "answerIndex": 2,
+      "answerText": "Femoral hernia",
+      "rationale": "Femoral hernias pass through the rigid femoral ring inferior to the inguinal ligament and medial to the femoral vein."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P II, PA Anatomy",
+      "prompt": "Testicular seminoma spreads primarily to which lymph node group?",
+      "options": [
+        "Superficial inguinal nodes",
+        "Para-aortic (lumbar) nodes",
+        "External iliac nodes",
+        "Popliteal nodes"
+      ],
+      "answerIndex": 1,
+      "answerText": "Para-aortic (lumbar) nodes",
+      "rationale": "Testes descend from the posterior abdominal wall, so lymphatic drainage follows gonadal vessels to para-aortic nodes."
+    }
+  ]
+}

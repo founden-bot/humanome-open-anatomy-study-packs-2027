@@ -1,0 +1,285 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-nclex-rn-anatomy-pharmacology-clinical-pack",
+  "title": "2027 Next-Gen NCLEX-RN Anatomy, Pathophysiology & Pharm Pack",
+  "subtitle": "Priority nursing judgment cues, DKA/HF/autonomic dysreflexia protocols, cardiac/anticoagulant pharmacology, and board drills.",
+  "exam_focus": "2027 Next-Gen NCLEX-RN (NGN), BSN/ADN Nursing Programs",
+  "subjects": [
+    "NCLEX-RN 2027",
+    "Next-Gen NCLEX",
+    "Nursing Pharmacology",
+    "Pathophysiology",
+    "Clinical Judgment"
+  ],
+  "columns": [
+    "Clinical Priority / Drug Class",
+    "System",
+    "Critical Cue / Range",
+    "First Nursing Action & Safety Rule"
+  ],
+  "records": [
+    {
+      "term": "Left-Sided vs Right-Sided Heart Failure",
+      "col2": "Cardiopulmonary Cues",
+      "col3": "Lungs (Crackles, Orthopnea) vs Systemic (JVD, Edema)",
+      "col4": "Priority: High-Fowler position, O2, monitor daily weights (>=2 lb/day or 5 lb/wk), loop diuretics & K+."
+    },
+    {
+      "term": "Diabetic Ketoacidosis (DKA) Priority Sequence",
+      "col2": "Endocrine Emergency",
+      "col3": "1. IV Normal Saline -> 2. Check K+ -> 3. IV Regular Insulin",
+      "col4": "Never start insulin if K+ <3.3 mEq/L (insulin drives K+ intracellularly -> fatal arrhythmia)."
+    },
+    {
+      "term": "Thyroidectomy Post-Op Priorities",
+      "col2": "Airway & Calcium",
+      "col3": "Airway Obstruction & Hypocalcemia",
+      "col4": "Keep tracheostomy kit at bedside; monitor Chvostek/Trousseau signs (parathyroid injury -> tetany)."
+    },
+    {
+      "term": "Autonomic Dysreflexia (Spinal Injury >= T6)",
+      "col2": "Neuro Emergency",
+      "col3": "Severe HTN, Pounding Headache, Bradycardia",
+      "col4": "FIRST: Sit patient upright (High-Fowler), loosen tight clothing, check bladder catheter/bowel impaction."
+    },
+    {
+      "term": "Beta-Blockers & Bronchospasm",
+      "col2": "Pharmacology Safety",
+      "col3": "Hold if HR <60 or SBP <90",
+      "col4": "Non-selective beta-blockers (propranolol) block beta-2 receptors -> contraindicated in asthma/COPD; mask hypoglycemia."
+    },
+    {
+      "term": "Digoxin Toxicity Recognition",
+      "col2": "Cardiac Pharm",
+      "col3": "Therapeutic 0.5-2.0 ng/mL",
+      "col4": "Hypokalemia precipitates toxicity! Cues: nausea, bradycardia, yellow-green halos. Antidote: Digoxin immune Fab."
+    },
+    {
+      "term": "Warfarin vs Heparin Monitoring & Antidotes",
+      "col2": "Anticoagulation",
+      "col3": "INR 2-3 (Vit K) vs aPTT 60-80s (Protamine)",
+      "col4": "Monitor platelets on Heparin for HIT (>50% drop); avoid abrupt Vitamin K dietary swings on Warfarin."
+    },
+    {
+      "term": "Stroke (Ischemic vs Hemorrhagic) First Action",
+      "col2": "Neuro Priorities",
+      "col3": "STAT Non-Contrast Head CT",
+      "col4": "Must rule out hemorrhage before tPA (within 3-4.5 hr window). Keep NPO until dysphagia swallow screen passes."
+    },
+    {
+      "term": "ABG & Sepsis Early Recognition",
+      "col2": "Critical Care",
+      "col3": "Lactate >2, MAP <65, Fever/Tachycardia",
+      "col4": "1-hour bundle: Blood cultures BEFORE broad-spectrum IV antibiotics, 30 mL/kg crystalloid bolus."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Next-Gen NCLEX Check",
+      "prompt": "A midshaft humeral fracture causes wrist drop and diminished sensation over the first dorsal web space. Which nerve is injured?",
+      "options": [
+        "Axillary nerve",
+        "Radial nerve",
+        "Median nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Radial nerve",
+      "rationale": "The radial nerve courses directly through the radial groove of the posterior humerus alongside the profunda brachii artery."
+    },
+    {
+      "section": "Next-Gen NCLEX Check",
+      "prompt": "During pelvic surgery, an arterial bleeder lies immediately anterior to the ureter at the pelvic brim. Which structure is at risk under the uterine artery?",
+      "options": [
+        "Internal pudendal nerve",
+        "Ureter",
+        "Obturator artery",
+        "External iliac vein"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ureter",
+      "rationale": "Water (ureter) passes under the bridge (uterine artery) roughly 2 cm lateral to the cervix."
+    },
+    {
+      "section": "Next-Gen NCLEX Check",
+      "prompt": "A patient has hoarseness after a left upper lobectomy near the ligamentum arteriosum. Which nerve loops beneath the aortic arch here?",
+      "options": [
+        "Left phrenic nerve",
+        "Left recurrent laryngeal nerve",
+        "Right recurrent laryngeal nerve",
+        "Greater splanchnic nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left recurrent laryngeal nerve",
+      "rationale": "The left recurrent laryngeal nerve hooks beneath the aortic arch just lateral to the ligamentum arteriosum."
+    },
+    {
+      "section": "The heart",
+      "prompt": "The heart lies in which part of the thoracic cavity?",
+      "options": [
+        "Pleural cavity",
+        "Abdominal cavity",
+        "Retroperitoneum",
+        "Mediastinum"
+      ],
+      "answerIndex": 3,
+      "answerText": "Mediastinum",
+      "rationale": "The heart sits in the mediastinum, the central compartment between the two lungs, inside the pericardium."
+    },
+    {
+      "section": "The heart",
+      "prompt": "The double-walled sac around the heart is the:",
+      "options": [
+        "Pleura",
+        "Peritoneum",
+        "Endocardium",
+        "Pericardium"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pericardium",
+      "rationale": "The pericardium encloses the heart; a little fluid between its layers lets the heart beat without friction."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which layer of the heart wall is the thick cardiac muscle?",
+      "options": [
+        "Myocardium",
+        "Epicardium",
+        "Endocardium",
+        "Parietal pericardium"
+      ],
+      "answerIndex": 0,
+      "answerText": "Myocardium",
+      "rationale": "The myocardium is the muscular middle layer; the epicardium covers the outside and the endocardium lines the chambers and the valves."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which valve lies between the right atrium and the right ventricle?",
+      "options": [
+        "Mitral valve",
+        "Pulmonary valve",
+        "Aortic valve",
+        "Tricuspid valve"
+      ],
+      "answerIndex": 3,
+      "answerText": "Tricuspid valve",
+      "rationale": "The tricuspid valve, with three cusps, guards the right atrioventricular opening; the mitral (bicuspid) valve guards the left one."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which cords anchor the cusps of the atrioventricular valves to the papillary muscles?",
+      "options": [
+        "Trabeculae carneae",
+        "Pectinate muscles",
+        "Fossa ovalis",
+        "Chordae tendineae"
+      ],
+      "answerIndex": 3,
+      "answerText": "Chordae tendineae",
+      "rationale": "The chordae tendineae, pulled taut by the papillary muscles, keep the cusps from turning inside out when the ventricles contract."
+    },
+    {
+      "section": "The airway",
+      "prompt": "What do the nasal conchae do?",
+      "options": [
+        "Make all of the mucus of the nose",
+        "Close the airway during swallowing",
+        "Swirl the incoming air so it is warmed, moistened and cleaned",
+        "Produce the sound of the voice"
+      ],
+      "answerIndex": 2,
+      "answerText": "Swirl the incoming air so it is warmed, moistened and cleaned",
+      "rationale": "The conchae are scroll-shaped bones that make air tumble over the warm, moist lining of the nose, which cleans, warms and humidifies it."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Which part of the pharynx, behind the mouth, carries both food and air?",
+      "options": [
+        "Nasopharynx",
+        "Larynx",
+        "Trachea",
+        "Oropharynx"
+      ],
+      "answerIndex": 3,
+      "answerText": "Oropharynx",
+      "rationale": "The oropharynx behind the mouth carries both; the nasopharynx carries only air, and the laryngopharynx leads to both the larynx and the esophagus."
+    },
+    {
+      "section": "The airway",
+      "prompt": "The vocal folds are in the:",
+      "options": [
+        "Larynx",
+        "Pharynx",
+        "Trachea",
+        "Main bronchi"
+      ],
+      "answerIndex": 0,
+      "answerText": "Larynx",
+      "rationale": "The larynx, the voice box, holds the vocal folds, which vibrate as air passes between them."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Why are the cartilage rings of the trachea open at the back?",
+      "options": [
+        "So air can leak out",
+        "To hold the thyroid gland",
+        "So the esophagus behind them can expand when you swallow",
+        "To make the trachea rigid"
+      ],
+      "answerIndex": 2,
+      "answerText": "So the esophagus behind them can expand when you swallow",
+      "rationale": "The C-shaped rings of hyaline cartilage hold the trachea open, and the open back, bridged by smooth muscle, lets the esophagus bulge forward as food passes."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Which main bronchus is wider, shorter and more vertical, so that an inhaled object usually lodges in it?",
+      "options": [
+        "Left main bronchus",
+        "Both equally",
+        "Right main bronchus",
+        "The middle lobar bronchus"
+      ],
+      "answerIndex": 2,
+      "answerText": "Right main bronchus",
+      "rationale": "The right main bronchus is wider, shorter and steeper than the left, so an aspirated object more often goes into the right lung."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Spring 2027 Nursing & NCLEX 3D Study Hub",
+      "url": "https://humanome.co/january-boards?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-nclex"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-nclex"
+    },
+    {
+      "label": "Nursing Program Spring 2027 Multi-Seat Licenses ($199-$999)",
+      "url": "https://humanome.co/for-departments?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-nclex"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Next-Gen NCLEX-RN Question Bank (NCLEXDeck)",
+      "url": "https://humanome.co/go/nclexdeck?surface=openweb_pack_nclex"
+    },
+    {
+      "label": "CNA, LPN, RN & NP Exam Study Plans (NurseLearn)",
+      "url": "https://humanome.co/go/nurselearn?surface=openweb_pack_nclex"
+    },
+    {
+      "label": "Saunders Comprehensive Review for NCLEX-RN (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-nclex?surface=openweb_pack_nclex"
+    },
+    {
+      "label": "Diploma in Clinical Nursing Skills (Alison)",
+      "url": "https://humanome.co/go/alison-nursing?surface=openweb_pack_nclex"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

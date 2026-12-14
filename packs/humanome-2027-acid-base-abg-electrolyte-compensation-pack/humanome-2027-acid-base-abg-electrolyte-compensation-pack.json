@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-acid-base-abg-electrolyte-compensation-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-acid-base-abg-electrolyte-compensation-pack",
+  "title": "2027 Acid-Base Disorders, Winter Formula & Electrolyte Emergencies Pack",
+  "subtitle": "Step-by-step ABG interpretation, anion gap MUDPILES, Winter formula, and potassium/sodium/calcium ECG emergencies.",
+  "exam_focus": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+  "subjects": [
+    "ABG Interpretation",
+    "Acid-Base Balance",
+    "Electrolytes",
+    "NCLEX-RN",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Disorder / Electrolyte",
+    "Lab / Formula Pattern",
+    "Physiologic Compensation",
+    "Clinical & NCLEX Priority"
+  ],
+  "records": [
+    {
+      "term": "Metabolic Acidosis (High Anion Gap)",
+      "col2": "pH <7.35, HCO3- <22; AG = Na - (Cl + HCO3) >12",
+      "col3": "Winter Formula: Expected PaCO2 = 1.5(HCO3) + 8 +/- 2",
+      "col4": "MUDPILES: Methanol, Uremia, DKA, Propylene glycol, Iron/INH, Lactic acidosis, Ethylene glycol, Salicylates."
+    },
+    {
+      "term": "Metabolic Acidosis (Normal AG)",
+      "col2": "pH <7.35, HCO3- <22, AG 8-12 (hyperchloremic)",
+      "col3": "Kussmaul hyperventilation lowers PaCO2",
+      "col4": "HARD-ASS: Hyperalimentation, Addison, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline infusion."
+    },
+    {
+      "term": "Metabolic Alkalosis",
+      "col2": "pH >7.45, HCO3- >26",
+      "col3": "Hypoventilation retains PaCO2",
+      "col4": "Vomiting/NG suction (HCl loss), loop/thiazide diuretics, Conn syndrome (hyperaldosteronism)."
+    },
+    {
+      "term": "Respiratory Acidosis",
+      "col2": "pH <7.35, PaCO2 >45",
+      "col3": "Renal HCO3- retention (acute +1, chronic +3.5 per 10 mmHg CO2)",
+      "col4": "Opioid overdose, COPD exacerbation, neuromuscular weakness, severe airway obstruction."
+    },
+    {
+      "term": "Respiratory Alkalosis",
+      "col2": "pH >7.45, PaCO2 <35",
+      "col3": "Renal HCO3- excretion (acute -2, chronic -5 per 10 mmHg CO2)",
+      "col4": "Anxiety/pain hyperventilation, pulmonary embolism, sepsis, early salicylate toxicity, high altitude."
+    },
+    {
+      "term": "Hyperkalemia (K+ >5.0 mEq/L)",
+      "col2": "Peaked T waves -> wide QRS -> sine wave -> VF",
+      "col3": "1st: IV Calcium gluconate (stabilizes myocardium)",
+      "col4": "Shift K+ inside cells: Insulin + D50, albuterol; remove K+: loop diuretics, kayexalate/patiromer, dialysis."
+    },
+    {
+      "term": "Hypokalemia (K+ <3.5 mEq/L)",
+      "col2": "Flattened T waves, prominent U waves, ST depression",
+      "col3": "Risk of digoxin toxicity & torsades de pointes",
+      "col4": "NEVER give IV KCl as an IV push; infuse slowly with cardiac monitoring."
+    },
+    {
+      "term": "Hypocalcemia (Ca2+ <8.5 mg/dL)",
+      "col2": "Prolonged QT interval on ECG",
+      "col3": "Positive Chvostek (facial tap) & Trousseau (BP cuff spasm)",
+      "col4": "Common after accidental parathyroid removal during thyroidectomy; monitor airway for laryngospasm."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "ABG shows pH 7.26, PaCO2 24 mmHg, HCO3- 10 mEq/L, Na+ 138, Cl- 98. What is the anion gap and primary disorder?",
+      "options": [
+        "AG 10; Normal AG metabolic acidosis",
+        "AG 30; High AG metabolic acidosis with appropriate respiratory compensation",
+        "AG 30; Uncompensated respiratory acidosis",
+        "AG 12; Metabolic alkalosis"
+      ],
+      "answerIndex": 1,
+      "answerText": "AG 30; High AG metabolic acidosis with appropriate respiratory compensation",
+      "rationale": "AG = 138 - (98 + 10) = 30. Winter expected PaCO2 = 1.5(10) + 8 = 23 +/- 2 (matches 24 mmHg)."
+    },
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "A patient with AKI has K+ 7.1 mEq/L and peaked T waves with QRS widening on ECG. What is the FIRST medication to administer?",
+      "options": [
+        "Oral sodium polystyrene sulfonate",
+        "IV Calcium gluconate",
+        "IV Furosemide alone",
+        "IV Normal saline"
+      ],
+      "answerIndex": 1,
+      "answerText": "IV Calcium gluconate",
+      "rationale": "IV calcium gluconate immediately stabilizes the cardiac cell membrane within minutes to prevent ventricular fibrillation."
+    },
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which ECG hallmark is classically associated with severe hypokalemia?",
+      "options": [
+        "Peaked T waves",
+        "Prominent U waves and flattened T waves",
+        "Shortened QT interval",
+        "Delta waves"
+      ],
+      "answerIndex": 1,
+      "answerText": "Prominent U waves and flattened T waves",
+      "rationale": "Hypokalemia causes flattened T waves, ST depression, and prominent U waves."
+    },
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Following a total thyroidectomy, a patient develops circumoral tingling and carpal spasm when a blood pressure cuff is inflated (Trousseau sign). Which electrolyte is low?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Chloride"
+      ],
+      "answerIndex": 2,
+      "answerText": "Calcium",
+      "rationale": "Hypoparathyroidism after thyroidectomy causes acute hypocalcemia, neuromuscular excitability, and QT prolongation."
+    },
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Which cause produces a NORMAL anion gap (hyperchloremic) metabolic acidosis?",
+      "options": [
+        "Diabetic ketoacidosis",
+        "Lactic acidosis",
+        "Severe diarrhea",
+        "Ethylene glycol ingestion"
+      ],
+      "answerIndex": 2,
+      "answerText": "Severe diarrhea",
+      "rationale": "Diarrhea directly wastes bicarbonate from the GI tract, compensated by Cl- retention (normal anion gap)."
+    },
+    {
+      "section": "Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II",
+      "prompt": "Prolonged nasogastric suctioning most commonly leads to which acid-base abnormality?",
+      "options": [
+        "Metabolic acidosis",
+        "Metabolic alkalosis with hypokalemia",
+        "Respiratory acidosis",
+        "High anion gap acidosis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Metabolic alkalosis with hypokalemia",
+      "rationale": "Loss of gastric HCl raises serum HCO3- and triggers volume-contraction aldosterone release, worsening hypokalemia."
+    }
+  ]
+}

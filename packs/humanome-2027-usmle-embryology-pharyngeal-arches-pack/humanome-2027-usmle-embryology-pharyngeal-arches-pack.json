@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-usmle-embryology-pharyngeal-arches-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-usmle-embryology-pharyngeal-arches-pack",
+  "title": "2027 USMLE Step 1 Embryology, Pharyngeal Arches & Heart/Gut Folding Pack",
+  "subtitle": "Germ layer derivatives, pharyngeal arches 1-6 (cartilage/muscle/nerve), aortic arches, and congenital heart/GI defects.",
+  "exam_focus": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+  "subjects": [
+    "Embryology",
+    "Pharyngeal Arches",
+    "Congenital Defects",
+    "USMLE Step 1",
+    "COMLEX Level 1"
+  ],
+  "columns": [
+    "Embryologic Structure",
+    "Key Derivatives",
+    "Cranial Nerve / Artery",
+    "Congenital Anomaly"
+  ],
+  "records": [
+    {
+      "term": "1st Pharyngeal Arch",
+      "col2": "Maxilla, mandible, malleus, incus; muscles of mastication",
+      "col3": "CN V2 & V3 (Trigeminal); Maxillary artery",
+      "col4": "Treacher Collins syndrome (neural crest migration failure -> micrognathia, conductive deafness)."
+    },
+    {
+      "term": "2nd Pharyngeal Arch",
+      "col2": "Stapes, styloid process, upper hyoid; muscles of facial expression",
+      "col3": "CN VII (Facial); Stapedial artery",
+      "col4": "Branchial cleft cyst (persistent 2nd cleft) along anterior border of SCM."
+    },
+    {
+      "term": "3rd Pharyngeal Arch & Pouch",
+      "col2": "Stylopharyngeus; 3rd pouch = Thymus + Inferior parathyroids",
+      "col3": "CN IX (Glossopharyngeal); Common/internal carotid",
+      "col4": "DiGeorge syndrome (22q11.2): failed 3rd & 4th pouches -> T-cell deficiency + hypocalcemia."
+    },
+    {
+      "term": "4th & 6th Pharyngeal Arches",
+      "col2": "4th: cricothyroid, pharyngeal constrictors; 6th: intrinsic larynx",
+      "col3": "4th = Superior laryngeal (CN X); 6th = Recurrent laryngeal (CN X)",
+      "col4": "4th pouch forms superior parathyroids + ultimobranchial body (parafollicular C cells)."
+    },
+    {
+      "term": "Neural Crest Derivatives",
+      "col2": "PNS/enteric ganglia, adrenal medulla, melanocytes, aorticopulmonary septum, skull bones",
+      "col3": "Derived from surface ectoderm border",
+      "col4": "Hirschsprung disease (failed neural crest migration -> aganglionic megacolon); Tetralogy of Fallot."
+    },
+    {
+      "term": "Heart Tube Looping & Septation",
+      "col2": "Truncus arteriosus -> Aorta + Pulmonary trunk (spiral septum)",
+      "col3": "Endocardial cushions -> AV valves & membranous septum",
+      "col4": "Failed spiral septum -> Transposition of great vessels or Persistent truncus arteriosus."
+    },
+    {
+      "term": "Midgut Physiological Herniation",
+      "col2": "Rotates 270 deg counterclockwise around SMA (weeks 6-10)",
+      "col3": "Returns to abdomen by week 10",
+      "col4": "Omphalocele (midline, covered by peritoneum) vs Gastroschisis (right of umbilicus, uncovered)."
+    },
+    {
+      "term": "Urogenital Derivatives",
+      "col2": "Mesonephric (Wolffian) -> Male duct (SEED); Paramesonephric (Mullerian) -> Female tract",
+      "col3": "Sertoli AMH regresses Mullerian; Leydig testosterone maintains Wolffian",
+      "col4": "Hypospadias (ventral urethral opening) from failed fusion of urethral folds."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "A newborn has hypocalcemic seizures, absent thymic shadow on chest X-ray, and tetralogy of Fallot (22q11.2 deletion). Which embryonic structures failed to develop?",
+      "options": [
+        "1st and 2nd pharyngeal clefts",
+        "3rd and 4th pharyngeal pouches",
+        "5th aortic arch",
+        "Mesonephric ducts"
+      ],
+      "answerIndex": 1,
+      "answerText": "3rd and 4th pharyngeal pouches",
+      "rationale": "DiGeorge syndrome results from defective development of the 3rd and 4th pharyngeal pouches (thymus and parathyroids)."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "Which pharyngeal arch gives rise to the muscles of facial expression and the stapes bone?",
+      "options": [
+        "1st arch",
+        "2nd arch",
+        "3rd arch",
+        "4th arch"
+      ],
+      "answerIndex": 1,
+      "answerText": "2nd arch",
+      "rationale": "The 2nd pharyngeal arch (CN VII) forms the stapes, styloid process, and facial expression muscles."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "Failure of neural crest cells to migrate to the distal colon causes which congenital GI disorder?",
+      "options": [
+        "Pyloric stenosis",
+        "Hirschsprung disease (congenital megacolon)",
+        "Duodenal atresia",
+        "Meckel diverticulum"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hirschsprung disease (congenital megacolon)",
+      "rationale": "Absence of neural crest-derived Auerbach and Meissner enteric plexuses produces functional distal colonic obstruction."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "Which embryologic structure differentiates into the internal male reproductive tract (epididymis, vas deferens, seminal vesicles) under testosterone?",
+      "options": [
+        "Paramesonephric (Mullerian) duct",
+        "Mesonephric (Wolffian) duct",
+        "Urogenital sinus",
+        "Allantois"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mesonephric (Wolffian) duct",
+      "rationale": "Testosterone stimulates mesonephric (Wolffian) duct differentiation into SEED (Seminal vesicles, Epididymis, Ejaculatory duct, Ductus deferens)."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "A newborn has bowel protruding through the abdominal wall to the RIGHT of the umbilical cord with NO peritoneal sac. What is the diagnosis?",
+      "options": [
+        "Omphalocele",
+        "Gastroschisis",
+        "Umbilical hernia",
+        "Patent urachus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Gastroschisis",
+      "rationale": "Gastroschisis is paraumbilical (usually right) and uncovered by peritoneum; omphalocele is midline and sac-covered."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Medical Embryology",
+      "prompt": "Failure of the aorticopulmonary septum to spiral during cardiac embryogenesis produces which cyanotic heart defect?",
+      "options": [
+        "Atrial septal defect",
+        "Transposition of the great arteries",
+        "Coarctation of the aorta",
+        "Patent ductus arteriosus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Transposition of the great arteries",
+      "rationale": "Non-spiraling neural-crest-derived aorticopulmonary septum places the aorta off the RV and pulmonary artery off the LV."
+    }
+  ]
+}

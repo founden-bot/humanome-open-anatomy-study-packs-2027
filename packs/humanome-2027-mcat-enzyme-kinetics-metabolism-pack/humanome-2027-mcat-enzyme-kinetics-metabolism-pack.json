@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-mcat-enzyme-kinetics-metabolism-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-mcat-enzyme-kinetics-metabolism-pack",
+  "title": "2027 MCAT Enzyme Kinetics, Glycolysis, Krebs & Bioenergetics Pack",
+  "subtitle": "AAMC high-yield Michaelis-Menten, Lineweaver-Burk shifts, rate-limiting metabolic enzymes, and oxidative phosphorylation.",
+  "exam_focus": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+  "subjects": [
+    "MCAT Biochemistry",
+    "Enzyme Kinetics",
+    "Metabolism",
+    "Pre-Med",
+    "MCAT 2027"
+  ],
+  "columns": [
+    "Pathway / Concept",
+    "Rate-Limiting Enzyme / Metric",
+    "Activators / Inhibitors",
+    "MCAT Passage Trap"
+  ],
+  "records": [
+    {
+      "term": "Competitive Inhibition",
+      "col2": "Apparent Km INCREASES; Vmax UNCHANGED",
+      "col3": "Overcome by adding excess substrate",
+      "col4": "Lineweaver-Burk lines intersect directly on the y-axis (1/Vmax unchanged)."
+    },
+    {
+      "term": "Noncompetitive Inhibition",
+      "col2": "Km UNCHANGED; Vmax DECREASES",
+      "col3": "Binds allosteric site on E or ES equally",
+      "col4": "Lineweaver-Burk lines intersect on the x-axis (-1/Km unchanged)."
+    },
+    {
+      "term": "Uncompetitive Inhibition",
+      "col2": "BOTH Km and Vmax DECREASE proportionally",
+      "col3": "Binds ONLY to the ES complex",
+      "col4": "Lineweaver-Burk lines are PARALLEL (identical slope Km/Vmax)."
+    },
+    {
+      "term": "Glycolysis (Cytoplasm)",
+      "col2": "PFK-1 (Phosphofructokinase-1)",
+      "col3": "Activated by AMP, F-2,6-BP; inhibited by ATP, citrate",
+      "col4": "Net yield per glucose: 2 pyruvate, 2 ATP, 2 NADH. Irreversible steps: HK/GK, PFK-1, Pyruvate kinase."
+    },
+    {
+      "term": "Gluconeogenesis (Liver/Kidney)",
+      "col2": "Fructose-1,6-bisphosphatase (FBPase-1)",
+      "col3": "Activated by citrate, ATP; inhibited by AMP, F-2,6-BP",
+      "col4": "Pyruvate carboxylase (mitochondria) requires biotin; odd-chain fatty acids yield propionyl-CoA -> glucose."
+    },
+    {
+      "term": "Citric Acid Cycle (Matrix)",
+      "col2": "Isocitrate dehydrogenase",
+      "col3": "Activated by ADP, Ca2+; inhibited by ATP, NADH",
+      "col4": "Per acetyl-CoA: 3 NADH, 1 FADH2, 1 GTP, 2 CO2. Succinate dehydrogenase = Complex II in inner membrane."
+    },
+    {
+      "term": "Oxidative Phosphorylation",
+      "col2": "Complexes I, III, IV pump H+ into intermembrane space",
+      "col3": "ATP synthase (Complex V) uses proton-motive force",
+      "col4": "Uncouplers (DNP, UCP1 thermogenin) collapse H+ gradient -> O2 consumption & heat UP, ATP DOWN."
+    },
+    {
+      "term": "Pentose Phosphate Pathway",
+      "col2": "Glucose-6-phosphate dehydrogenase (G6PD)",
+      "col3": "Produces NADPH + Ribose-5-phosphate (cytoplasm)",
+      "col4": "Zero ATP consumed or produced; NADPH regenerates reduced glutathione in RBCs."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "An inhibitor lowers both Vmax and apparent Km by the same factor, producing parallel lines on a Lineweaver-Burk plot. What type of inhibition is this?",
+      "options": [
+        "Competitive",
+        "Noncompetitive",
+        "Uncompetitive",
+        "Mixed"
+      ],
+      "answerIndex": 2,
+      "answerText": "Uncompetitive",
+      "rationale": "Uncompetitive inhibitors bind exclusively to the ES complex, lowering Vmax and Km proportionally (parallel lines)."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Which enzyme is the primary committed, rate-limiting step of glycolysis?",
+      "options": [
+        "Hexokinase",
+        "Phosphofructokinase-1 (PFK-1)",
+        "Pyruvate kinase",
+        "Aldolase"
+      ],
+      "answerIndex": 1,
+      "answerText": "Phosphofructokinase-1 (PFK-1)",
+      "rationale": "PFK-1 converts fructose-6-phosphate to fructose-1,6-bisphosphate and is allosterically regulated by ATP, AMP, citrate, and F-2,6-BP."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "How does a mitochondrial uncoupler like 2,4-dinitrophenol (DNP) affect oxygen consumption and ATP synthesis?",
+      "options": [
+        "O2 consumption decreases; ATP increases",
+        "O2 consumption increases; ATP synthesis decreases",
+        "Both O2 consumption and ATP cease",
+        "Neither changes"
+      ],
+      "answerIndex": 1,
+      "answerText": "O2 consumption increases; ATP synthesis decreases",
+      "rationale": "Uncouplers leak protons across the inner mitochondrial membrane, dissipating energy as heat while the ETC runs faster consuming O2 without making ATP."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Which Krebs cycle enzyme is embedded directly in the inner mitochondrial membrane as Complex II of the electron transport chain?",
+      "options": [
+        "Citrate synthase",
+        "Isocitrate dehydrogenase",
+        "Succinate dehydrogenase",
+        "Malate dehydrogenase"
+      ],
+      "answerIndex": 2,
+      "answerText": "Succinate dehydrogenase",
+      "rationale": "Succinate dehydrogenase oxidizes succinate to fumarate using FAD -> FADH2 directly inside Complex II."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Which enzyme is the rate-limiting step of the pentose phosphate pathway, essential for protecting red blood cells against oxidative hemolysis?",
+      "options": [
+        "Transketolase",
+        "Glucose-6-phosphate dehydrogenase (G6PD)",
+        "Hexokinase",
+        "Lactate dehydrogenase"
+      ],
+      "answerIndex": 1,
+      "answerText": "Glucose-6-phosphate dehydrogenase (G6PD)",
+      "rationale": "G6PD generates NADPH required by glutathione reductase to detoxify reactive oxygen species."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "If an enzyme has kcat = 100 s^-1 and Km = 2 uM, what happens to Vmax when enzyme concentration [E] is doubled?",
+      "options": [
+        "Vmax doubles; Km stays unchanged",
+        "Both Vmax and Km double",
+        "Vmax stays unchanged; Km halves",
+        "kcat doubles"
+      ],
+      "answerIndex": 0,
+      "answerText": "Vmax doubles; Km stays unchanged",
+      "rationale": "Vmax = kcat * [E]total, so doubling [E] doubles Vmax while intrinsic binding affinity (Km) stays constant."
+    }
+  ]
+}

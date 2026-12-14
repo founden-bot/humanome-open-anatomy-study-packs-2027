@@ -1,0 +1,245 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-mcat-biology-anatomy-high-yield-dataset",
+  "title": "2027 MCAT Biology & Organ Systems High-Yield Study Pack",
+  "subtitle": "AAMC organ-system physiology dataset: action potentials, sarcomere mechanics, nephron countercurrent, Bohr effect, and practice drills.",
+  "exam_focus": "2027 MCAT Biological and Biochemical Foundations (B/B)",
+  "subjects": [
+    "MCAT 2027",
+    "MCAT Biology",
+    "Organ Systems",
+    "Pre-Med",
+    "Human Physiology"
+  ],
+  "columns": [
+    "AAMC High-Yield Topic",
+    "Organ System",
+    "Core Mechanism",
+    "MCAT Passage Trap & Strategy"
+  ],
+  "records": [
+    {
+      "term": "Action Potential Phases",
+      "col2": "Neurophysiology",
+      "col3": "Na+ Influx -> K+ Efflux -> Na+/K+ ATPase",
+      "col4": "Threshold ~ -55 mV; voltage-gated Na+ channels inactivate during absolute refractory period (unidirectional)."
+    },
+    {
+      "term": "Sarcomere Contraction (Sliding Filament)",
+      "col2": "Muscle Physiology",
+      "col3": "Ca2+ -> Troponin -> Tropomyosin shifts",
+      "col4": "I band & H zone shorten; A band stays constant length. ATP required to detach myosin head (rigor mortis)."
+    },
+    {
+      "term": "Enzyme Kinetics (Michaelis-Menten)",
+      "col2": "Biochemistry / Physio",
+      "col3": "Km (affinity) vs Vmax (capacity)",
+      "col4": "Competitive inhibitor increases apparent Km (Vmax unchanged); Noncompetitive decreases Vmax (Km unchanged)."
+    },
+    {
+      "term": "Cellular Respiration ATP Yield",
+      "col2": "Metabolism",
+      "col3": "Glycolysis -> PDH -> Krebs -> ETC",
+      "col4": "Cytoplasm (glycolysis, 2 net ATP) vs Mitochondrial matrix (Krebs) vs Inner membrane (ETC, ~30-32 total ATP)."
+    },
+    {
+      "term": "Bohr Effect & Hemoglobin Cooperativity",
+      "col2": "Cardiopulmonary",
+      "col3": "Sigmoidal O2 Binding Curve",
+      "col4": "4 subunits give positive cooperativity; fetal HbF binds 2,3-BPG less tightly -> left-shifted curve."
+    },
+    {
+      "term": "Countercurrent Multiplier (Loop of Henle)",
+      "col2": "Renal Physiology",
+      "col3": "Descending H2O out / Ascending Salt out",
+      "col4": "Vasa recta acts as countercurrent exchanger to preserve the 1200 mOsm medullary gradient."
+    },
+    {
+      "term": "Autonomic Nervous System Receptors",
+      "col2": "Sympathetic vs Parasympathetic",
+      "col3": "NE/Epi (Adrenergic) vs ACh (Muscarinic)",
+      "col4": "Pre-ganglionic neurons are ALL cholinergic (nicotinic); post-ganglionic sympathetic sweat glands are muscarinic."
+    },
+    {
+      "term": "Starling Forces Across Capillaries",
+      "col2": "Microcirculation",
+      "col3": "Hydrostatic (out) vs Oncotic (in)",
+      "col4": "Arteriolar end favors filtration; venular end favors reabsorption; excess fluid returned via lymphatics."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "MCAT High-Yield Check",
+      "prompt": "Blood leaving the right ventricle passes directly through which valve before entering the pulmonary trunk?",
+      "options": [
+        "Tricuspid valve",
+        "Mitral (bicuspid) valve",
+        "Pulmonary semilunar valve",
+        "Aortic semilunar valve"
+      ],
+      "answerIndex": 2,
+      "answerText": "Pulmonary semilunar valve",
+      "rationale": "Right ventricle contraction ejects deoxygenated blood across the pulmonary semilunar valve into the pulmonary trunk."
+    },
+    {
+      "section": "MCAT High-Yield Check",
+      "prompt": "Nutrient-rich venous blood absorbed from the small intestine travels first to the liver via which vessel?",
+      "options": [
+        "Inferior vena cava",
+        "Hepatic portal vein",
+        "Hepatic artery proper",
+        "Thoracic duct"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hepatic portal vein",
+      "rationale": "The hepatic portal vein carries GI tract venous blood directly to hepatic sinusoids for first-pass processing."
+    },
+    {
+      "section": "MCAT High-Yield Check",
+      "prompt": "Which hormone is synthesized in the hypothalamus and released directly from axon terminals in the posterior pituitary?",
+      "options": [
+        "ACTH",
+        "TSH",
+        "ADH (vasopressin)",
+        "Growth hormone"
+      ],
+      "answerIndex": 2,
+      "answerText": "ADH (vasopressin)",
+      "rationale": "ADH and oxytocin are synthesized in hypothalamic nuclei and released from the posterior pituitary."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "Which is the order of the levels of organization, from smallest to largest?",
+      "options": [
+        "Cellular, chemical, organ, tissue, organism, organ system",
+        "Chemical, cellular, tissue, organ, organ system, organism",
+        "Chemical, tissue, cellular, organ, organ system, organism",
+        "Cellular, tissue, chemical, organ system, organ, organism"
+      ],
+      "answerIndex": 1,
+      "answerText": "Chemical, cellular, tissue, organ, organ system, organism",
+      "rationale": "Atoms and molecules form cells, cells form tissues, tissues form organs, organs work together in organ systems, and the systems make up the organism."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "Anatomy is the study of ____, and physiology the study of ____.",
+      "options": [
+        "structure; function",
+        "function; structure",
+        "cells; tissues",
+        "disease; health"
+      ],
+      "answerIndex": 0,
+      "answerText": "structure; function",
+      "rationale": "Anatomy describes the body's structures and how they relate; physiology explains how they work. Form and function go together."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "The sum of all the chemical reactions in the body is its:",
+      "options": [
+        "Homeostasis",
+        "Metabolism",
+        "Respiration",
+        "Differentiation"
+      ],
+      "answerIndex": 1,
+      "answerText": "Metabolism",
+      "rationale": "Metabolism covers both building molecules up (anabolism) and breaking them down (catabolism)."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "Which organ system covers the body and protects it from water loss and infection?",
+      "options": [
+        "Lymphatic system",
+        "Integumentary system",
+        "Skeletal system",
+        "Endocrine system"
+      ],
+      "answerIndex": 1,
+      "answerText": "Integumentary system",
+      "rationale": "The integumentary system, the skin with its hair, nails and glands, is the body's outer barrier and helps control its temperature."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "Which two organ systems control and coordinate the others?",
+      "options": [
+        "The digestive and urinary systems",
+        "The skeletal and muscular systems",
+        "The respiratory and cardiovascular systems",
+        "The nervous and endocrine systems"
+      ],
+      "answerIndex": 3,
+      "answerText": "The nervous and endocrine systems",
+      "rationale": "The nervous system acts fast through nerve impulses; the endocrine system acts more slowly through hormones in the blood."
+    },
+    {
+      "section": "Levels of organization and the organ systems",
+      "prompt": "Which organ system returns leaked fluid to the blood and houses many white blood cells?",
+      "options": [
+        "Urinary system",
+        "Lymphatic system",
+        "Digestive system",
+        "Integumentary system"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lymphatic system",
+      "rationale": "The lymphatic system collects the fluid that leaks from the capillaries and returns it to the veins; its lymph nodes filter it and hold immune cells."
+    },
+    {
+      "section": "Homeostasis",
+      "prompt": "In a feedback loop, the structure that senses a change is the:",
+      "options": [
+        "Receptor",
+        "Effector",
+        "Control center",
+        "Set point"
+      ],
+      "answerIndex": 0,
+      "answerText": "Receptor",
+      "rationale": "The receptor detects the change, the control center (often the brain) compares it with the set point, and the effector makes the response."
+    },
+    {
+      "section": "Homeostasis",
+      "prompt": "When body temperature rises, sweat glands secrete and the skin's vessels widen. In this loop the sweat glands and the vessels are the:",
+      "options": [
+        "Receptors",
+        "Control center",
+        "Stimulus",
+        "Effectors"
+      ],
+      "answerIndex": 3,
+      "answerText": "Effectors",
+      "rationale": "Effectors carry out the response that brings the variable back toward its set point."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "2027 MCAT & January Boards 3D Study Hub",
+      "url": "https://humanome.co/january-boards?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-mcat"
+    },
+    {
+      "label": "Unlock Humanome Pro (Annual / Semester Pass)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-mcat"
+    },
+    {
+      "label": "Pre-Med Society & Tutoring Center Group Licenses",
+      "url": "https://humanome.co/groups?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-mcat"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "AnKing MCAT & Medical Flashcard Decks (AnkiHub)",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_mcat"
+    },
+    {
+      "label": "Diploma in Human Anatomy & Physiology (Alison)",
+      "url": "https://humanome.co/go/alison-anatomy?surface=openweb_pack_mcat"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

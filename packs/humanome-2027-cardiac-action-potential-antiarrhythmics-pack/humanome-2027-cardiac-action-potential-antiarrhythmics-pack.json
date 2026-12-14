@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-cardiac-action-potential-antiarrhythmics-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-cardiac-action-potential-antiarrhythmics-pack",
+  "title": "2027 Cardiac Action Potentials, Pacemaker Currents & Antiarrhythmics Pack",
+  "subtitle": "Ventricular myocyte Phases 0-4 vs SA node funny currents, plus Vaughan-Williams Class I-IV mechanisms.",
+  "exam_focus": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+  "subjects": [
+    "Cardiac Action Potential",
+    "Pacemaker Physiology",
+    "Antiarrhythmics",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "Phase / Drug Class",
+    "Dominant Ion Channel",
+    "Physiologic Effect",
+    "ECG & Clinical Correlation"
+  ],
+  "records": [
+    {
+      "term": "Myocyte Phase 0 (Upstroke)",
+      "col2": "Fast voltage-gated Na+ influx",
+      "col3": "Rapid depolarization (-90 to +20 mV)",
+      "col4": "Blocked by Class I antiarrhythmics (widens QRS complex)."
+    },
+    {
+      "term": "Myocyte Phase 2 (Plateau)",
+      "col2": "L-type Ca2+ influx balanced by K+ efflux",
+      "col3": "Sustains contraction & long refractory period",
+      "col4": "Prevents cardiac tetanus; triggers Ca2+-induced Ca2+ release from SR."
+    },
+    {
+      "term": "Myocyte Phase 3 (Repolarization)",
+      "col2": "Delayed rectifier K+ efflux",
+      "col3": "Restores negative membrane potential",
+      "col4": "Blocked by Class III drugs (amiodarone, sotalol) -> prolongs QT interval."
+    },
+    {
+      "term": "SA Node Phase 4 (Pacemaker)",
+      "col2": "Funny current (If: slow Na+ influx) + T-type Ca2+",
+      "col3": "Spontaneous diastolic depolarization (automaticity)",
+      "col4": "Slope increased by sympathetic b1 (faster HR), flattened by vagal M2 (slower HR)."
+    },
+    {
+      "term": "SA Node Phase 0",
+      "col2": "L-type Ca2+ influx (NO fast Na+ channels!)",
+      "col3": "Slower upstroke; sets conduction velocity in SA/AV nodes",
+      "col4": "Blocked by Class IV CCBs (verapamil, diltiazem) -> slows AV nodal conduction (longer PR)."
+    },
+    {
+      "term": "Class I (Na+ Channel Blockers)",
+      "col2": "IA (Procainamide), IB (Lidocaine), IC (Flecainide)",
+      "col3": "Slows Phase 0 upstroke slope",
+      "col4": "IB (Lidocaine) shortens AP duration and targets ischemic ventricular tissue post-MI."
+    },
+    {
+      "term": "Class II (Beta Blockers)",
+      "col2": "Metoprolol, Esmolol, Propranolol",
+      "col3": "Decreases SA/AV node cAMP -> flattens Phase 4 slope",
+      "col4": "Reduces mortality post-MI and in HFrEF; prolongs PR interval."
+    },
+    {
+      "term": "Class III (K+ Blockers) & Class IV (CCBs)",
+      "col2": "III: Amiodarone, Sotalol | IV: Verapamil, Diltiazem",
+      "col3": "III prolongs APD & QT; IV slows AV node conduction",
+      "col4": "Amiodarone has lowest torsades risk despite QT prolongation; monitor thyroid/lungs/liver."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "Which ion current is responsible for Phase 0 depolarization in SA and AV nodal pacemaker cells?",
+      "options": [
+        "Fast voltage-gated Na+ influx",
+        "L-type Ca2+ influx",
+        "Delayed rectifier K+ efflux",
+        "Chloride influx"
+      ],
+      "answerIndex": 1,
+      "answerText": "L-type Ca2+ influx",
+      "rationale": "Pacemaker cells lack fast Na+ channels; Phase 0 is driven by L-type Ca2+ channels (blocked by verapamil/diltiazem)."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "Which phase of the ventricular myocyte action potential accounts for its prolonged refractory period preventing tetanus?",
+      "options": [
+        "Phase 0",
+        "Phase 1",
+        "Phase 2 (Ca2+ plateau)",
+        "Phase 4"
+      ],
+      "answerIndex": 2,
+      "answerText": "Phase 2 (Ca2+ plateau)",
+      "rationale": "L-type Ca2+ influx balances K+ efflux during Phase 2, keeping fast Na+ channels inactivated until repolarization."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "How does vagal (parasympathetic) ACh stimulation slow heart rate at the SA node?",
+      "options": [
+        "Opens fast Na+ channels",
+        "Flattens Phase 4 slope (decreases If/Ca2+ & increases K+ efflux)",
+        "Shortens Phase 2",
+        "Blocks L-type channels only in ventricles"
+      ],
+      "answerIndex": 1,
+      "answerText": "Flattens Phase 4 slope (decreases If/Ca2+ & increases K+ efflux)",
+      "rationale": "M2 (Gi) lowers cAMP, slowing Phase 4 diastolic depolarization and hyperpolarizing the SA node."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "Class III antiarrhythmics (such as sotalol and ibutilide) block Phase 3 K+ channels, creating which primary ECG toxicity risk?",
+      "options": [
+        "Shortened PR interval",
+        "Prolonged QT interval and Torsades de Pointes",
+        "Absent P waves",
+        "ST elevation"
+      ],
+      "answerIndex": 1,
+      "answerText": "Prolonged QT interval and Torsades de Pointes",
+      "rationale": "Delayed Phase 3 repolarization widens the QT interval, predisposing to early afterdepolarizations and Torsades."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "Which antiarrhythmic class acts on Phase 4 and Phase 0 of the AV node to prolong the PR interval and control ventricular rate in atrial fibrillation?",
+      "options": [
+        "Class IB (Lidocaine)",
+        "Class II (Beta-blockers) and Class IV (Non-DHP CCBs)",
+        "Class IA only",
+        "Atropine"
+      ],
+      "answerIndex": 1,
+      "answerText": "Class II (Beta-blockers) and Class IV (Non-DHP CCBs)",
+      "rationale": "Beta-blockers and verapamil/diltiazem both slow AV nodal conduction, lengthening PR and controlling AFib rate."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT",
+      "prompt": "What happens to cardiac conduction velocity from fastest to slowest across the heart?",
+      "options": [
+        "AV node > Purkinje > Atria",
+        "Purkinje fibers > Atria > Ventricles > AV node",
+        "SA node > Purkinje > Ventricles",
+        "Ventricles > AV node > Purkinje"
+      ],
+      "answerIndex": 1,
+      "answerText": "Purkinje fibers > Atria > Ventricles > AV node",
+      "rationale": "Purkinje fibers conduct fastest (~4 m/s) for synchronous ventricular systole; AV node conducts slowest (~0.05 m/s) to allow ventricular filling."
+    }
+  ]
+}

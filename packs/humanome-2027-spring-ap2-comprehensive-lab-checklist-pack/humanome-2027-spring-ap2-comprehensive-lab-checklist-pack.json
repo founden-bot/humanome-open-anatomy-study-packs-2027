@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-spring-ap2-comprehensive-lab-checklist-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-spring-ap2-comprehensive-lab-checklist-pack",
+  "title": "2027 Spring A&P II Comprehensive Lab Practical Master Checklist Pack",
+  "subtitle": "Week-by-week Spring 2027 A&P II pin list: endocrine, blood, heart, vessels, lymphatics, respiratory, GI, urinary, and reproductive.",
+  "exam_focus": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+  "subjects": [
+    "Spring 2027 A&P II",
+    "Lab Practical Checklist",
+    "BIO 202",
+    "Pre-Nursing",
+    "Anatomy"
+  ],
+  "columns": [
+    "A&P II Lab Unit",
+    "Must-Know 3D Structures",
+    "Core Physiology Equation",
+    "Practical Identification Trap"
+  ],
+  "records": [
+    {
+      "term": "Unit 1: Endocrine System",
+      "col2": "Hypothalamus, pituitary, pineal, thyroid, parathyroid, thymus, adrenal, pancreas",
+      "col3": "Negative feedback loops (HPA, HPT, HPG)",
+      "col4": "Parathyroids sit on the POSTERIOR surface of the thyroid gland (usually 4 small glands)."
+    },
+    {
+      "term": "Unit 2: Blood & Heart",
+      "col2": "4 chambers, 4 valves, chordae tendineae, papillary muscles, coronary arteries",
+      "col3": "CO = HR x SV; MAP = DBP + 1/3(SBP - DBP)",
+      "col4": "Left ventricle wall is 3x thicker than right ventricle (pumps against systemic ~120 mmHg vs ~25 mmHg)."
+    },
+    {
+      "term": "Unit 3: Systemic Arteries & Veins",
+      "col2": "Aortic arch (Brachiocephalic, L common carotid, L subclavian), Circle of Willis, hepatic portal",
+      "col3": "Flow = Delta P / Resistance (R ~ 1/r^4)",
+      "col4": "Left side has NO brachiocephalic artery; brachiocephalic VEINS exist bilaterally!"
+    },
+    {
+      "term": "Unit 4: Lymphatic & Immune",
+      "col2": "Thoracic duct, right lymphatic duct, spleen, thymus, lymph nodes, Peyer patches",
+      "col3": "Returns ~3 L/day interstitial fluid to venous blood",
+      "col4": "Spleen filters BLOOD (white pulp = immune, red pulp = old RBCs); lymph nodes filter LYMPH."
+    },
+    {
+      "term": "Unit 5: Respiratory System",
+      "col2": "Larynx cartilages, trachea, 3 right lobes / 2 left lobes, alveoli, diaphragm",
+      "col3": "Boyle Law (P1V1 = P2V2); VC = TV + IRV + ERV",
+      "col4": "Left lung has cardiac notch & 2 lobes (oblique fissure); right lung has 3 lobes (horizontal + oblique)."
+    },
+    {
+      "term": "Unit 6: Digestive System",
+      "col2": "Esophagus, stomach regions, duodenum/jejunum/ileum, colon segments, liver/gallbladder/pancreas",
+      "col3": "Portal triad: Hepatic portal vein, hepatic artery, bile duct",
+      "col4": "Cystic duct + common hepatic duct = common bile duct (merges with main pancreatic duct at ampulla of Vater)."
+    },
+    {
+      "term": "Unit 7: Urinary System",
+      "col2": "Renal cortex, pyramids, papillae, minor/major calyces, pelvis, ureters, trigone",
+      "col3": "Excretion = Filtration - Reabsorption + Secretion",
+      "col4": "Glomeruli live ONLY in the renal cortex (never renal pyramids)."
+    },
+    {
+      "term": "Unit 8: Reproductive System",
+      "col2": "Testis, epididymis, vas deferens, prostate, ovary, uterine tube, uterus layers, placenta",
+      "col3": "Fertilization occurs in AMPULLA of uterine (Fallopian) tube",
+      "col4": "Uterine endometrium = stratum functionalis (sheds) + stratum basalis (regenerates)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "What are the three branches arising directly off the aortic arch from right to left?",
+      "options": [
+        "Right carotid, left carotid, left subclavian",
+        "Brachiocephalic trunk, left common carotid, left subclavian",
+        "Right subclavian, brachiocephalic, left subclavian",
+        "Coronary, carotid, subclavian"
+      ],
+      "answerIndex": 1,
+      "answerText": "Brachiocephalic trunk, left common carotid, left subclavian",
+      "rationale": "The brachiocephalic trunk splits into right common carotid and right subclavian; left carotid and left subclavian arise directly."
+    },
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "How many lobes and fissures does the normal human RIGHT lung possess?",
+      "options": [
+        "2 lobes, 1 fissure",
+        "3 lobes (superior, middle, inferior), 2 fissures (horizontal & oblique)",
+        "3 lobes, 1 fissure",
+        "2 lobes, 2 fissures"
+      ],
+      "answerIndex": 1,
+      "answerText": "3 lobes (superior, middle, inferior), 2 fissures (horizontal & oblique)",
+      "rationale": "Right lung has 3 lobes and 2 fissures; left lung has 2 lobes, 1 oblique fissure, and the cardiac notch."
+    },
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "In which segment of the uterine (Fallopian) tube does human fertilization normally occur?",
+      "options": [
+        "Isthmus",
+        "Ampulla",
+        "Cervix",
+        "Endometrial cavity"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ampulla",
+      "rationale": "The wide, curved ampulla is the normal site of fertilization."
+    },
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "Which two ducts unite to form the common bile duct?",
+      "options": [
+        "Main pancreatic duct and cystic duct",
+        "Cystic duct and common hepatic duct",
+        "Right and left hepatic ducts",
+        "Accessory pancreatic duct and cystic duct"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cystic duct and common hepatic duct",
+      "rationale": "Right + left hepatic -> common hepatic; common hepatic + cystic duct (gallbladder) -> common bile duct."
+    },
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "If a patient's blood pressure is 120/75 mmHg, what is their approximate Mean Arterial Pressure (MAP)?",
+      "options": [
+        "75 mmHg",
+        "90 mmHg",
+        "105 mmHg",
+        "120 mmHg"
+      ],
+      "answerIndex": 1,
+      "answerText": "90 mmHg",
+      "rationale": "MAP = DBP + 1/3(SBP - DBP) = 75 + 1/3(45) = 90 mmHg."
+    },
+    {
+      "section": "Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med",
+      "prompt": "Which organ filters blood to remove senescent red blood cells in its red pulp and mounts immune responses in its white pulp?",
+      "options": [
+        "Thymus",
+        "Spleen",
+        "Tonsil",
+        "Axillary lymph node"
+      ],
+      "answerIndex": 1,
+      "answerText": "Spleen",
+      "rationale": "The spleen filters blood (no afferent lymphatics), whereas lymph nodes filter lymph."
+    }
+  ]
+}

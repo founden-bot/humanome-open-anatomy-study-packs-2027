@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-reproductive-menstrual-placenta-embryo-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-reproductive-menstrual-placenta-embryo-pack",
+  "title": "2027 Ovarian Cycle, Spermatogenesis, Placental Hormones & OB Anatomy Pack",
+  "subtitle": "Follicular vs luteal phase surges, two-cell ovarian steroidogenesis, Sertoli/Leydig axes, and fetal circulation shunts.",
+  "exam_focus": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+  "subjects": [
+    "Reproductive Physiology",
+    "Menstrual Cycle",
+    "Fetal Circulation",
+    "MCAT B/B",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Process / Shunt",
+    "Hormone / Anatomical Route",
+    "Physiologic Trigger",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Follicular Phase (Days 1-14)",
+      "col2": "FSH recruits follicles; granulosa cells aromatize androgens -> Estrogen",
+      "col3": "Proliferative endometrium thickens under estrogen",
+      "col4": "Variable phase length (luteal phase is consistently ~14 days)."
+    },
+    {
+      "term": "Ovulation (Day ~14)",
+      "col2": "Sustained high Estrogen switches to POSITIVE feedback -> LH SURGE",
+      "col3": "LH surge triggers oocyte release ~24-36 hours later",
+      "col4": "Basal body temperature rises ~0.5 F AFTER ovulation due to progesterone."
+    },
+    {
+      "term": "Luteal Phase (Days 14-28)",
+      "col2": "Corpus luteum secretes PROGESTERONE (secretory endometrium)",
+      "col3": "Maintains spiral arteries & thick cervical mucus",
+      "col4": "No fertilization -> corpus luteum degenerates -> progesterone drops -> menstruation; pregnancy -> hCG rescues corpus luteum."
+    },
+    {
+      "term": "Two-Cell Ovarian Model",
+      "col2": "Theca interna (LH) -> Androstenedione -> Granulosa (FSH + aromatase) -> Estradiol",
+      "col3": "LH acts on Theca; FSH acts on Granulosa",
+      "col4": "Analogous to male Leydig (LH -> testosterone) and Sertoli (FSH -> inhibin/ABP/spermatogenesis)."
+    },
+    {
+      "term": "Sertoli vs Leydig Cells",
+      "col2": "Sertoli (inside tubules): blood-testis barrier, AMH, Inhibin B | Leydig (interstitium): Testosterone",
+      "col3": "Spermatogenesis takes ~64-74 days",
+      "col4": "Exogenous testosterone suppresses LH/FSH -> testicular atrophy & low sperm count."
+    },
+    {
+      "term": "Fetal Shunt 1: Ductus Venosus",
+      "col2": "Umbilical vein (highest O2!) -> bypasses liver -> IVC",
+      "col3": "Becomes ligamentum venosum after birth",
+      "col4": "Single umbilical vein carries oxygenated blood; paired umbilical arteries return deoxygenated blood."
+    },
+    {
+      "term": "Fetal Shunt 2: Foramen Ovale",
+      "col2": "Right atrium -> Left atrium (bypasses high-resistance fetal lungs)",
+      "col3": "Closes functionally at birth as LA pressure > RA pressure",
+      "col4": "Becomes fossa ovalis; persistent patent foramen ovale risks paradoxical embolism."
+    },
+    {
+      "term": "Fetal Shunt 3: Ductus Arteriosus",
+      "col2": "Pulmonary artery -> Descending aorta (maintained open by PGE2)",
+      "col3": "Closes after birth (high O2 + low PGE2) -> ligamentum arteriosum",
+      "col4": "Indomethacin (NSAID) closes PDA; PGE1 (alprostadil) keeps PDA open in ductal-dependent lesions."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which hormonal event directly triggers ovulation around day 14 of a 28-day menstrual cycle?",
+      "options": [
+        "Progesterone peak",
+        "Sustained high estrogen triggering an LH surge",
+        "hCG secretion",
+        "Drop in FSH"
+      ],
+      "answerIndex": 1,
+      "answerText": "Sustained high estrogen triggering an LH surge",
+      "rationale": "High sustained estradiol flips pituitary feedback from negative to positive, inducing the ovulatory LH surge."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "During early pregnancy (first 8-10 weeks), which hormone rescues the corpus luteum so it continues producing progesterone?",
+      "options": [
+        "Prolactin",
+        "Human chorionic gonadotropin (hCG) from syncytiotrophoblast",
+        "Oxytocin",
+        "Inhibin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Human chorionic gonadotropin (hCG) from syncytiotrophoblast",
+      "rationale": "hCG mimics LH to maintain the corpus luteum until the placenta takes over progesterone production around week 10."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which fetal vessel carries the HIGHEST oxygen saturation blood directly from the placenta?",
+      "options": [
+        "Umbilical arteries",
+        "Umbilical vein",
+        "Ductus arteriosus",
+        "Superior vena cava"
+      ],
+      "answerIndex": 1,
+      "answerText": "Umbilical vein",
+      "rationale": "The single umbilical vein carries freshly oxygenated blood from the placenta through the ductus venosus to the IVC."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which medication is given to CLOSE a symptomatic patent ductus arteriosus (PDA) in a preterm newborn?",
+      "options": [
+        "Alprostadil (PGE1)",
+        "Indomethacin (NSAID)",
+        "Oxytocin",
+        "Magnesium sulfate"
+      ],
+      "answerIndex": 1,
+      "answerText": "Indomethacin (NSAID)",
+      "rationale": "Prostaglandin E2 keeps the ductus open; NSAIDs (indomethacin/ibuprofen) inhibit COX to promote ductal closure."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which testicular cells sit inside the seminiferous tubules, respond to FSH, and form the blood-testis barrier?",
+      "options": [
+        "Leydig cells",
+        "Sertoli cells",
+        "Theca cells",
+        "Spermatogonia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Sertoli cells",
+      "rationale": "Sertoli cells nurture developing sperm, secrete inhibin B and ABP, and maintain tight junctions (blood-testis barrier)."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "After birth, the fetal ductus venosus obliterates to become which adult anatomical ligament?",
+      "options": [
+        "Ligamentum teres hepatis",
+        "Ligamentum venosum",
+        "Ligamentum arteriosum",
+        "Median umbilical ligament"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ligamentum venosum",
+      "rationale": "Umbilical vein -> ligamentum teres; Ductus venosus -> ligamentum venosum; Ductus arteriosus -> ligamentum arteriosum."
+    }
+  ]
+}

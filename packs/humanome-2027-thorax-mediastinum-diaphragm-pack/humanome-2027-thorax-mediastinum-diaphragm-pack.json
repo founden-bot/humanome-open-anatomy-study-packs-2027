@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-thorax-mediastinum-diaphragm-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-thorax-mediastinum-diaphragm-pack",
+  "title": "2027 Thorax, Mediastinum, Diaphragm & Intercostal Anatomy Pack",
+  "subtitle": "Sternal angle T4 landmarks, intercostal VAN safety, mediastinal compartments, and diaphragmatic hiatus levels.",
+  "exam_focus": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+  "subjects": [
+    "Thorax Anatomy",
+    "Mediastinum",
+    "Diaphragm",
+    "Spring 2027 A&P",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Thoracic Landmark",
+    "Vertebral Level / Location",
+    "Structures Contained / Crossing",
+    "Clinical & Procedural Pearl"
+  ],
+  "records": [
+    {
+      "term": "Sternal Angle (Angle of Louis)",
+      "col2": "T4-T5 intervertebral disc",
+      "col3": "2nd rib attachment, tracheal carina, aortic arch start/end, azygos arch",
+      "col4": "Counting ribs starts at 2nd rib at the sternal angle; plane divides superior & inferior mediastinum."
+    },
+    {
+      "term": "Intercostal Neurovascular Bundle",
+      "col2": "Costal groove (inferior border of upper rib)",
+      "col3": "Vein, Artery, Nerve (VAN) from superior to inferior",
+      "col4": "Insert chest tubes & thoracentesis needles ABOVE the superior border of the lower rib."
+    },
+    {
+      "term": "Caval Opening (Diaphragm)",
+      "col2": "T8 (Central tendon)",
+      "col3": "Inferior vena cava + right phrenic nerve terminal branches",
+      "col4": "Mnemonic 'I Ate 10 Eggs At 12': IVC (8 letters) = T8."
+    },
+    {
+      "term": "Esophageal Hiatus (Diaphragm)",
+      "col2": "T10 (Right crus muscular sling)",
+      "col3": "Esophagus + anterior/posterior vagal trunks",
+      "col4": "Oesophagus (10 letters) = T10; sliding vs paraesophageal hiatal hernia site."
+    },
+    {
+      "term": "Aortic Hiatus (Diaphragm)",
+      "col2": "T12 (Posterior to median arcuate ligament)",
+      "col3": "Aorta, thoracic duct, azygos vein",
+      "col4": "Aortic hiatus (12 letters) = T12; passes behind diaphragm so contraction does not pinch aorta."
+    },
+    {
+      "term": "Anterior Mediastinum",
+      "col2": "Behind sternum, anterior to pericardium",
+      "col3": "Thymus, fat, lymph nodes (4 Ts of masses)",
+      "col4": "4 Ts of anterior mediastinal masses: Thymoma, Teratoma, Terrible lymphoma, Thyroid."
+    },
+    {
+      "term": "Left Recurrent Laryngeal Nerve",
+      "col2": "Loops under aortic arch (ligamentum arteriosum)",
+      "col3": "Intrinsic laryngeal muscles (except cricothyroid)",
+      "col4": "Aortic aneurysm or left lung apex mass can compress it -> hoarseness."
+    },
+    {
+      "term": "Thoracic Duct",
+      "col2": "Enters at T12, crosses left at T5",
+      "col3": "Drains lymph from entire body EXCEPT right head/neck/arm/thorax",
+      "col4": "Empties into junction of left internal jugular & left subclavian veins (left venous angle)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "During thoracentesis in the 8th intercostal space, where should the needle be inserted to avoid the intercostal neurovascular bundle?",
+      "options": [
+        "Just inferior to the 8th rib",
+        "Just superior to the 9th rib",
+        "Directly through the 8th costal groove",
+        "Midway between ribs 8 and 9 without angle"
+      ],
+      "answerIndex": 1,
+      "answerText": "Just superior to the 9th rib",
+      "rationale": "The VAN bundle sits in the costal groove along the inferior border of the upper rib, so staying immediately above the lower rib avoids it."
+    },
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "Which three structures pass through the aortic hiatus of the diaphragm at T12?",
+      "options": [
+        "IVC, phrenic nerve, vagus",
+        "Aorta, thoracic duct, azygos vein",
+        "Esophagus, vagal trunks, left gastric vein",
+        "Aorta, esophagus, sympathetic trunk"
+      ],
+      "answerIndex": 1,
+      "answerText": "Aorta, thoracic duct, azygos vein",
+      "rationale": "Aorta, thoracic duct, and azygos vein traverse behind the median arcuate ligament at T12."
+    },
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "At which vertebral level does the trachea bifurcate into mainstem bronchi at the carina?",
+      "options": [
+        "T2",
+        "T4-T5 (sternal angle)",
+        "T8",
+        "T10"
+      ],
+      "answerIndex": 1,
+      "answerText": "T4-T5 (sternal angle)",
+      "rationale": "The sternal angle (T4-T5) marks the tracheal bifurcation, 2nd rib articulation, and start/end of the aortic arch."
+    },
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "Where does the thoracic duct empty lymph back into the venous circulation?",
+      "options": [
+        "Right subclavian vein",
+        "Left venous angle (left IJV + left subclavian)",
+        "Azygos vein",
+        "Superior vena cava directly"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left venous angle (left IJV + left subclavian)",
+      "rationale": "The thoracic duct drains into the junction of the left internal jugular and left subclavian veins."
+    },
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "Which nerve loops beneath the aortic arch near the ligamentum arteriosum?",
+      "options": [
+        "Right recurrent laryngeal nerve",
+        "Left recurrent laryngeal nerve",
+        "Left phrenic nerve",
+        "Thoracodorsal nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left recurrent laryngeal nerve",
+      "rationale": "The left recurrent laryngeal nerve loops under the aortic arch; the right loops under the right subclavian artery."
+    },
+    {
+      "section": "Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing",
+      "prompt": "The classic '4 Ts' differential diagnosis applies to masses found in which mediastinal compartment?",
+      "options": [
+        "Anterior mediastinum",
+        "Middle mediastinum",
+        "Posterior mediastinum",
+        "Pleural cavity"
+      ],
+      "answerIndex": 0,
+      "answerText": "Anterior mediastinum",
+      "rationale": "Thymoma, Teratoma, Terrible lymphoma, and Thyroid mass occur in the anterior mediastinum."
+    }
+  ]
+}

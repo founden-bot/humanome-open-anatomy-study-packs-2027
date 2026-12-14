@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-mcat-genetics-molecular-biology-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-1-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-mcat-genetics-molecular-biology-pack",
+  "title": "2027 MCAT Molecular Biology, Transcription, Operons & Genetics Pack",
+  "subtitle": "DNA replication, eukaryotic RNA processing, lac/trp operons, Hardy-Weinberg equilibrium, and PCR/blotting techniques.",
+  "exam_focus": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+  "subjects": [
+    "MCAT Genetics",
+    "Molecular Biology",
+    "Pre-Med",
+    "Lab Techniques",
+    "MCAT 2027"
+  ],
+  "columns": [
+    "Molecular Concept",
+    "Core Mechanism / Equation",
+    "Key Enzymes / Elements",
+    "MCAT High-Yield Trap"
+  ],
+  "records": [
+    {
+      "term": "DNA Replication Polarity",
+      "col2": "Synthesis ALWAYS 5' -> 3'; template read 3' -> 5'",
+      "col3": "Helicase, Primase, DNA Pol III (prok), Ligase",
+      "col4": "Leading strand continuous; lagging strand uses Okazaki fragments; telomerase extends 3' ends."
+    },
+    {
+      "term": "Eukaryotic mRNA Processing",
+      "col2": "5' 7-methylguanosine cap, 3' poly-A tail, splicing",
+      "col3": "Spliceosome (snRNPs) removes introns, joins exons",
+      "col4": "Alternative splicing allows ONE gene to produce multiple distinct protein isoforms."
+    },
+    {
+      "term": "Lac Operon (Inducible)",
+      "col2": "Active ONLY when lactose PRESENT and glucose ABSENT",
+      "col3": "Allolactose removes repressor; low glucose -> high cAMP-CAP",
+      "col4": "High glucose suppresses adenylyl cyclase -> low cAMP -> minimal transcription even with lactose."
+    },
+    {
+      "term": "Epigenetic Regulation",
+      "col2": "Histone acetylation (HATs) -> euchromatin (active)",
+      "col3": "Histone deacetylation (HDACs) & DNA methylation -> heterochromatin",
+      "col4": "Acetylation neutralizes positive lysine charges, loosening DNA-histone grip."
+    },
+    {
+      "term": "Hardy-Weinberg Equilibrium",
+      "col2": "p + q = 1; p^2 + 2pq + q^2 = 1",
+      "col3": "Carrier frequency = 2pq; autosomal recessive disease = q^2",
+      "col4": "Requires large population, random mating, no mutation, no migration, no selection."
+    },
+    {
+      "term": "X-Linked Recessive Inheritance",
+      "col2": "No male-to-male transmission; affects males >> females",
+      "col3": "Carrier mothers transmit to 50% of sons",
+      "col4": "All daughters of an affected father are obligate carriers."
+    },
+    {
+      "term": "Blotting Techniques (SNOW DROP)",
+      "col2": "Southern = DNA, Northern = RNA, Western = Protein",
+      "col3": "ELISA uses enzyme-linked antibody detection",
+      "col4": "RT-PCR converts mRNA to cDNA (intron-free!) to quantify gene expression."
+    },
+    {
+      "term": "CRISPR-Cas9 & Cloning",
+      "col2": "Guide RNA directs Cas9 endonuclease to target DNA",
+      "col3": "Restriction enzymes cut palindromic sequences",
+      "col4": "cDNA libraries contain ONLY expressed exons (no introns, no promoters)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Under which growth condition is transcription of the bacterial lac operon MAXIMAL?",
+      "options": [
+        "High glucose, high lactose",
+        "Low glucose, high lactose",
+        "Low glucose, no lactose",
+        "High glucose, no lactose"
+      ],
+      "answerIndex": 1,
+      "answerText": "Low glucose, high lactose",
+      "rationale": "Lactose removes the lac repressor while low glucose elevates cAMP-CAP to maximally recruit RNA polymerase."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "An autosomal recessive condition affects 1 in 10,000 newborns. Assuming Hardy-Weinberg equilibrium, what is the approximate carrier frequency (2pq)?",
+      "options": [
+        "1 in 100",
+        "1 in 50 (2%)",
+        "1 in 500",
+        "1 in 10,000"
+      ],
+      "answerIndex": 1,
+      "answerText": "1 in 50 (2%)",
+      "rationale": "q^2 = 1/10,000 -> q = 1/100 = 0.01; p ~ 0.99; carrier frequency 2pq ~ 2(0.99)(0.01) ~ 0.02 (1 in 50)."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "How does histone acetyltransferase (HAT) activity affect chromatin structure and gene transcription?",
+      "options": [
+        "Condenses DNA into heterochromatin, silencing genes",
+        "Neutralizes lysine positive charges, opening euchromatin and increasing transcription",
+        "Methylates cytosine bases",
+        "Degrades mRNA poly-A tails"
+      ],
+      "answerIndex": 1,
+      "answerText": "Neutralizes lysine positive charges, opening euchromatin and increasing transcription",
+      "rationale": "Acetylation removes positive charge from histone lysines, weakening attraction to negatively charged DNA."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Which lab assay directly measures the level of a specific mRNA transcript in tissue samples?",
+      "options": [
+        "Southern blot",
+        "Northern blot or RT-qPCR",
+        "Western blot",
+        "SDS-PAGE"
+      ],
+      "answerIndex": 1,
+      "answerText": "Northern blot or RT-qPCR",
+      "rationale": "SNOW DROP: Southern = DNA, Northern = RNA, Western = Protein."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "A pedigree shows affected males in every other generation, carrier females, and ZERO male-to-male transmission. What is the most likely inheritance pattern?",
+      "options": [
+        "Autosomal dominant",
+        "X-linked recessive",
+        "Mitochondrial",
+        "Y-linked"
+      ],
+      "answerIndex": 1,
+      "answerText": "X-linked recessive",
+      "rationale": "Fathers pass Y (never X) to sons, ruling out male-to-male transmission in X-linked recessive traits."
+    },
+    {
+      "section": "2027 MCAT Biological & Biochemical Foundations (B/B)",
+      "prompt": "Why does a cDNA library lack introns compared to a genomic DNA library?",
+      "options": [
+        "Restriction enzymes destroy introns",
+        "cDNA is reverse-transcribed from mature, spliced mRNA",
+        "PCR skips introns automatically",
+        "Prokaryotes remove eukaryotic introns"
+      ],
+      "answerIndex": 1,
+      "answerText": "cDNA is reverse-transcribed from mature, spliced mRNA",
+      "rationale": "Reverse transcriptase uses mature spliced mRNA as its template to synthesize intron-free cDNA."
+    }
+  ]
+}

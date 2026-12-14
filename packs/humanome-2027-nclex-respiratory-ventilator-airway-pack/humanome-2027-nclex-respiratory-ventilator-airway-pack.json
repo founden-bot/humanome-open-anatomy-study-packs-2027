@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-nclex-respiratory-ventilator-airway-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-nclex-respiratory-ventilator-airway-pack",
+  "title": "2027 Next-Gen NCLEX-RN Oxygenation, Chest Tubes & Respiratory Care Pack",
+  "subtitle": "Chest tube chamber troubleshooting, ventilator high vs low alarms, ARDS/PE cues, and O2 delivery devices.",
+  "exam_focus": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+  "subjects": [
+    "Next-Gen NCLEX-RN",
+    "Chest Tubes",
+    "Mechanical Ventilation",
+    "Respiratory Nursing",
+    "2027 NCLEX"
+  ],
+  "columns": [
+    "Clinical Scenario / Device",
+    "Expected Normal Finding",
+    "Abnormal Cue / Red Flag",
+    "Immediate NCLEX Nursing Action"
+  ],
+  "records": [
+    {
+      "term": "Chest Tube: Water-Seal Chamber",
+      "col2": "Gentle tidaling (fluctuation) with respirations",
+      "col3": "Continuous bubbling in water-seal chamber = AIR LEAK",
+      "col4": "Check tubing connections; NEVER clamp chest tube routinely (risks tension pneumothorax)."
+    },
+    {
+      "term": "Chest Tube: Dislodged from Chest",
+      "col2": "Occlusive dressing intact",
+      "col3": "Tube pulled out of thorax -> open sucking wound",
+      "col4": "Apply sterile petroleum gauze taped on 3 SIDES (flutter valve) and notify provider."
+    },
+    {
+      "term": "Chest Tube: Disconnected from Unit",
+      "col2": "Closed drainage below chest level",
+      "col3": "Tubing pulled off drainage collection unit",
+      "col4": "Submerge sterile tube end 1-2 inches into sterile water immediately to re-establish seal."
+    },
+    {
+      "term": "Chest Tube: Drainage Output",
+      "col2": "Serosanguinous, slowing over time",
+      "col3": "Bright red drainage >100 mL/hr (or >200 mL first hour)",
+      "col4": "Notify surgeon immediately for active intrathoracic hemorrhage; assess vitals."
+    },
+    {
+      "term": "Ventilator HIGH-Pressure Alarm",
+      "col2": "Normal peak airway pressure <30 cmH2O",
+      "col3": "Kinked tube, secretions/mucus plug, biting ETT, bronchospasm, pneumothorax",
+      "col4": "Assess patient first! Suction airway, unkink tubing, insert bite block, check breath sounds."
+    },
+    {
+      "term": "Ventilator LOW-Pressure Alarm",
+      "col2": "Closed circuit intact",
+      "col3": "Tubing disconnection, cuff leak, accidental extubation",
+      "col4": "Reconnect circuit immediately; if patient in distress, bag-valve-mask with 100% O2."
+    },
+    {
+      "term": "Tension Pneumothorax",
+      "col2": "Bilateral equal breath sounds, midline trachea",
+      "col3": "Absent unilateral breath sounds, JVD, hypotension, tracheal deviation (late)",
+      "col4": "Prepare for immediate needle decompression (2nd ICS MCL or 4th-5th ICS anterior axillary) -> chest tube."
+    },
+    {
+      "term": "COPD Oxygenation Target",
+      "col2": "SpO2 88% to 92% (Venturi mask for precise FiO2)",
+      "col3": "Over-oxygenation (SpO2 100%) worsens V/Q mismatch & Haldane CO2 retention",
+      "col4": "Titrate O2 gently to 88-92%; monitor mental status for CO2 narcosis."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "A nurse observes continuous vigorous bubbling in the water-seal chamber of a chest tube system. What does this indicate?",
+      "options": [
+        "Normal suction function",
+        "An air leak in the system or pleural space",
+        "Full lung re-expansion",
+        "Clotted drainage tubing"
+      ],
+      "answerIndex": 1,
+      "answerText": "An air leak in the system or pleural space",
+      "rationale": "Gentle bubbling belongs in the suction control chamber; continuous bubbling in the water-seal chamber indicates an air leak."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "A chest tube accidentally pulls completely out of the patient's chest wall. What is the nurse's immediate action?",
+      "options": [
+        "Reinsert the chest tube",
+        "Cover the insertion site with sterile occlusive gauze taped on 3 sides",
+        "Clamp the tube and wait",
+        "Place the patient Trendelenburg"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cover the insertion site with sterile occlusive gauze taped on 3 sides",
+      "rationale": "Taping on 3 sides creates a one-way flutter valve letting air escape on expiration without entering on inspiration."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "Which condition triggers a mechanical ventilator's HIGH-pressure alarm?",
+      "options": [
+        "Disconnected ventilator tubing",
+        "Mucus plug obstructing the endotracheal tube",
+        "Deflated ETT cuff",
+        "Power outage"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mucus plug obstructing the endotracheal tube",
+      "rationale": "High-pressure alarms reflect increased airway resistance or decreased compliance (secretions, kinking, biting, pneumothorax); disconnects trigger LOW-pressure alarms."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "A chest tube disconnects from the collection chamber, leaving the distal tubing open to air. What should the nurse do immediately?",
+      "options": [
+        "Clamp the chest tube permanently",
+        "Place the sterile end into 1-2 inches of sterile water",
+        "Leave open to air while calling provider",
+        "Remove the chest tube"
+      ],
+      "answerIndex": 1,
+      "answerText": "Place the sterile end into 1-2 inches of sterile water",
+      "rationale": "Submerging the end in sterile water creates an instant temporary water seal to prevent lung collapse."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "What is the safest target SpO2 range for a hospitalized patient with chronic CO2-retaining COPD?",
+      "options": [
+        "98%-100%",
+        "88%-92%",
+        "80%-84%",
+        "96%-99%"
+      ],
+      "answerIndex": 1,
+      "answerText": "88%-92%",
+      "rationale": "Targeting 88%-92% (often via Venturi mask) prevents hypoxic injury while avoiding hyperoxic CO2 retention."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical",
+      "prompt": "Which finding is an early versus late sign of a tension pneumothorax?",
+      "options": [
+        "Tracheal deviation is early; tachycardia is late",
+        "Absent unilateral breath sounds & dyspnea are early; tracheal deviation is late",
+        "Bradycardia is early",
+        "Crackles are diagnostic"
+      ],
+      "answerIndex": 1,
+      "answerText": "Absent unilateral breath sounds & dyspnea are early; tracheal deviation is late",
+      "rationale": "Never wait for tracheal deviation (a late, pre-arrest sign) to act on absent unilateral breath sounds with hypotension."
+    }
+  ]
+}

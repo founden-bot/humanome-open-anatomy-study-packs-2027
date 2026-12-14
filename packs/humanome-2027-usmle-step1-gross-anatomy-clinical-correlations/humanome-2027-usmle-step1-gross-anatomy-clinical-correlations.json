@@ -1,0 +1,227 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-usmle-step1-gross-anatomy-clinical-correlations",
+  "title": "2027 USMLE Step 1 Gross Anatomy & Nerve Lesion Correlations Pack",
+  "subtitle": "High-yield brachial plexus palsies, humeral fracture nerves, skull base syndromes, inguinal hernias, and Step 1 clinical vignettes.",
+  "exam_focus": "USMLE Step 1, COMLEX Level 1 & Medical School Gross Anatomy",
+  "subjects": [
+    "USMLE Step 1",
+    "Gross Anatomy",
+    "Brachial Plexus",
+    "Nerve Lesions",
+    "Clinical Correlations 2027"
+  ],
+  "columns": [
+    "Anatomical Lesion / Structure",
+    "Region",
+    "Classic Presentation",
+    "High-Yield Step 1 Correlation"
+  ],
+  "records": [
+    {
+      "term": "Erb-Duchenne Palsy (C5-C6 Upper Trunk)",
+      "col2": "Brachial Plexus",
+      "col3": "Waiter's Tip Deformity",
+      "col4": "Loss of deltoid, supraspinatus, biceps, brachioradialis -> arm adducted, internally rotated, pronated."
+    },
+    {
+      "term": "Klumpke Palsy (C8-T1 Lower Trunk)",
+      "col2": "Brachial Plexus",
+      "col3": "Total Claw Hand + Horner Syndrome",
+      "col4": "Upward traction on arm; paralyzes intrinsic hand muscles (ulnar/median); T1 sympathetic injury -> ptosis/miosis."
+    },
+    {
+      "term": "Surgical Neck vs Midshaft Humerus Fracture",
+      "col2": "Upper Limb Nerves",
+      "col3": "Axillary Nerve vs Radial Nerve",
+      "col4": "Surgical neck -> flattened deltoid/regimental badge; Midshaft (radial groove) -> wrist drop."
+    },
+    {
+      "term": "Long Thoracic Nerve (C5-C7)",
+      "col2": "Thoracic / Axilla",
+      "col3": "Serratus Anterior -> Winged Scapula",
+      "col4": "Injured in axillary lymph node dissection or chest tube placement ('C5, 6, 7 keep the wings from heaven')."
+    },
+    {
+      "term": "Common Fibular (Peroneal) Nerve at Fibular Neck",
+      "col2": "Lower Limb Nerves",
+      "col3": "Foot Drop (Steppage Gait)",
+      "col4": "Loss of dorsiflexion (deep fibular) and eversion (superficial fibular) + dorsum of foot sensory loss."
+    },
+    {
+      "term": "Superior Gluteal Nerve (L4-S1)",
+      "col2": "Hip Abductors",
+      "col3": "Trendelenburg Sign",
+      "col4": "Gluteus medius/minimus weakness; pelvis drops on CONTRALATERAL side when standing on affected leg."
+    },
+    {
+      "term": "Middle Meningeal Artery at Pterion",
+      "col2": "Cranial Trauma",
+      "col3": "Epidural Hematoma",
+      "col4": "Biconvex (lens-shaped) hyperdensity on CT not crossing suture lines; lucid interval followed by rapid decline."
+    },
+    {
+      "term": "Cavernous Sinus Syndrome",
+      "col2": "Skull Base / Neuro",
+      "col3": "CN III, IV, V1, V2, VI + ICA",
+      "col4": "CN VI runs centrally beside internal carotid artery and is affected first -> lateral gaze palsy."
+    },
+    {
+      "term": "Direct vs Indirect Inguinal Hernia",
+      "col2": "Abdominal Wall",
+      "col3": "Medial vs Lateral to Inferior Epigastric Vessels",
+      "col4": "Indirect goes through deep ring (lateral to IEV, congenital patent processus); Direct through Hesselbach triangle."
+    },
+    {
+      "term": "Recurrent Laryngeal Nerve Injury",
+      "col2": "Neck / Thorax",
+      "col3": "Left loops under Aortic Arch; Right under Subclavian",
+      "col4": "Unilateral injury -> hoarseness; bilateral injury (thyroidectomy) -> aphonia and airway obstruction."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1 Pin Check",
+      "prompt": "A midshaft humeral fracture causes wrist drop and diminished sensation over the first dorsal web space. Which nerve is injured?",
+      "options": [
+        "Axillary nerve",
+        "Radial nerve",
+        "Median nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Radial nerve",
+      "rationale": "The radial nerve courses directly through the radial groove of the posterior humerus alongside the profunda brachii artery."
+    },
+    {
+      "section": "USMLE Step 1 Pin Check",
+      "prompt": "During pelvic surgery, an arterial bleeder lies immediately anterior to the ureter at the pelvic brim. Which structure is at risk under the uterine artery?",
+      "options": [
+        "Internal pudendal nerve",
+        "Ureter",
+        "Obturator artery",
+        "External iliac vein"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ureter",
+      "rationale": "Water (ureter) passes under the bridge (uterine artery) roughly 2 cm lateral to the cervix."
+    },
+    {
+      "section": "USMLE Step 1 Pin Check",
+      "prompt": "A patient has hoarseness after a left upper lobectomy near the ligamentum arteriosum. Which nerve loops beneath the aortic arch here?",
+      "options": [
+        "Left phrenic nerve",
+        "Left recurrent laryngeal nerve",
+        "Right recurrent laryngeal nerve",
+        "Greater splanchnic nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Left recurrent laryngeal nerve",
+      "rationale": "The left recurrent laryngeal nerve hooks beneath the aortic arch just lateral to the ligamentum arteriosum."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which parts of a neuron receive signals from other neurons?",
+      "options": [
+        "Axon terminals",
+        "Dendrites",
+        "Myelin sheath",
+        "Nodes of Ranvier"
+      ],
+      "answerIndex": 1,
+      "answerText": "Dendrites",
+      "rationale": "The dendrites and the cell body receive input; the axon carries the impulse away to its terminals."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "The gaps in the myelin sheath, where the impulse jumps from one to the next, are the:",
+      "options": [
+        "Synaptic clefts",
+        "Axon hillocks",
+        "Schwann cells",
+        "Nodes of Ranvier"
+      ],
+      "answerIndex": 3,
+      "answerText": "Nodes of Ranvier",
+      "rationale": "In saltatory conduction the action potential jumps from node to node of Ranvier, which makes myelinated axons much faster."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which cells myelinate axons in the peripheral nervous system?",
+      "options": [
+        "Oligodendrocytes",
+        "Schwann cells",
+        "Astrocytes",
+        "Microglia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Schwann cells",
+      "rationale": "Schwann cells wrap peripheral axons, one segment each; oligodendrocytes myelinate axons in the brain and spinal cord."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Repolarization after an action potential is caused mainly by:",
+      "options": [
+        "Sodium entering the cell",
+        "Calcium entering the cell",
+        "Potassium leaving the cell",
+        "Chloride leaving the cell"
+      ],
+      "answerIndex": 2,
+      "answerText": "Potassium leaving the cell",
+      "rationale": "As the sodium channels close, voltage-gated potassium channels open and potassium leaves, making the inside negative again."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which pump keeps sodium high outside and potassium high inside a resting neuron?",
+      "options": [
+        "The calcium pump",
+        "The proton pump",
+        "The chloride shift",
+        "The sodium-potassium pump"
+      ],
+      "answerIndex": 3,
+      "answerText": "The sodium-potassium pump",
+      "rationale": "The sodium-potassium pump uses ATP to move 3 sodium ions out and 2 potassium ions in, keeping the gradients that every impulse depends on."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "A neuron that carries signals from sensory receptors toward the central nervous system is:",
+      "options": [
+        "Efferent (motor)",
+        "An interneuron",
+        "Afferent (sensory)",
+        "Preganglionic"
+      ],
+      "answerIndex": 2,
+      "answerText": "Afferent (sensory)",
+      "rationale": "Afferent neurons carry input toward the brain and spinal cord; efferent neurons carry commands out to muscles and glands; interneurons connect them."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "USMLE Step 1 Gross Anatomy 3D Pin Hub",
+      "url": "https://humanome.co/exam-prep/usmle-step-1-gross-anatomy?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-usmle"
+    },
+    {
+      "label": "Unlock Humanome Pro (All 3D Layers & Dissection Drills)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-usmle"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "AnKing Step 1 & Anatomy Decks (AnkiHub)",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_usmle"
+    },
+    {
+      "label": "Netter Atlas of Human Anatomy (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-netter?surface=openweb_pack_usmle"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

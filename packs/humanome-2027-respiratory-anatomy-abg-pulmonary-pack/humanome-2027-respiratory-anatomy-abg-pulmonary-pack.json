@@ -1,0 +1,422 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-respiratory-anatomy-abg-pulmonary-pack",
+  "title": "2027 Respiratory Anatomy, Spirometry & ABG Interpretation Pack",
+  "subtitle": "Conducting vs respiratory zones, lung volumes, O2-hemoglobin shifts, Winter formula ABGs, and respiratory practice questions.",
+  "exam_focus": "A&P II, Next-Gen NCLEX-RN, Respiratory Care & USMLE",
+  "subjects": [
+    "Respiratory System",
+    "ABG Interpretation",
+    "Spirometry",
+    "Pulmonary Physiology",
+    "NCLEX 2027"
+  ],
+  "columns": [
+    "Structure / Concept",
+    "Domain",
+    "Key Value / Rule",
+    "Clinical & Board Correlation"
+  ],
+  "records": [
+    {
+      "term": "Conducting vs Respiratory Zone",
+      "col2": "Airway Anatomy",
+      "col3": "Trachea-Terminal vs Resp Bronchioles-Alveoli",
+      "col4": "Conducting zone = anatomic dead space (~150 mL); gas exchange starts at respiratory bronchioles."
+    },
+    {
+      "term": "Type I vs Type II Pneumocytes",
+      "col2": "Alveolar Histology",
+      "col3": "97% surface area vs Surfactant",
+      "col4": "Type I: thin squamous for diffusion; Type II: lamellar bodies secrete DPPC surfactant, reduce surface tension."
+    },
+    {
+      "term": "Tidal Volume (TV) & Vital Capacity (VC)",
+      "col2": "Spirometry",
+      "col3": "TV ~500 mL | VC = IRV+TV+ERV",
+      "col4": "Residual Volume (RV) and FRC cannot be measured by simple spirometry (require helium dilution/plethysmography)."
+    },
+    {
+      "term": "FEV1/FVC Ratio",
+      "col2": "Obstructive vs Restrictive",
+      "col3": "<0.70 Obstructive | >=0.80 Restrictive",
+      "col4": "COPD/Asthma decrease FEV1/FVC and increase TLC/RV; Pulmonary fibrosis decreases all volumes."
+    },
+    {
+      "term": "Right Shift of O2-Hb Curve",
+      "col2": "Oxygen Unloading (CADET)",
+      "col3": "Increased CO2, Acid, 2,3-BPG, Exercise, Temp",
+      "col4": "Decreases Hb affinity for O2 so tissues receive more O2 during exercise/acidosis (Bohr effect)."
+    },
+    {
+      "term": "Metabolic Acidosis (Winter Formula)",
+      "col2": "ABG Interpretation",
+      "col3": "pH <7.35, HCO3 <22",
+      "col4": "Expected PaCO2 = 1.5(HCO3) + 8 (+/-2). Check Anion Gap (MUDPILES) vs Non-AG (diarrhea, RTA)."
+    },
+    {
+      "term": "Respiratory Acidosis vs Alkalosis",
+      "col2": "ABG Interpretation",
+      "col3": "PaCO2 >45 vs PaCO2 <35",
+      "col4": "Acidosis: hypoventilation (opioids, COPD). Alkalosis: hyperventilation (PE, anxiety, salicylates)."
+    },
+    {
+      "term": "Alveolar Gas Equation (A-a Gradient)",
+      "col2": "Hypoxemia Workup",
+      "col3": "PAO2 = 150 - PaCO2/0.8",
+      "col4": "Normal A-a <15 mmHg (hypoventilation/altitude). Elevated A-a: V/Q mismatch, shunt, diffusion defect."
+    },
+    {
+      "term": "Right Mainstem Bronchus",
+      "col2": "Gross Anatomy",
+      "col3": "Wider, shorter, more vertical",
+      "col4": "Most common site for aspirated foreign bodies (especially superior segment RLL when supine)."
+    },
+    {
+      "term": "Diaphragm Innervation & Apertures",
+      "col2": "C3, C4, C5 (Phrenic Nerve)",
+      "col3": "T8 IVC | T10 Esophagus | T12 Aorta",
+      "col4": "'I Ate 10 Eggs At 12': IVC (T8), Esophagus+Vagus (T10), Aorta+Thoracic duct+Azygos (T12)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The airway",
+      "prompt": "What do the nasal conchae do?",
+      "options": [
+        "Make all of the mucus of the nose",
+        "Close the airway during swallowing",
+        "Swirl the incoming air so it is warmed, moistened and cleaned",
+        "Produce the sound of the voice"
+      ],
+      "answerIndex": 2,
+      "answerText": "Swirl the incoming air so it is warmed, moistened and cleaned",
+      "rationale": "The conchae are scroll-shaped bones that make air tumble over the warm, moist lining of the nose, which cleans, warms and humidifies it."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Which part of the pharynx, behind the mouth, carries both food and air?",
+      "options": [
+        "Nasopharynx",
+        "Larynx",
+        "Trachea",
+        "Oropharynx"
+      ],
+      "answerIndex": 3,
+      "answerText": "Oropharynx",
+      "rationale": "The oropharynx behind the mouth carries both; the nasopharynx carries only air, and the laryngopharynx leads to both the larynx and the esophagus."
+    },
+    {
+      "section": "The airway",
+      "prompt": "The vocal folds are in the:",
+      "options": [
+        "Larynx",
+        "Pharynx",
+        "Trachea",
+        "Main bronchi"
+      ],
+      "answerIndex": 0,
+      "answerText": "Larynx",
+      "rationale": "The larynx, the voice box, holds the vocal folds, which vibrate as air passes between them."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Why are the cartilage rings of the trachea open at the back?",
+      "options": [
+        "So air can leak out",
+        "To hold the thyroid gland",
+        "So the esophagus behind them can expand when you swallow",
+        "To make the trachea rigid"
+      ],
+      "answerIndex": 2,
+      "answerText": "So the esophagus behind them can expand when you swallow",
+      "rationale": "The C-shaped rings of hyaline cartilage hold the trachea open, and the open back, bridged by smooth muscle, lets the esophagus bulge forward as food passes."
+    },
+    {
+      "section": "The airway",
+      "prompt": "Which main bronchus is wider, shorter and more vertical, so that an inhaled object usually lodges in it?",
+      "options": [
+        "Left main bronchus",
+        "Both equally",
+        "Right main bronchus",
+        "The middle lobar bronchus"
+      ],
+      "answerIndex": 2,
+      "answerText": "Right main bronchus",
+      "rationale": "The right main bronchus is wider, shorter and steeper than the left, so an aspirated object more often goes into the right lung."
+    },
+    {
+      "section": "The airway",
+      "prompt": "The ridge of cartilage where the trachea divides into the two main bronchi is the:",
+      "options": [
+        "Epiglottis",
+        "Hilum",
+        "Carina",
+        "Glottis"
+      ],
+      "answerIndex": 2,
+      "answerText": "Carina",
+      "rationale": "The carina sits at the split of the trachea; its lining is very sensitive and sets off coughing."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "How many lobes does the left lung have?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answerIndex": 0,
+      "answerText": "Two",
+      "rationale": "The left lung has two lobes and a cardiac notch for the heart; the right lung has three."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "The membrane that lines the chest wall and covers each lung is the:",
+      "options": [
+        "Pleura",
+        "Pericardium",
+        "Peritoneum",
+        "Mediastinum"
+      ],
+      "answerIndex": 0,
+      "answerText": "Pleura",
+      "rationale": "The parietal pleura lines the chest wall and the visceral pleura covers the lung; the fluid between them lets the lungs glide as you breathe."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "Where do the bronchi, the pulmonary vessels and the nerves enter each lung?",
+      "options": [
+        "The apex",
+        "The base",
+        "The hilum",
+        "The costal surface"
+      ],
+      "answerIndex": 2,
+      "answerText": "The hilum",
+      "rationale": "Everything enters and leaves each lung at the hilum, on its medial surface, together forming the root of the lung."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "Which airways open into the alveoli?",
+      "options": [
+        "Lobar bronchi",
+        "Respiratory bronchioles and alveolar ducts",
+        "Main bronchi",
+        "Segmental bronchi"
+      ],
+      "answerIndex": 1,
+      "answerText": "Respiratory bronchioles and alveolar ducts",
+      "rationale": "Terminal bronchioles lead into respiratory bronchioles and alveolar ducts, which open into the alveolar sacs where gas exchange happens."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "Which cells make up most of the alveolar wall, thin enough for gases to cross?",
+      "options": [
+        "Type II alveolar cells",
+        "Goblet cells",
+        "Alveolar macrophages",
+        "Type I alveolar cells"
+      ],
+      "answerIndex": 3,
+      "answerText": "Type I alveolar cells",
+      "rationale": "Flat type I cells form most of the alveolar surface; type II cells secrete surfactant, and macrophages clear dust and microbes."
+    },
+    {
+      "section": "The lungs",
+      "prompt": "How does surfactant help the lungs?",
+      "options": [
+        "It carries oxygen",
+        "It lowers surface tension so the alveoli do not collapse",
+        "It produces mucus",
+        "It kills bacteria"
+      ],
+      "answerIndex": 1,
+      "answerText": "It lowers surface tension so the alveoli do not collapse",
+      "rationale": "Surfactant lowers the surface tension of the fluid lining the alveoli, so they stay open as you breathe out; premature babies who lack it struggle to breathe."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "When the diaphragm and the external intercostals contract, the pressure in the lungs:",
+      "options": [
+        "Rises above atmospheric pressure, and air flows out",
+        "Does not change",
+        "Rises, and air flows in",
+        "Falls below atmospheric pressure, and air flows in"
+      ],
+      "answerIndex": 3,
+      "answerText": "Falls below atmospheric pressure, and air flows in",
+      "rationale": "Contraction enlarges the chest, so the pressure in the lungs falls below the atmosphere's and air flows in."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "Quiet breathing out is mainly:",
+      "options": [
+        "Active, using the abdominal muscles",
+        "Passive, from the elastic recoil of the lungs and the chest wall",
+        "Caused by the external intercostals contracting",
+        "Caused by the diaphragm contracting"
+      ],
+      "answerIndex": 1,
+      "answerText": "Passive, from the elastic recoil of the lungs and the chest wall",
+      "rationale": "At rest the diaphragm relaxes and the stretched lungs and chest wall recoil; forced expiration recruits the abdominal muscles and the internal intercostals."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "The most air a person can breathe out after the deepest possible breath in is the:",
+      "options": [
+        "Tidal volume",
+        "Residual volume",
+        "Inspiratory reserve volume",
+        "Vital capacity"
+      ],
+      "answerIndex": 3,
+      "answerText": "Vital capacity",
+      "rationale": "Vital capacity is the tidal volume plus the inspiratory and expiratory reserve volumes; a residual volume always stays in the lungs."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "The air left in the lungs after the most forceful breath out is the:",
+      "options": [
+        "Tidal volume",
+        "Residual volume",
+        "Expiratory reserve volume",
+        "Dead space"
+      ],
+      "answerIndex": 1,
+      "answerText": "Residual volume",
+      "rationale": "Residual volume, about 1.2 liters, cannot be breathed out; it keeps the alveoli from collapsing."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "The air in the nose, the trachea and the bronchi, which never reaches the alveoli, is the:",
+      "options": [
+        "Residual volume",
+        "Vital capacity",
+        "Minute ventilation",
+        "Anatomical dead space"
+      ],
+      "answerIndex": 3,
+      "answerText": "Anatomical dead space",
+      "rationale": "About 150 mL of each breath fills the conducting airways and takes no part in gas exchange."
+    },
+    {
+      "section": "Breathing",
+      "prompt": "Where is the basic rhythm of breathing generated?",
+      "options": [
+        "In the cerebellum",
+        "In the hypothalamus",
+        "In the cerebral cortex",
+        "In the medulla oblongata"
+      ],
+      "answerIndex": 3,
+      "answerText": "In the medulla oblongata",
+      "rationale": "Neurons of the medulla oblongata set the basic rhythm, adjusted by centers in the pons and by chemoreceptors that sense carbon dioxide and oxygen."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "Oxygen moves from the alveoli into the blood by:",
+      "options": [
+        "Active transport",
+        "Osmosis",
+        "Simple diffusion, down its partial pressure gradient",
+        "Filtration"
+      ],
+      "answerIndex": 2,
+      "answerText": "Simple diffusion, down its partial pressure gradient",
+      "rationale": "Gases cross the respiratory membrane by diffusion, each from its higher to its lower partial pressure; no energy is spent."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "How is most oxygen carried in the blood?",
+      "options": [
+        "Dissolved in plasma",
+        "As bicarbonate",
+        "Bound to hemoglobin in red blood cells",
+        "Bound to albumin"
+      ],
+      "answerIndex": 2,
+      "answerText": "Bound to hemoglobin in red blood cells",
+      "rationale": "About 98% of the oxygen in blood rides on hemoglobin; only about 2% is dissolved in the plasma."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "Why is carbon monoxide dangerous?",
+      "options": [
+        "It binds hemoglobin far more tightly than oxygen does",
+        "It dissolves the alveoli",
+        "It paralyzes the diaphragm",
+        "It raises the blood's pH"
+      ],
+      "answerIndex": 0,
+      "answerText": "It binds hemoglobin far more tightly than oxygen does",
+      "rationale": "Carbon monoxide binds hemoglobin about 200 times more strongly than oxygen, so the blood can carry far less oxygen."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "Which enzyme in red blood cells speeds the reaction of carbon dioxide with water to form carbonic acid?",
+      "options": [
+        "Amylase",
+        "Pepsin",
+        "Carbonic anhydrase",
+        "Lipase"
+      ],
+      "answerIndex": 2,
+      "answerText": "Carbonic anhydrase",
+      "rationale": "Carbonic anhydrase makes carbonic acid from CO2 and water; it splits into bicarbonate and hydrogen ions, the main form in which CO2 is carried."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "Breathing too fast and deep (hyperventilating) makes the blood:",
+      "options": [
+        "More acidic (respiratory acidosis)",
+        "More alkaline (respiratory alkalosis)",
+        "Lower in oxygen",
+        "Higher in carbon dioxide"
+      ],
+      "answerIndex": 1,
+      "answerText": "More alkaline (respiratory alkalosis)",
+      "rationale": "Hyperventilation blows off carbon dioxide, so less carbonic acid forms and the blood's pH rises."
+    },
+    {
+      "section": "Gas exchange and transport",
+      "prompt": "In active muscle, the oxygen-hemoglobin dissociation curve shifts to the right. This means hemoglobin:",
+      "options": [
+        "Releases oxygen to the tissues more easily",
+        "Holds oxygen more tightly",
+        "Carries carbon monoxide instead",
+        "Stops carrying oxygen"
+      ],
+      "answerIndex": 0,
+      "answerText": "Releases oxygen to the tissues more easily",
+      "rationale": "More carbon dioxide and acid (the Bohr effect) and more heat lower hemoglobin's hold on oxygen, so it unloads more oxygen where it is needed."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Interactive 3D Respiratory System & Practice Test",
+      "url": "https://humanome.co/respiratory-system-practice-test?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-respiratory"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-respiratory"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Next-Gen NCLEX-RN Prep & ABG Drills (NCLEXDeck)",
+      "url": "https://humanome.co/go/nclexdeck?surface=openweb_pack_resp"
+    },
+    {
+      "label": "Nursing Exam Plans: CNA, LPN, RN, NP (NurseLearn)",
+      "url": "https://humanome.co/go/nurselearn?surface=openweb_pack_resp"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

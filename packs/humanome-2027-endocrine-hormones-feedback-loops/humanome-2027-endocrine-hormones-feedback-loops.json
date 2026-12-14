@@ -1,0 +1,390 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-endocrine-hormones-feedback-loops",
+  "title": "2027 Endocrine Glands, Hormones & Feedback Loops Study Pack",
+  "subtitle": "Pituitary, thyroid, parathyroid, adrenal, and pancreatic hormones, receptor mechanisms, feedback loops, and exam questions.",
+  "exam_focus": "College A&P II, MCAT, NCLEX-RN & Pharmacology",
+  "subjects": [
+    "Endocrine System",
+    "Hormones",
+    "Feedback Loops",
+    "MCAT Biology",
+    "A&P II 2027"
+  ],
+  "columns": [
+    "Gland / Axis",
+    "Hormones / Target",
+    "Key Mechanism",
+    "Clinical Pathology & Pearl"
+  ],
+  "records": [
+    {
+      "term": "Anterior Pituitary (Adenohypophysis)",
+      "col2": "FLAT PEG Hormones",
+      "col3": "FSH, LH, ACTH, TSH, Prolactin, GH",
+      "col4": "Derived from Rathke pouch (oral ectoderm). Controlled by hypothalamic releasing hormones via portal veins."
+    },
+    {
+      "term": "Posterior Pituitary (Neurohypophysis)",
+      "col2": "ADH & Oxytocin",
+      "col3": "Synthesized in Hypothalamus (SON/PVN)",
+      "col4": "Stored and released in posterior pituitary; ADH acts on V1 (vasoconstriction) and V2 (collecting duct)."
+    },
+    {
+      "term": "Thyroid Gland (T3 / T4 / Calcitonin)",
+      "col2": "Metabolic Rate",
+      "col3": "Follicular & Parafollicular C cells",
+      "col4": "T3 is more potent; Graves disease (TSH-R antibodies) -> hyperthyroidism; Hashimoto -> hypothyroidism."
+    },
+    {
+      "term": "Parathyroid Hormone (PTH)",
+      "col2": "Calcium & Phosphate",
+      "col3": "Increases Ca2+, Decreases PO4",
+      "col4": "Stimulates osteoclasts (via osteoblasts), DCT Ca2+ reabsorption, and renal 1-alpha-hydroxylase (Vitamin D)."
+    },
+    {
+      "term": "Adrenal Cortex Zones (GFR -> Salt, Sugar, Sex)",
+      "col2": "Zona Glomerulosa / Fasciculata / Reticularis",
+      "col3": "Aldosterone / Cortisol / Androgens",
+      "col4": "Aldosterone regulated mainly by RAAS/K+; Cortisol by ACTH (Cushing vs Addison disease)."
+    },
+    {
+      "term": "Adrenal Medulla (Chromaffin Cells)",
+      "col2": "Neural Crest Derivative",
+      "col3": "Epinephrine & Norepinephrine",
+      "col4": "Acts as modified sympathetic postganglionic neuron. Pheochromocytoma: episodic HTN, headache, diaphoresis."
+    },
+    {
+      "term": "Pancreatic Islets (Alpha, Beta, Delta)",
+      "col2": "Glucose Homeostasis",
+      "col3": "Glucagon / Insulin / Somatostatin",
+      "col4": "Insulin (anabolic, GLUT4 in muscle/adipose) lowers blood glucose; glucagon stimulates glycogenolysis."
+    },
+    {
+      "term": "Steroid vs Peptide Hormone Signaling",
+      "col2": "Mechanism of Action",
+      "col3": "Intracellular vs Surface Receptors",
+      "col4": "Steroids & thyroid hormones cross membranes to alter transcription; peptides use cAMP/IP3 second messengers."
+    },
+    {
+      "term": "Negative vs Positive Feedback Loops",
+      "col2": "Endocrine Regulation",
+      "col3": "Homeostasis vs Amplification",
+      "col4": "Negative: HPT/HPA axes. Positive: LH surge before ovulation, oxytocin during labor, coagulation cascade."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Hormones and how they act",
+      "prompt": "Endocrine glands release their hormones:",
+      "options": [
+        "Through ducts onto a surface",
+        "Into the digestive tract",
+        "Into the blood",
+        "Only onto nerve endings"
+      ],
+      "answerIndex": 2,
+      "answerText": "Into the blood",
+      "rationale": "Endocrine glands have no ducts and secrete into the blood, which carries the hormones to their target cells; exocrine glands use ducts."
+    },
+    {
+      "section": "Hormones and how they act",
+      "prompt": "Why does a hormone act on some cells and not on others?",
+      "options": [
+        "It travels only to nearby cells",
+        "Other cells destroy it at once",
+        "It enters only cells without a nucleus",
+        "Only its target cells carry receptors for it"
+      ],
+      "answerIndex": 3,
+      "answerText": "Only its target cells carry receptors for it",
+      "rationale": "A hormone affects only the cells that carry its own receptor, however widely the blood carries it."
+    },
+    {
+      "section": "Hormones and how they act",
+      "prompt": "Steroid hormones such as cortisol and testosterone act mainly by:",
+      "options": [
+        "Binding a surface receptor and making cAMP",
+        "Entering the cell and binding receptors that change which genes are expressed",
+        "Opening sodium channels in the membrane",
+        "Being stored in the cell membrane"
+      ],
+      "answerIndex": 1,
+      "answerText": "Entering the cell and binding receptors that change which genes are expressed",
+      "rationale": "Steroids are lipid-soluble: they cross the membrane and bind receptors inside the cell that change gene expression; most protein hormones use surface receptors and second messengers such as cAMP."
+    },
+    {
+      "section": "Hormones and how they act",
+      "prompt": "When blood glucose falls, the pancreas releases glucagon, which raises it again. This is an example of:",
+      "options": [
+        "Negative feedback",
+        "Positive feedback",
+        "A reflex arc",
+        "Hormone antagonism without feedback"
+      ],
+      "answerIndex": 0,
+      "answerText": "Negative feedback",
+      "rationale": "In negative feedback the response reverses the change that set it off, holding a value near its set point."
+    },
+    {
+      "section": "The hypothalamus and the pituitary gland",
+      "prompt": "The hypothalamus controls the anterior pituitary mainly through:",
+      "options": [
+        "Releasing and inhibiting hormones carried by portal blood vessels",
+        "Nerve fibers that end in the anterior pituitary",
+        "The cerebrospinal fluid",
+        "The vagus nerve"
+      ],
+      "answerIndex": 0,
+      "answerText": "Releasing and inhibiting hormones carried by portal blood vessels",
+      "rationale": "Hypothalamic releasing and inhibiting hormones reach the anterior pituitary through the hypophyseal portal veins; the posterior pituitary instead receives nerve fibers from the hypothalamus."
+    },
+    {
+      "section": "The hypothalamus and the pituitary gland",
+      "prompt": "Which anterior pituitary hormone stimulates the thyroid gland?",
+      "options": [
+        "Adrenocorticotropic hormone (ACTH)",
+        "Thyroid-stimulating hormone (TSH)",
+        "Growth hormone",
+        "Prolactin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Thyroid-stimulating hormone (TSH)",
+      "rationale": "TSH makes the thyroid produce and release T3 and T4, which in turn hold TSH back by negative feedback."
+    },
+    {
+      "section": "The hypothalamus and the pituitary gland",
+      "prompt": "Too much growth hormone in an adult, after the growth plates have closed, causes:",
+      "options": [
+        "Gigantism",
+        "Dwarfism",
+        "Cretinism",
+        "Acromegaly"
+      ],
+      "answerIndex": 3,
+      "answerText": "Acromegaly",
+      "rationale": "In adults, excess growth hormone thickens the bones of the hands, feet and face (acromegaly); before the growth plates close it causes gigantism."
+    },
+    {
+      "section": "The hypothalamus and the pituitary gland",
+      "prompt": "Which hormone stimulates the breasts to produce milk?",
+      "options": [
+        "Oxytocin",
+        "Estrogen",
+        "Luteinizing hormone",
+        "Prolactin"
+      ],
+      "answerIndex": 3,
+      "answerText": "Prolactin",
+      "rationale": "Prolactin from the anterior pituitary drives milk production; oxytocin from the posterior pituitary makes the milk flow (the let-down reflex)."
+    },
+    {
+      "section": "The hypothalamus and the pituitary gland",
+      "prompt": "ACTH from the anterior pituitary stimulates the:",
+      "options": [
+        "Adrenal medulla",
+        "Thyroid gland",
+        "Adrenal cortex",
+        "Pancreas"
+      ],
+      "answerIndex": 2,
+      "answerText": "Adrenal cortex",
+      "rationale": "Adrenocorticotropic hormone drives the adrenal cortex to make cortisol."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "Where is the thyroid gland?",
+      "options": [
+        "Behind the stomach",
+        "In the front of the neck, just below the larynx",
+        "On top of the kidneys",
+        "At the base of the brain"
+      ],
+      "answerIndex": 1,
+      "answerText": "In the front of the neck, just below the larynx",
+      "rationale": "The butterfly-shaped thyroid wraps the front of the trachea below the larynx, its two lobes joined by an isthmus that lies over the second to fourth tracheal rings."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "An enlarged thyroid gland, often from too little iodine, is called a:",
+      "options": [
+        "Pituitary adenoma",
+        "Thyroid storm",
+        "Cretin",
+        "Goiter"
+      ],
+      "answerIndex": 3,
+      "answerText": "Goiter",
+      "rationale": "A goiter is an enlarged thyroid; short of iodine, the gland cannot make enough hormone, TSH stays high and the gland grows."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "The main effect of the thyroid hormones is to:",
+      "options": [
+        "Lower blood glucose",
+        "Raise the metabolic rate",
+        "Control water balance",
+        "Trigger ovulation"
+      ],
+      "answerIndex": 1,
+      "answerText": "Raise the metabolic rate",
+      "rationale": "T3 and T4 raise the basal metabolic rate and heat production of most cells; too little causes tiredness, feeling cold and weight gain."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "Where are the parathyroid glands?",
+      "options": [
+        "On top of the kidneys",
+        "In the mediastinum",
+        "On the back of the thyroid gland",
+        "Inside the brain"
+      ],
+      "answerIndex": 2,
+      "answerText": "On the back of the thyroid gland",
+      "rationale": "Usually four small parathyroid glands sit on the back of the thyroid's lobes; their hormone raises blood calcium."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "Which hormone of the adrenal medulla drives the fight-or-flight response?",
+      "options": [
+        "Aldosterone",
+        "Cortisol",
+        "Insulin",
+        "Epinephrine (adrenaline)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Epinephrine (adrenaline)",
+      "rationale": "The adrenal medulla, part of the sympathetic system, releases epinephrine and norepinephrine, raising the heart rate, the blood pressure and blood glucose."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "Aldosterone is made by the:",
+      "options": [
+        "Adrenal medulla",
+        "Posterior pituitary",
+        "Renal medulla",
+        "Adrenal cortex"
+      ],
+      "answerIndex": 3,
+      "answerText": "Adrenal cortex",
+      "rationale": "Aldosterone comes from the outer zone of the adrenal cortex and makes the kidneys keep sodium, and with it water."
+    },
+    {
+      "section": "The thyroid, the parathyroids and the adrenal glands",
+      "prompt": "Long-term high cortisol, from a tumor or from steroid medicines, causes:",
+      "options": [
+        "Addison's disease",
+        "Diabetes insipidus",
+        "Graves' disease",
+        "Cushing's syndrome"
+      ],
+      "answerIndex": 3,
+      "answerText": "Cushing's syndrome",
+      "rationale": "Excess cortisol causes Cushing's syndrome (a round face, fat on the trunk, thin skin, high blood glucose); too little cortisol is Addison's disease."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "Which cells of the pancreatic islets secrete insulin?",
+      "options": [
+        "Alpha cells",
+        "Delta cells",
+        "Acinar cells",
+        "Beta cells"
+      ],
+      "answerIndex": 3,
+      "answerText": "Beta cells",
+      "rationale": "Beta cells make insulin, alpha cells glucagon and delta cells somatostatin; the acinar cells around the islets make digestive juice."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "Glucagon raises blood glucose mainly by:",
+      "options": [
+        "Making muscles take up glucose",
+        "Slowing digestion",
+        "Making the liver break down glycogen and release glucose",
+        "Increasing insulin release"
+      ],
+      "answerIndex": 2,
+      "answerText": "Making the liver break down glycogen and release glucose",
+      "rationale": "Between meals glucagon makes the liver break down glycogen and make new glucose, releasing it into the blood."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "Type 1 diabetes is caused by:",
+      "options": [
+        "Cells no longer responding well to insulin",
+        "Too much glucagon",
+        "A lack of antidiuretic hormone",
+        "The immune system destroying the insulin-making beta cells"
+      ],
+      "answerIndex": 3,
+      "answerText": "The immune system destroying the insulin-making beta cells",
+      "rationale": "In type 1 diabetes the beta cells are destroyed by autoimmunity, so there is no insulin; in type 2 the cells resist insulin."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "A lack of antidiuretic hormone (ADH) causes:",
+      "options": [
+        "Diabetes mellitus",
+        "Hypothyroidism",
+        "Cushing's syndrome",
+        "Diabetes insipidus, with large volumes of dilute urine"
+      ],
+      "answerIndex": 3,
+      "answerText": "Diabetes insipidus, with large volumes of dilute urine",
+      "rationale": "Without ADH the kidneys cannot concentrate urine, so a person passes large volumes of dilute urine and is always thirsty."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "Which ovarian hormone rebuilds the lining of the uterus in the first half of the cycle?",
+      "options": [
+        "Progesterone",
+        "Luteinizing hormone",
+        "Estrogen",
+        "Oxytocin"
+      ],
+      "answerIndex": 2,
+      "answerText": "Estrogen",
+      "rationale": "Estrogen from the growing follicles rebuilds the endometrium after menstruation; progesterone from the corpus luteum prepares it for implantation after ovulation."
+    },
+    {
+      "section": "The pancreas and other glands",
+      "prompt": "Which hormone from the kidneys stimulates the production of red blood cells?",
+      "options": [
+        "Renin",
+        "Erythropoietin",
+        "Calcitriol",
+        "Aldosterone"
+      ],
+      "answerIndex": 1,
+      "answerText": "Erythropoietin",
+      "rationale": "When blood oxygen is low, the kidneys release erythropoietin, which makes the red marrow produce more red blood cells."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Endocrine System Interactive Practice & 3D Atlas",
+      "url": "https://humanome.co/endocrine-glands-and-hormones?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-endocrine"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-endocrine"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Diploma in Pharmacology & Pharmacovigilance (Alison)",
+      "url": "https://humanome.co/go/alison-pharmacology?surface=openweb_pack_endocrine"
+    },
+    {
+      "label": "AnkiHub Medical & MCAT Flashcards",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_endocrine"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

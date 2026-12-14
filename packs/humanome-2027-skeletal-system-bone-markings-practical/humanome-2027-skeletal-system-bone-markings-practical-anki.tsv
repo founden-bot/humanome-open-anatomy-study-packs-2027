@@ -1,0 +1,55 @@
+Head of femur (femur)	head | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Fovea capitis (femur)	fossa | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Neck of femur (femur)	neck | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Greater trochanter (femur)	trochanter | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Lesser trochanter (femur)	trochanter | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Intertrochanteric line (femur)	line | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Intertrochanteric crest (femur)	crest | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Gluteal tuberosity (femur)	tuberosity | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Linea aspera (femur)	line | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Medial condyle (femur)	condyle | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Lateral condyle (femur)	condyle | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Medial epicondyle (femur)	epicondyle | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Lateral epicondyle (femur)	epicondyle | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Adductor tubercle (femur)	tubercle | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Intercondylar fossa (femur)	fossa | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Patellar surface (femur)	surface | multi-view | High-yield osteology landmark on femur	humanome-2027-skeletal-system-bone-markings-practical
+Head of humerus (humerus)	head | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Anatomical neck (humerus)	neck | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Surgical neck (humerus)	neck | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Greater tubercle (humerus)	tubercle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Lesser tubercle (humerus)	tubercle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Intertubercular sulcus (humerus)	groove | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Deltoid tuberosity (humerus)	tuberosity | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Radial groove (humerus)	groove | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Capitulum (humerus)	condyle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Trochlea (humerus)	condyle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Medial epicondyle (humerus)	epicondyle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Lateral epicondyle (humerus)	epicondyle | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Coronoid fossa (humerus)	fossa | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Radial fossa (humerus)	fossa | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Olecranon fossa (humerus)	fossa | multi-view | High-yield osteology landmark on humerus	humanome-2027-skeletal-system-bone-markings-practical
+Acromion (scapula)	process | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Coracoid process (scapula)	process | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Glenoid cavity (scapula)	fossa | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Supraglenoid tubercle (scapula)	tubercle | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Infraglenoid tubercle (scapula)	tubercle | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Spine of scapula (scapula)	spine | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Supraspinous fossa (scapula)	fossa | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Infraspinous fossa (scapula)	fossa | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Subscapular fossa (scapula)	fossa | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Suprascapular notch (scapula)	notch | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Superior border (scapula)	border | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Medial border (scapula)	border | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Lateral border (scapula)	border | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Superior angle (scapula)	angle | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Inferior angle (scapula)	angle | multi-view | High-yield osteology landmark on scapula	humanome-2027-skeletal-system-bone-markings-practical
+Head of radius (radius-ulna)	head | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Neck of radius (radius-ulna)	neck | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Radial tuberosity (radius-ulna)	tuberosity | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Styloid process of radius (radius-ulna)	process | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Ulnar notch (radius-ulna)	notch | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Olecranon (radius-ulna)	process | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Trochlear notch (radius-ulna)	notch | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Coronoid process (radius-ulna)	process | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical
+Radial notch (radius-ulna)	notch | multi-view | High-yield osteology landmark on radius-ulna	humanome-2027-skeletal-system-bone-markings-practical

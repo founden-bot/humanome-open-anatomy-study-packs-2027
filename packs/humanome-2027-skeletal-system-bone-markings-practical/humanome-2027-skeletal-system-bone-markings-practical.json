@@ -1,0 +1,752 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-skeletal-system-bone-markings-practical",
+  "title": "2027 Skeletal System & Bone Markings Lab Practical Pack",
+  "subtitle": "High-yield axial and appendicular bone markings, foramina, articulations, and timed pin-test practice questions.",
+  "exam_focus": "College A&P I, Pre-Nursing, Physical Therapy & Pre-Med",
+  "subjects": [
+    "Skeletal System",
+    "Osteology",
+    "Bone Markings",
+    "Skull Foramina",
+    "Anatomy Lab Practical 2027"
+  ],
+  "columns": [
+    "Bone Marking & Bone",
+    "Type",
+    "Best View",
+    "Lab Practical Identification Note"
+  ],
+  "records": [
+    {
+      "term": "Head of femur (femur)",
+      "col2": "head",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Fovea capitis (femur)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Neck of femur (femur)",
+      "col2": "neck",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Greater trochanter (femur)",
+      "col2": "trochanter",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Lesser trochanter (femur)",
+      "col2": "trochanter",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Intertrochanteric line (femur)",
+      "col2": "line",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Intertrochanteric crest (femur)",
+      "col2": "crest",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Gluteal tuberosity (femur)",
+      "col2": "tuberosity",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Linea aspera (femur)",
+      "col2": "line",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Medial condyle (femur)",
+      "col2": "condyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Lateral condyle (femur)",
+      "col2": "condyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Medial epicondyle (femur)",
+      "col2": "epicondyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Lateral epicondyle (femur)",
+      "col2": "epicondyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Adductor tubercle (femur)",
+      "col2": "tubercle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Intercondylar fossa (femur)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Patellar surface (femur)",
+      "col2": "surface",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on femur"
+    },
+    {
+      "term": "Head of humerus (humerus)",
+      "col2": "head",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Anatomical neck (humerus)",
+      "col2": "neck",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Surgical neck (humerus)",
+      "col2": "neck",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Greater tubercle (humerus)",
+      "col2": "tubercle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Lesser tubercle (humerus)",
+      "col2": "tubercle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Intertubercular sulcus (humerus)",
+      "col2": "groove",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Deltoid tuberosity (humerus)",
+      "col2": "tuberosity",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Radial groove (humerus)",
+      "col2": "groove",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Capitulum (humerus)",
+      "col2": "condyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Trochlea (humerus)",
+      "col2": "condyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Medial epicondyle (humerus)",
+      "col2": "epicondyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Lateral epicondyle (humerus)",
+      "col2": "epicondyle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Coronoid fossa (humerus)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Radial fossa (humerus)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Olecranon fossa (humerus)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on humerus"
+    },
+    {
+      "term": "Acromion (scapula)",
+      "col2": "process",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Coracoid process (scapula)",
+      "col2": "process",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Glenoid cavity (scapula)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Supraglenoid tubercle (scapula)",
+      "col2": "tubercle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Infraglenoid tubercle (scapula)",
+      "col2": "tubercle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Spine of scapula (scapula)",
+      "col2": "spine",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Supraspinous fossa (scapula)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Infraspinous fossa (scapula)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Subscapular fossa (scapula)",
+      "col2": "fossa",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Suprascapular notch (scapula)",
+      "col2": "notch",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Superior border (scapula)",
+      "col2": "border",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Medial border (scapula)",
+      "col2": "border",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Lateral border (scapula)",
+      "col2": "border",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Superior angle (scapula)",
+      "col2": "angle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Inferior angle (scapula)",
+      "col2": "angle",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on scapula"
+    },
+    {
+      "term": "Head of radius (radius-ulna)",
+      "col2": "head",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Neck of radius (radius-ulna)",
+      "col2": "neck",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Radial tuberosity (radius-ulna)",
+      "col2": "tuberosity",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Styloid process of radius (radius-ulna)",
+      "col2": "process",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Ulnar notch (radius-ulna)",
+      "col2": "notch",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Olecranon (radius-ulna)",
+      "col2": "process",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Trochlear notch (radius-ulna)",
+      "col2": "notch",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Coronoid process (radius-ulna)",
+      "col2": "process",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    },
+    {
+      "term": "Radial notch (radius-ulna)",
+      "col2": "notch",
+      "col3": "multi-view",
+      "col4": "High-yield osteology landmark on radius-ulna"
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "Which cells break down bone matrix and release calcium into the blood?",
+      "options": [
+        "Osteoblasts",
+        "Osteocytes",
+        "Chondrocytes",
+        "Osteoclasts"
+      ],
+      "answerIndex": 3,
+      "answerText": "Osteoclasts",
+      "rationale": "Osteoclasts are large cells with many nuclei that dissolve bone matrix; osteoblasts build matrix, and osteocytes, trapped in it, maintain it."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "What mineral makes bone matrix hard?",
+      "options": [
+        "Calcium carbonate",
+        "Sodium chloride",
+        "Magnesium sulfate",
+        "Hydroxyapatite, a calcium phosphate"
+      ],
+      "answerIndex": 3,
+      "answerText": "Hydroxyapatite, a calcium phosphate",
+      "rationale": "Crystals of hydroxyapatite give bone its hardness, laid on a framework of collagen fibers that gives it some flexibility."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "Which membrane covers the outer surface of a bone, except at its joint surfaces?",
+      "options": [
+        "Endosteum",
+        "Periosteum",
+        "Perichondrium",
+        "Synovial membrane"
+      ],
+      "answerIndex": 1,
+      "answerText": "Periosteum",
+      "rationale": "The periosteum is a dense connective tissue membrane on the outside of a bone, carrying its vessels and nerves; the endosteum lines its inner cavities."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "Spongy (cancellous) bone is a lattice of thin plates called:",
+      "options": [
+        "Osteons",
+        "Central canals",
+        "Trabeculae",
+        "Canaliculi"
+      ],
+      "answerIndex": 2,
+      "answerText": "Trabeculae",
+      "rationale": "Spongy bone is a lattice of trabeculae, with red marrow in the spaces of many bones; osteons are the units of compact bone."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "Most bones, such as the femur, form by replacing a cartilage model with bone. This is:",
+      "options": [
+        "Intramembranous ossification",
+        "Appositional growth only",
+        "Calcification of tendons",
+        "Endochondral ossification"
+      ],
+      "answerIndex": 3,
+      "answerText": "Endochondral ossification",
+      "rationale": "In endochondral ossification a hyaline cartilage model is replaced by bone; the flat bones of the skull vault and the clavicle form by intramembranous ossification instead."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "Which thyroid hormone lowers blood calcium by slowing the osteoclasts?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone",
+        "Cortisol",
+        "Aldosterone"
+      ],
+      "answerIndex": 0,
+      "answerText": "Calcitonin",
+      "rationale": "Calcitonin, from the parafollicular (C) cells of the thyroid gland, inhibits osteoclasts and lowers blood calcium; parathyroid hormone raises it."
+    },
+    {
+      "section": "Bone tissue and growth",
+      "prompt": "In an adult, the medullary cavity in the shaft of a long bone is filled mainly with:",
+      "options": [
+        "Red marrow",
+        "Hyaline cartilage",
+        "Spongy bone",
+        "Yellow marrow (fat)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Yellow marrow (fat)",
+      "rationale": "In adults the medullary cavity holds yellow marrow, mostly fat; red marrow, which makes blood cells, stays in the flat bones, the vertebrae and the ends of some long bones."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "How many bones form the adult axial skeleton?",
+      "options": [
+        "126",
+        "80",
+        "206",
+        "64"
+      ],
+      "answerIndex": 1,
+      "answerText": "80",
+      "rationale": "The axial skeleton (the skull, the ear ossicles, the hyoid, the vertebral column and the thoracic cage) has 80 bones; the appendicular skeleton has 126, for 206 in all."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Which cranial bone forms the forehead?",
+      "options": [
+        "Parietal bone",
+        "Occipital bone",
+        "Temporal bone",
+        "Frontal bone"
+      ],
+      "answerIndex": 3,
+      "answerText": "Frontal bone",
+      "rationale": "The frontal bone forms the forehead and the roofs of the orbits."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Which bone carries the external acoustic meatus and the mastoid process?",
+      "options": [
+        "Sphenoid bone",
+        "Ethmoid bone",
+        "Temporal bone",
+        "Zygomatic bone"
+      ],
+      "answerIndex": 2,
+      "answerText": "Temporal bone",
+      "rationale": "The temporal bone, on the side of the skull, holds the opening of the ear canal, the mastoid process behind the ear, and the middle and inner ear."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Which suture joins the two parietal bones along the top of the skull?",
+      "options": [
+        "Coronal suture",
+        "Lambdoid suture",
+        "Sagittal suture",
+        "Squamous suture"
+      ],
+      "answerIndex": 2,
+      "answerText": "Sagittal suture",
+      "rationale": "The sagittal suture runs front to back between the parietal bones; the coronal suture joins them to the frontal bone and the lambdoid suture to the occipital bone."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "How many cervical vertebrae are there?",
+      "options": [
+        "5",
+        "12",
+        "4",
+        "7"
+      ],
+      "answerIndex": 3,
+      "answerText": "7",
+      "rationale": "The column has 7 cervical, 12 thoracic and 5 lumbar vertebrae, then the sacrum (5 fused) and the coccyx."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Which feature is found only on cervical vertebrae?",
+      "options": [
+        "Costal facets for the ribs",
+        "A large kidney-shaped body",
+        "A transverse foramen in each transverse process",
+        "Mammillary processes"
+      ],
+      "answerIndex": 2,
+      "answerText": "A transverse foramen in each transverse process",
+      "rationale": "Each cervical vertebra has transverse foramina, through which the vertebral arteries run up to the brain (usually from C6 upward); costal facets mark the thoracic vertebrae."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Ribs 8 to 10 reach the sternum only through the cartilage of the rib above. They are called:",
+      "options": [
+        "False ribs",
+        "True ribs",
+        "Floating ribs",
+        "Cervical ribs"
+      ],
+      "answerIndex": 0,
+      "answerText": "False ribs",
+      "rationale": "Ribs 1 to 7 are true ribs, each with its own cartilage to the sternum; ribs 8 to 12 are false ribs, and of those, 11 and 12 are floating ribs with no attachment in front."
+    },
+    {
+      "section": "The axial skeleton",
+      "prompt": "Which is the lowest part of the sternum, cartilage in youth that ossifies with age?",
+      "options": [
+        "Manubrium",
+        "Body of the sternum",
+        "Jugular notch",
+        "Xiphoid process"
+      ],
+      "answerIndex": 3,
+      "answerText": "Xiphoid process",
+      "rationale": "The sternum is the manubrium at the top, the body in the middle and the xiphoid process at the bottom."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "Which two bones form each pectoral (shoulder) girdle?",
+      "options": [
+        "Humerus and scapula",
+        "Clavicle and scapula",
+        "Clavicle and sternum",
+        "Scapula and first rib"
+      ],
+      "answerIndex": 1,
+      "answerText": "Clavicle and scapula",
+      "rationale": "Each pectoral girdle is a clavicle and a scapula; it joins the axial skeleton only at the sternoclavicular joint, which is why the shoulder moves so freely."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "In anatomical position, which forearm bone is on the thumb side?",
+      "options": [
+        "Ulna",
+        "Humerus",
+        "Scaphoid",
+        "Radius"
+      ],
+      "answerIndex": 3,
+      "answerText": "Radius",
+      "rationale": "The radius is lateral, on the thumb side; the ulna is medial and forms the point of the elbow, the olecranon."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "How many carpal bones are in each wrist?",
+      "options": [
+        "5",
+        "7",
+        "14",
+        "8"
+      ],
+      "answerIndex": 3,
+      "answerText": "8",
+      "rationale": "Each wrist has 8 carpal bones in two rows of four; the ankle has 7 tarsal bones, and each hand has 5 metacarpals and 14 phalanges."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "Which three bones fuse to form each hip bone (os coxae)?",
+      "options": [
+        "Ilium, sacrum and coccyx",
+        "Ischium, pubis and femur",
+        "Ilium, ischium and pubis",
+        "Sacrum, ilium and pubis"
+      ],
+      "answerIndex": 2,
+      "answerText": "Ilium, ischium and pubis",
+      "rationale": "Each hip bone forms from the ilium, the ischium and the pubis, which fuse at the acetabulum by the late teens."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "Which part of the hip bone carries your weight when you sit?",
+      "options": [
+        "Ischial tuberosity",
+        "Iliac crest",
+        "Pubic symphysis",
+        "Anterior superior iliac spine"
+      ],
+      "answerIndex": 0,
+      "answerText": "Ischial tuberosity",
+      "rationale": "The ischial tuberosities, the rough lower parts of the ischium, bear the body's weight in sitting; the hamstrings arise from them."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "Which bone of the leg is lateral and bears little of the body's weight?",
+      "options": [
+        "Tibia",
+        "Femur",
+        "Talus",
+        "Fibula"
+      ],
+      "answerIndex": 3,
+      "answerText": "Fibula",
+      "rationale": "The fibula is the slender lateral bone of the leg, mainly for muscle attachment and the lateral malleolus of the ankle; the tibia carries the weight."
+    },
+    {
+      "section": "The appendicular skeleton",
+      "prompt": "Which tarsal bone forms the ankle joint with the tibia and fibula?",
+      "options": [
+        "Navicular",
+        "Talus",
+        "Cuboid",
+        "Medial cuneiform"
+      ],
+      "answerIndex": 1,
+      "answerText": "Talus",
+      "rationale": "The talus fits between the malleoli of the tibia and fibula and passes the body's weight down to the calcaneus and forward to the navicular."
+    },
+    {
+      "section": "Joints",
+      "prompt": "The sutures of the adult skull are which kind of joint?",
+      "options": [
+        "Cartilaginous joints that allow some movement",
+        "Synovial joints that move freely",
+        "Fibrous joints that allow almost no movement",
+        "Synovial pivot joints"
+      ],
+      "answerIndex": 2,
+      "answerText": "Fibrous joints that allow almost no movement",
+      "rationale": "Sutures are fibrous joints (synarthroses): the bones are bound by short connective tissue fibers and essentially do not move."
+    },
+    {
+      "section": "Joints",
+      "prompt": "The intervertebral discs and the pubic symphysis are which type of joint?",
+      "options": [
+        "Cartilaginous joints (symphyses)",
+        "Fibrous joints",
+        "Synovial hinge joints",
+        "Gomphoses"
+      ],
+      "answerIndex": 0,
+      "answerText": "Cartilaginous joints (symphyses)",
+      "rationale": "A symphysis is a cartilaginous joint with a pad of fibrocartilage between the bones, strong and slightly movable."
+    },
+    {
+      "section": "Joints",
+      "prompt": "The joint between the humerus and the ulna at the elbow is which kind of synovial joint?",
+      "options": [
+        "Ball-and-socket joint",
+        "Pivot joint",
+        "Saddle joint",
+        "Hinge joint"
+      ],
+      "answerIndex": 3,
+      "answerText": "Hinge joint",
+      "rationale": "The humeroulnar joint is a hinge, allowing flexion and extension in one plane; the proximal radioulnar joint beside it is a pivot."
+    },
+    {
+      "section": "Joints",
+      "prompt": "Which kind of joint between the atlas and the axis lets you shake your head no?",
+      "options": [
+        "A hinge joint",
+        "A saddle joint",
+        "A pivot joint",
+        "A plane joint"
+      ],
+      "answerIndex": 2,
+      "answerText": "A pivot joint",
+      "rationale": "At the median atlantoaxial joint the atlas turns around the dens of the axis, a pivot."
+    },
+    {
+      "section": "Joints",
+      "prompt": "The joint at the base of the thumb, between the trapezium and the first metacarpal, is a:",
+      "options": [
+        "Hinge joint",
+        "Ball-and-socket joint",
+        "Pivot joint",
+        "Saddle joint"
+      ],
+      "answerIndex": 3,
+      "answerText": "Saddle joint",
+      "rationale": "The thumb's carpometacarpal joint is a saddle joint, which lets the thumb swing across the palm to oppose the fingers."
+    },
+    {
+      "section": "Joints",
+      "prompt": "Turning the sole of the foot inward is called:",
+      "options": [
+        "Inversion",
+        "Eversion",
+        "Dorsiflexion",
+        "Plantar flexion"
+      ],
+      "answerIndex": 0,
+      "answerText": "Inversion",
+      "rationale": "Inversion turns the sole toward the midline and eversion away from it; both happen mainly at the joints below the talus."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Interactive 3D Bones & Markings Practical (Start Free)",
+      "url": "https://humanome.co/?quiz=bones-lab-practical"
+    },
+    {
+      "label": "Unlock Humanome Pro (Full 3D Skeleton & Marking Drills)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-skeletal-markings"
+    },
+    {
+      "label": "Spring 2027 Department & Lab Group Passes",
+      "url": "https://humanome.co/for-departments?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-skeletal-markings"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Netter Atlas of Human Anatomy (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-netter?surface=openweb_pack_skeletal"
+    },
+    {
+      "label": "The Anatomy Coloring Book (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-coloring?surface=openweb_pack_skeletal"
+    },
+    {
+      "label": "Diploma in Human Anatomy & Physiology (Alison)",
+      "url": "https://humanome.co/go/alison-anatomy?surface=openweb_pack_skeletal"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

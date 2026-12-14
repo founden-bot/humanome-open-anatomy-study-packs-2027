@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-forearm-hand-carpal-tunnel-nerves-pack",
+  "quiz_url": "https://humanome.co/?quiz=muscles-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-forearm-hand-carpal-tunnel-nerves-pack",
+  "title": "2027 Forearm Compartments, Hand Intrinsics & Carpal Tunnel Pack",
+  "subtitle": "Carpal bones, carpal tunnel contents, LOAF hand muscles, anatomical snuffbox, and forearm nerve innervations.",
+  "exam_focus": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+  "subjects": [
+    "Forearm Muscles",
+    "Hand Anatomy",
+    "Carpal Tunnel",
+    "DPT/OT Anatomy",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Structure / Compartment",
+    "Contents / Borders",
+    "Innervation",
+    "Clinical & Practical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Carpal Bones (Proximal -> Distal)",
+      "col2": "Scaphoid, Lunate, Triquetrum, Pisiform | Trapezium, Trapezoid, Capitate, Hamate",
+      "col3": "Lat to Med: 'Some Lovers Try Positions That They Can't Handle'",
+      "col4": "Scaphoid = most fractured carpal (avascular necrosis risk); Lunate = most dislocated (compresses median nerve)."
+    },
+    {
+      "term": "Carpal Tunnel Contents",
+      "col2": "9 tendons (4 FDS, 4 FDP, 1 FPL) + Median nerve",
+      "col3": "Flexor retinaculum (transverse carpal ligament) forms roof",
+      "col4": "Palmar cutaneous branch of median nerve travels SUPERFICIAL to tunnel -> palm sensation spared!"
+    },
+    {
+      "term": "Anatomical Snuffbox",
+      "col2": "APL & EPB (lateral), EPL (medial); Scaphoid forms floor",
+      "col3": "Radial artery runs across floor; superficial radial nerve in roof",
+      "col4": "Snuffbox tenderness after FOOSH = scaphoid fracture until proven otherwise."
+    },
+    {
+      "term": "Median Hand Intrinsics (LOAF)",
+      "col2": "Lumbricals 1-2, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis",
+      "col3": "Recurrent branch of median nerve",
+      "col4": "Thenar atrophy and loss of thumb opposition in severe carpal tunnel syndrome."
+    },
+    {
+      "term": "Ulnar Hand Intrinsics",
+      "col2": "All interossei (PAD/DAB), hypothenar, lumbricals 3-4, adductor pollicis",
+      "col3": "Deep branch of ulnar nerve",
+      "col4": "DAB = Dorsal interossei ABduct; PAD = Palmar interossei ADduct."
+    },
+    {
+      "term": "Anterior Forearm Flexors",
+      "col2": "Pronator teres, FCR, PL, FCU, FDS, FDP, FPL, PQ",
+      "col3": "Median nerve (EXCEPT FCU and medial half of FDP = ulnar)",
+      "col4": "Anterior interosseous nerve (median) -> 'OK' sign fails (can't flex thumb IP & index DIP)."
+    },
+    {
+      "term": "Posterior Forearm Extensors",
+      "col2": "Brachioradialis, ECRL/ECRB, ED, ECU, supinator, APL/EPB/EPL",
+      "col3": "Radial nerve & posterior interosseous nerve (PIN)",
+      "col4": "Lateral epicondylitis ('tennis elbow') involves common extensor origin (especially ECRB)."
+    },
+    {
+      "term": "Guyon Canal (Ulnar Tunnel)",
+      "col2": "Between pisiform and hook of hamate",
+      "col3": "Ulnar nerve & ulnar artery",
+      "col4": "Hook of hamate fracture (baseball/golf swing) injures ulnar nerve here."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "How many structures pass through the carpal tunnel beneath the flexor retinaculum?",
+      "options": [
+        "5 tendons + ulnar nerve",
+        "9 flexor tendons + median nerve",
+        "4 flexor tendons + radial artery",
+        "8 extensor tendons + median nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "9 flexor tendons + median nerve",
+      "rationale": "Four FDS tendons, four FDP tendons, one FPL tendon (9 tendons), plus the median nerve."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Why is sensation over the central palm SPARED in carpal tunnel syndrome?",
+      "options": [
+        "Ulnar nerve supplies the central palm",
+        "Palmar cutaneous branch of the median nerve passes superficial to the flexor retinaculum",
+        "Radial nerve supplies the palm",
+        "Only motor fibers enter the carpal tunnel"
+      ],
+      "answerIndex": 1,
+      "answerText": "Palmar cutaneous branch of the median nerve passes superficial to the flexor retinaculum",
+      "rationale": "The palmar cutaneous branch arises proximal to the wrist and travels above the transverse carpal ligament."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "A fall onto an outstretched hand causes tenderness in the anatomical snuffbox. Which carpal bone is most likely fractured and at risk for avascular necrosis?",
+      "options": [
+        "Lunate",
+        "Scaphoid",
+        "Pisiform",
+        "Hamate"
+      ],
+      "answerIndex": 1,
+      "answerText": "Scaphoid",
+      "rationale": "The scaphoid forms the snuffbox floor and receives retrograde blood supply from the radial artery."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which two muscles of the anterior forearm are innervated by the ULNAR nerve instead of the median nerve?",
+      "options": [
+        "FCR and palmaris longus",
+        "FCU and medial half of FDP",
+        "Pronator teres and FDS",
+        "FPL and pronator quadratus"
+      ],
+      "answerIndex": 1,
+      "answerText": "FCU and medial half of FDP",
+      "rationale": "Flexor carpi ulnaris and the medial (digits 4-5) half of flexor digitorum profundus are ulnar-innervated."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which carpal bone most commonly dislocates anteriorly, acutely compressing the median nerve?",
+      "options": [
+        "Scaphoid",
+        "Lunate",
+        "Trapezium",
+        "Triquetrum"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lunate",
+      "rationale": "Lunate dislocation shifts into the carpal tunnel and acutely compresses the median nerve."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Inability to abduct or adduct the fingers (weak interossei) indicates damage to which nerve?",
+      "options": [
+        "Median nerve",
+        "Deep branch of ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Deep branch of ulnar nerve",
+      "rationale": "All dorsal (DAB) and palmar (PAD) interossei are supplied by the deep branch of the ulnar nerve."
+    }
+  ]
+}

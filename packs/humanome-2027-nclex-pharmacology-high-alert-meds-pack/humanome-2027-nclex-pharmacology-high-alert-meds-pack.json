@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-nclex-pharmacology-high-alert-meds-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-nclex-pharmacology-high-alert-meds-pack",
+  "title": "2027 Next-Gen NCLEX-RN High-Alert Pharmacology & Therapeutic Ranges Pack",
+  "subtitle": "Digoxin, lithium, vancomycin, aminoglycosides, opioids, magnesium sulfate, and exact NCLEX toxicity antidotes.",
+  "exam_focus": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+  "subjects": [
+    "Next-Gen NCLEX-RN",
+    "Pharmacology",
+    "Drug Toxicity",
+    "Antidotes",
+    "2027 NCLEX"
+  ],
+  "columns": [
+    "High-Alert Drug",
+    "Therapeutic Range / Lab",
+    "Classic Toxicity Cues",
+    "Antidote & NCLEX Priority"
+  ],
+  "records": [
+    {
+      "term": "Digoxin",
+      "col2": "0.5 to 2.0 ng/mL (target 0.5-0.9 in HF)",
+      "col3": "Yellow-green halos, nausea/anorexia, bradycardia, arrhythmias",
+      "col4": "Check apical pulse 1 full min (hold if <60); hypokalemia precipitates toxicity; antidote = Digoxin Immune Fab."
+    },
+    {
+      "term": "Lithium",
+      "col2": "0.6 to 1.2 mEq/L (toxic >1.5)",
+      "col3": "Coarse tremors, ataxia, slurred speech, severe diarrhea, seizures",
+      "col4": "Low Na+ or dehydration/NSAIDs causes renal lithium retention -> maintain steady salt & fluid intake."
+    },
+    {
+      "term": "Magnesium Sulfate (Preeclampsia)",
+      "col2": "4 to 7 mEq/L therapeutic",
+      "col3": "Loss of deep tendon reflexes (earliest!), RR <12, urine <30 mL/hr",
+      "col4": "Stop infusion immediately and give IV CALCIUM GLUCONATE."
+    },
+    {
+      "term": "Vancomycin",
+      "col2": "Trough 10-20 mcg/mL (or AUC/MIC)",
+      "col3": "Nephrotoxicity, ototoxicity, infusion flushing (vancomycin flushing)",
+      "col4": "Infuse slowly over >=60 min; draw trough right before 4th dose."
+    },
+    {
+      "term": "Acetaminophen Overdose",
+      "col2": "Max 4 g/day (<=2-3 g in liver disease)",
+      "col3": "Right upper quadrant pain, elevated AST/ALT, hepatic necrosis",
+      "col4": "Antidote: N-acetylcysteine (NAC) replenishes hepatic glutathione (best within 8 hours)."
+    },
+    {
+      "term": "Opioids vs Benzodiazepines",
+      "col2": "Respiratory depression & CNS sedation",
+      "col3": "Opioids: pinpoint pupils, RR <10; Benzos: ataxia, sedation",
+      "col4": "Opioids -> Naloxone (short half-life, monitor for re-sedation); Benzos -> Flumazenil (seizure risk)."
+    },
+    {
+      "term": "Phenytoin",
+      "col2": "10 to 20 mcg/mL",
+      "col3": "Nystagmus, ataxia, gingival hyperplasia, SJS",
+      "col4": "Folate/Vitamin D supplementation; oral hygiene; teratogenic (fetal hydantoin syndrome)."
+    },
+    {
+      "term": "ACE Inhibitors (-pril) & ARBs",
+      "col2": "Monitor K+, Creatinine, BP",
+      "col3": "Dry hacking cough (bradykinin, ACEi only), hyperkalemia, angioedema",
+      "col4": "STRICTLY contraindicated in pregnancy (fetal renal toxicity); switch to ARB for cough, NEVER for angioedema."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "A preeclampsia patient on IV magnesium sulfate has absent patellar reflexes and respiratory rate 10/min. What is the immediate antidote?",
+      "options": [
+        "Naloxone",
+        "IV Calcium gluconate",
+        "Protamine sulfate",
+        "Vitamin K"
+      ],
+      "answerIndex": 1,
+      "answerText": "IV Calcium gluconate",
+      "rationale": "Loss of DTRs is the earliest sign of magnesium toxicity; stop magnesium and give IV calcium gluconate."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "Which electrolyte abnormality markedly increases the risk of digoxin toxicity even when serum digoxin levels appear normal?",
+      "options": [
+        "Hypernatremia",
+        "Hypokalemia",
+        "Hypercalcemia",
+        "Hypermagnesemia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hypokalemia",
+      "rationale": "Digoxin competes with K+ at the Na+/K+-ATPase pump; low K+ amplifies digoxin binding and triggers lethal arrhythmias."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "A patient taking lithium for bipolar disorder starts a low-sodium diet and ibuprofen for knee pain. What toxicity risk increases?",
+      "options": [
+        "Lithium levels drop subtherapeutic",
+        "Renal lithium reabsorption increases, causing acute lithium toxicity",
+        "Hyperkalemia",
+        "Hypoglycemia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Renal lithium reabsorption increases, causing acute lithium toxicity",
+      "rationale": "The kidney handles lithium like sodium; hyponatremia, dehydration, thiazides, and NSAIDs precipitate lithium toxicity."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "What is the primary antidote for acute acetaminophen overdose?",
+      "options": [
+        "Flumazenil",
+        "N-acetylcysteine (NAC)",
+        "Atropine",
+        "Deferoxamine"
+      ],
+      "answerIndex": 1,
+      "answerText": "N-acetylcysteine (NAC)",
+      "rationale": "N-acetylcysteine restores glutathione stores to neutralize the hepatotoxic metabolite NAPQI."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "Before administering a scheduled dose of oral digoxin to an adult, the nurse counts an apical pulse of 52 bpm. What should the nurse do?",
+      "options": [
+        "Give the dose and recheck in 4 hours",
+        "Hold the dose and notify the healthcare provider",
+        "Give half the dose",
+        "Give IV atropine immediately"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hold the dose and notify the healthcare provider",
+      "rationale": "Hold digoxin in adults for apical pulse <60 bpm and assess for toxicity symptoms and K+/digoxin levels."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology",
+      "prompt": "A patient on lisinopril develops acute swelling of the lips and tongue. What is the priority nursing action?",
+      "options": [
+        "Reassure the patient this is a harmless side effect",
+        "Assess airway patency immediately, stop lisinopril, and prepare for emergency airway/epinephrine",
+        "Switch to captopril",
+        "Give oral potassium"
+      ],
+      "answerIndex": 1,
+      "answerText": "Assess airway patency immediately, stop lisinopril, and prepare for emergency airway/epinephrine",
+      "rationale": "ACE-inhibitor bradykinin angioedema is a life-threatening airway emergency."
+    }
+  ]
+}

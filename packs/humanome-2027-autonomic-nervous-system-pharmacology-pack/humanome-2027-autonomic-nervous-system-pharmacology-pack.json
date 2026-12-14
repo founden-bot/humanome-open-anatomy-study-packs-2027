@@ -1,0 +1,158 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-autonomic-nervous-system-pharmacology-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-autonomic-nervous-system-pharmacology-pack",
+  "title": "2027 Autonomic Nervous System Receptors & Pharmacology Pack",
+  "subtitle": "Sympathetic vs parasympathetic pathways, Gq/Gi/Gs second messengers, and high-yield MCAT/USMLE/NCLEX drug classes.",
+  "exam_focus": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+  "subjects": [
+    "Autonomic Nervous System",
+    "Adrenergic Receptors",
+    "Muscarinic Receptors",
+    "MCAT",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "Receptor",
+    "G-Protein & Pathway",
+    "Primary Organ Effects",
+    "High-Yield Agonists & Blockers"
+  ],
+  "records": [
+    {
+      "term": "Alpha-1 (a1)",
+      "col2": "Gq -> IP3 / DAG -> Ca2+ up",
+      "col3": "Vascular smooth muscle constriction, pupillary dilator (mydriasis), internal sphincter contraction",
+      "col4": "Phenylephrine (agonist); Prazosin/Tamsulosin (blockers for BPH/HTN)."
+    },
+    {
+      "term": "Alpha-2 (a2)",
+      "col2": "Gi -> cAMP down",
+      "col3": "Presynaptic sympathetic outflow inhibition, decreased insulin & aqueous humor",
+      "col4": "Clonidine (centrally acting antihypertensive), Brimonidine."
+    },
+    {
+      "term": "Beta-1 (b1)",
+      "col2": "Gs -> cAMP up",
+      "col3": "Increased heart rate, contractility, AV conduction, and JG-cell renin release",
+      "col4": "Dobutamine (agonist); Metoprolol/Atenolol (cardioselective beta-1 blockers)."
+    },
+    {
+      "term": "Beta-2 (b2)",
+      "col2": "Gs -> cAMP up",
+      "col3": "Bronchodilation, skeletal muscle vasodilation, uterine relaxation, glycogenolysis",
+      "col4": "Albuterol, Terbutaline (agonists); Propranolol (nonselective -> avoid in asthma!)."
+    },
+    {
+      "term": "Muscarinic M1",
+      "col2": "Gq -> IP3 / DAG",
+      "col3": "CNS memory/arousal, enteric nervous system",
+      "col4": "Scopolamine / Benztropine block central M1."
+    },
+    {
+      "term": "Muscarinic M2",
+      "col2": "Gi -> cAMP down",
+      "col3": "Heart SA/AV nodes: decreases HR and conduction velocity",
+      "col4": "Atropine blocks M2 to treat symptomatic bradycardia."
+    },
+    {
+      "term": "Muscarinic M3",
+      "col2": "Gq -> IP3 / DAG",
+      "col3": "Bronchoconstriction, exocrine secretions, GI peristalsis, bladder contraction, miosis",
+      "col4": "Pilocarpine, Bethanechol (agonists); Ipratropium, Oxybutynin (blockers)."
+    },
+    {
+      "term": "Nicotinic (Nn & Nm)",
+      "col2": "Ligand-gated Na+/K+ channel",
+      "col3": "All autonomic ganglia (Nn), adrenal medulla (Nn), skeletal NMJ (Nm)",
+      "col4": "Pre-ganglionic sympathetic & parasympathetic neurons BOTH release ACh onto Nn."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which neurotransmitter and receptor are used by sympathetic postganglionic fibers innervating eccrine sweat glands?",
+      "options": [
+        "Norepinephrine on alpha-1",
+        "Acetylcholine on muscarinic (M3)",
+        "Epinephrine on beta-2",
+        "Acetylcholine on nicotinic (Nm)"
+      ],
+      "answerIndex": 1,
+      "answerText": "Acetylcholine on muscarinic (M3)",
+      "rationale": "Eccrine sweat glands are the classic exception: sympathetic postganglionic neurons release ACh onto muscarinic receptors."
+    },
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Why should a nonselective beta-blocker like propranolol be avoided in a patient with severe asthma?",
+      "options": [
+        "Blocks alpha-1 causing hypotension",
+        "Blocks beta-2 receptors causing bronchoconstriction",
+        "Activates M3 receptors directly",
+        "Blocks nicotinic receptors at the diaphragm"
+      ],
+      "answerIndex": 1,
+      "answerText": "Blocks beta-2 receptors causing bronchoconstriction",
+      "rationale": "Beta-2 blockade prevents bronchodilation and precipitates severe bronchospasm in asthmatics."
+    },
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Which G-protein signaling cascade is coupled to alpha-1 and M3 receptors?",
+      "options": [
+        "Gs (increases cAMP)",
+        "Gi (decreases cAMP)",
+        "Gq (activates PLC -> IP3/DAG -> Ca2+)",
+        "Direct tyrosine kinase"
+      ],
+      "answerIndex": 2,
+      "answerText": "Gq (activates PLC -> IP3/DAG -> Ca2+)",
+      "rationale": "Mnemonic QISS QIQ: a1=Gq, a2=Gi, b1=Gs, b2=Gs; M1=Gq, M2=Gi, M3=Gq."
+    },
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "A patient with organophosphate poisoning shows salivation, lacrimation, urination, diaphoresis, pinpoint pupils, and bronchospasm. Which drug immediately reverses life-threatening bronchorrhea?",
+      "options": [
+        "Physostigmine",
+        "Atropine",
+        "Pilocarpine",
+        "Prazosin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Atropine",
+      "rationale": "Atropine competitively blocks muscarinic (M3) receptors to dry airway secretions; pralidoxime then regenerates AChE."
+    },
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Stimulation of beta-1 receptors on renal juxtaglomerular (JG) cells triggers release of which substance?",
+      "options": [
+        "Aldosterone directly",
+        "Renin",
+        "ADH",
+        "Atrial natriuretic peptide"
+      ],
+      "answerIndex": 1,
+      "answerText": "Renin",
+      "rationale": "Sympathetic beta-1 activation stimulates JG cells to secrete renin, activating RAAS."
+    },
+    {
+      "section": "MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "The adrenal medulla functions as a modified sympathetic ganglion. What receptor sits on chromaffin cells?",
+      "options": [
+        "Alpha-1",
+        "Muscarinic M2",
+        "Nicotinic (Nn)",
+        "Beta-2"
+      ],
+      "answerIndex": 2,
+      "answerText": "Nicotinic (Nn)",
+      "rationale": "Preganglionic sympathetic fibers release ACh onto nicotinic (Nn) receptors on adrenal chromaffin cells to release epinephrine/NE."
+    }
+  ]
+}

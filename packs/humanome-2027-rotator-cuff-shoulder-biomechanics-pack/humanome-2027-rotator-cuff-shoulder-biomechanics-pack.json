@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-rotator-cuff-shoulder-biomechanics-pack",
+  "quiz_url": "https://humanome.co/?quiz=muscles-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-rotator-cuff-shoulder-biomechanics-pack",
+  "title": "2027 Rotator Cuff, Shoulder Joint & Upper Limb OIA Pack",
+  "subtitle": "SITS rotator cuff origins, insertions, actions, innervations, impingement tests, and shoulder dislocation anatomy.",
+  "exam_focus": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+  "subjects": [
+    "Rotator Cuff",
+    "Shoulder Anatomy",
+    "Muscle OIA",
+    "DPT Anatomy",
+    "Spring 2027 A&P I"
+  ],
+  "columns": [
+    "Muscle / Structure",
+    "Origin & Insertion",
+    "Primary Action & Innervation",
+    "Clinical Test & Practical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Supraspinatus",
+      "col2": "Supraspinous fossa -> Superior facet, greater tubercle",
+      "col3": "Initiates abduction (0-15 deg); Suprascapular nerve (C5-C6)",
+      "col4": "Most commonly torn rotator cuff tendon; positive Empty Can (Jobe) test."
+    },
+    {
+      "term": "Infraspinatus",
+      "col2": "Infraspinous fossa -> Middle facet, greater tubercle",
+      "col3": "Primary external rotation; Suprascapular nerve (C5-C6)",
+      "col4": "Weakness against resisted external rotation at 0 deg abduction."
+    },
+    {
+      "term": "Teres Minor",
+      "col2": "Lateral scapular border -> Inferior facet, greater tubercle",
+      "col3": "External rotation & adduction; Axillary nerve (C5-C6)",
+      "col4": "Forms superior border of quadrangular space (transmits axillary nerve & posterior circumflex humeral artery)."
+    },
+    {
+      "term": "Subscapularis",
+      "col2": "Subscapular fossa -> Lesser tubercle of humerus",
+      "col3": "Primary internal rotation; Upper & lower subscapular nerves",
+      "col4": "Only rotator cuff muscle inserting on the lesser tubercle; Lift-off / Belly-press test."
+    },
+    {
+      "term": "Deltoid (Acromial)",
+      "col2": "Lateral clavicle, acromion, spine -> Deltoid tuberosity",
+      "col3": "Abduction 15-90 deg (middle), flex/ext; Axillary nerve",
+      "col4": "Flattened shoulder contour in anterior glenohumeral dislocation."
+    },
+    {
+      "term": "Serratus Anterior",
+      "col2": "Ribs 1-8 -> Medial border of scapula",
+      "col3": "Protraction & upward rotation (>90 deg); Long thoracic nerve",
+      "col4": "Allows full overhead abduction above 90 degrees alongside upper/lower trapezius."
+    },
+    {
+      "term": "Biceps Brachii (Long Head)",
+      "col2": "Supraglenoid tubercle -> Radial tuberosity",
+      "col3": "Supination (primary) & elbow flexion; Musculocutaneous nerve",
+      "col4": "Tendon travels through the bicipital (intertubercular) groove; Popeye deformity if ruptured."
+    },
+    {
+      "term": "Latissimus Dorsi",
+      "col2": "T7-L5 spinous processes, iliac crest -> Intertubercular sulcus",
+      "col3": "Extension, adduction, internal rotation; Thoracodorsal nerve",
+      "col4": "Lady between two majors: inserts on floor of bicipital groove between pectoralis major and teres major."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which rotator cuff muscle is the ONLY one inserting on the lesser tubercle of the humerus?",
+      "options": [
+        "Supraspinatus",
+        "Infraspinatus",
+        "Teres minor",
+        "Subscapularis"
+      ],
+      "answerIndex": 3,
+      "answerText": "Subscapularis",
+      "rationale": "Supraspinatus, infraspinatus, and teres minor insert on the greater tubercle; subscapularis inserts on the lesser tubercle."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "A baseball pitcher has pain initiating shoulder abduction from 0 to 15 degrees and a positive Empty Can test. Which muscle tendon is impinged?",
+      "options": [
+        "Deltoid",
+        "Supraspinatus",
+        "Subscapularis",
+        "Teres major"
+      ],
+      "answerIndex": 1,
+      "answerText": "Supraspinatus",
+      "rationale": "Supraspinatus initiates the first 15 degrees of shoulder abduction and passes through the narrow subacromial space."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which nerve innervates BOTH supraspinatus and infraspinatus?",
+      "options": [
+        "Axillary nerve",
+        "Suprascapular nerve",
+        "Upper subscapular nerve",
+        "Thoracodorsal nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Suprascapular nerve",
+      "rationale": "The suprascapular nerve (C5-C6) supplies both supraspinatus and infraspinatus."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which two muscles work as a force couple to upwardly rotate the scapula during arm abduction above 90 degrees?",
+      "options": [
+        "Rhomboids and levator scapulae",
+        "Trapezius and serratus anterior",
+        "Pectoralis minor and subclavius",
+        "Teres major and latissimus dorsi"
+      ],
+      "answerIndex": 1,
+      "answerText": "Trapezius and serratus anterior",
+      "rationale": "Trapezius and serratus anterior upwardly rotate the glenoid fossa for overhead elevation beyond 90 degrees."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "The axillary nerve and posterior circumflex humeral artery pass through which anatomical space?",
+      "options": [
+        "Triangular space",
+        "Quadrangular space",
+        "Triangular interval",
+        "Cubital fossa"
+      ],
+      "answerIndex": 1,
+      "answerText": "Quadrangular space",
+      "rationale": "Bounded by teres minor, teres major, long head of triceps, and surgical neck of humerus."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "What is the primary supinator of a flexed forearm?",
+      "options": [
+        "Brachialis",
+        "Biceps brachii",
+        "Pronator teres",
+        "Coracobrachialis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Biceps brachii",
+      "rationale": "Biceps brachii inserts on the radial tuberosity and acts as the strongest supinator when the elbow is flexed."
+    }
+  ]
+}

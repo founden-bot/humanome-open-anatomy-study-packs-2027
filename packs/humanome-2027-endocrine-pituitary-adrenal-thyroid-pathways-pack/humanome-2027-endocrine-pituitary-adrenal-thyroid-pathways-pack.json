@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-endocrine-pituitary-adrenal-thyroid-pathways-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-endocrine-pituitary-adrenal-thyroid-pathways-pack",
+  "title": "2027 Pituitary, Adrenal Cortex Zones & Thyroid Synthesis Pack",
+  "subtitle": "Anterior vs posterior pituitary hormones, GFR adrenal cortex layers, thyroid organification, and feedback disorders.",
+  "exam_focus": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+  "subjects": [
+    "Endocrine System",
+    "Adrenal Cortex",
+    "Pituitary Gland",
+    "Thyroid Physiology",
+    "MCAT B/B"
+  ],
+  "columns": [
+    "Gland / Zone",
+    "Hormone Secreted",
+    "Control Signal & Mechanism",
+    "Classic Excess / Deficiency"
+  ],
+  "records": [
+    {
+      "term": "Anterior Pituitary (FLAT PEG)",
+      "col2": "FSH, LH, ACTH, TSH | Prolactin, Endorphins, GH",
+      "col3": "Hypothalamic releasing hormones via hypophyseal portal system",
+      "col4": "Dopamine (PIH) TONICALLY INHIBITS prolactin; stalk compression raises prolactin."
+    },
+    {
+      "term": "Posterior Pituitary",
+      "col2": "ADH (vasopressin) & Oxytocin",
+      "col3": "Synthesized in supraoptic & paraventricular hypothalamic nuclei",
+      "col4": "Stored and released from axon terminals; NOT synthesized in pituitary."
+    },
+    {
+      "term": "Zona Glomerulosa (Outer Adrenal)",
+      "col2": "Aldosterone (Mineralocorticoid)",
+      "col3": "Primarily regulated by RAAS (Angiotensin II) & serum K+ (NOT ACTH)",
+      "col4": "Conn syndrome: HTN, hypokalemia, metabolic alkalosis, low renin."
+    },
+    {
+      "term": "Zona Fasciculata (Middle Adrenal)",
+      "col2": "Cortisol (Glucocorticoid)",
+      "col3": "Regulated by CRH -> ACTH; raises glucose, anti-inflammatory, permissive for catecholamines",
+      "col4": "Cushing syndrome: central obesity, striae, moon facies, hyperglycemia, proximal weakness."
+    },
+    {
+      "term": "Zona Reticularis (Inner Adrenal)",
+      "col2": "Androgens (DHEA-S, androstenedione)",
+      "col3": "Regulated by ACTH ('Salt, Sugar, Sex - deeper you go sweeter it gets')",
+      "col4": "21-hydroxylase deficiency (CAH): low cortisol/aldosterone, high androgens (virilization)."
+    },
+    {
+      "term": "Thyroid Synthesis (Follicular Cells)",
+      "col2": "Iodide uptake -> TPO oxidation/organification -> MIT/DIT coupling -> T4/T3",
+      "col3": "TSH activates Gs -> cAMP; T3 is 4x more active (peripheral 5'-deiodinase)",
+      "col4": "PTU blocks BOTH TPO and peripheral T4->T3 conversion; Methimazole blocks TPO."
+    },
+    {
+      "term": "Graves vs Hashimoto",
+      "col2": "Graves: TSH-receptor stimulating IgG (hyperthyroid) | Hashimoto: Anti-TPO/Tg (hypothyroid)",
+      "col3": "Graves: low TSH, high free T4, exophthalmos, pretibial myxedema",
+      "col4": "Primary hypothyroidism: HIGH TSH, low free T4; secondary: LOW TSH, low free T4."
+    },
+    {
+      "term": "Pheochromocytoma (Adrenal Medulla)",
+      "col2": "Excess epinephrine & norepinephrine (chromaffin tumor)",
+      "col3": "5 Ps: Pressure (episodic HTN), Pain (headache), Perspiration, Palpitations, Pallor",
+      "col4": "Always give ALPHA-blocker (phenoxybenzamine) BEFORE beta-blocker to prevent unopposed alpha crisis!"
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "From outermost to innermost, what is the correct order of the three adrenal cortex zones and their primary hormone classes?",
+      "options": [
+        "Fasciculata (Salt), Glomerulosa (Sugar), Reticularis (Sex)",
+        "Glomerulosa (Aldosterone), Fasciculata (Cortisol), Reticularis (Androgens)",
+        "Reticularis, Fasciculata, Glomerulosa",
+        "Medulla, Glomerulosa, Fasciculata"
+      ],
+      "answerIndex": 1,
+      "answerText": "Glomerulosa (Aldosterone), Fasciculata (Cortisol), Reticularis (Androgens)",
+      "rationale": "GFR = Salt, Sugar, Sex: Glomerulosa (aldosterone), Fasciculata (cortisol), Reticularis (androgens)."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Why does a pituitary stalk transection or non-functioning macroadenoma cause HYPERprolactinemia?",
+      "options": [
+        "Hypothalamus stops making prolactin",
+        "Loss of tonic hypothalamic dopamine inhibition allows lactotrophs to secrete prolactin",
+        "Posterior pituitary makes prolactin",
+        "TRH disappears"
+      ],
+      "answerIndex": 1,
+      "answerText": "Loss of tonic hypothalamic dopamine inhibition allows lactotrophs to secrete prolactin",
+      "rationale": "Prolactin is uniquely under tonic inhibitory control by hypothalamic dopamine."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "In a patient with primary hypothyroidism (Hashimoto thyroiditis), what is the expected TSH and free T4 pattern?",
+      "options": [
+        "Low TSH, Low free T4",
+        "High TSH, Low free T4",
+        "Low TSH, High free T4",
+        "High TSH, High free T4"
+      ],
+      "answerIndex": 1,
+      "answerText": "High TSH, Low free T4",
+      "rationale": "Low T4 removes negative feedback on the anterior pituitary, elevating TSH."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Which class of medication MUST be given BEFORE a beta-blocker prior to surgical resection of a pheochromocytoma?",
+      "options": [
+        "Alpha-adrenergic blocker (phenoxybenzamine)",
+        "ACE inhibitor",
+        "Loop diuretic",
+        "Insulin"
+      ],
+      "answerIndex": 0,
+      "answerText": "Alpha-adrenergic blocker (phenoxybenzamine)",
+      "rationale": "Blocking beta-2 vasodilation without alpha-1 blockade causes severe unopposed alpha-mediated hypertensive crisis."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Which primary signal regulates aldosterone secretion from the zona glomerulosa?",
+      "options": [
+        "ACTH exclusively",
+        "Angiotensin II and elevated serum potassium",
+        "TSH",
+        "Insulin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Angiotensin II and elevated serum potassium",
+      "rationale": "RAAS (Angiotensin II) and high plasma K+ are the primary regulators of aldosterone, sparing it in secondary pituitary ACTH deficiency."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Where are ADH and oxytocin synthesized?",
+      "options": [
+        "Posterior pituitary pituicytes",
+        "Supraoptic and paraventricular nuclei of the hypothalamus",
+        "Anterior pituitary basophils",
+        "Adrenal medulla"
+      ],
+      "answerIndex": 1,
+      "answerText": "Supraoptic and paraventricular nuclei of the hypothalamus",
+      "rationale": "Both are synthesized in hypothalamic nuclei and transported down axons to the posterior pituitary for release."
+    }
+  ]
+}

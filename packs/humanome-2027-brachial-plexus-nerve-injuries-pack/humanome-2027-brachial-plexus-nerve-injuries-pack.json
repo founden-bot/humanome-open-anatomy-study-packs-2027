@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-brachial-plexus-nerve-injuries-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-brachial-plexus-nerve-injuries-pack",
+  "title": "2027 Brachial Plexus Roots-to-Branches & Nerve Injuries Pack",
+  "subtitle": "Complete C5-T1 roots, trunks, divisions, cords, terminal nerves, and classic USMLE/DPT clinical palsy localizations.",
+  "exam_focus": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+  "subjects": [
+    "Brachial Plexus",
+    "Peripheral Nerves",
+    "USMLE Step 1",
+    "Upper Limb Anatomy",
+    "Spring 2027 A&P"
+  ],
+  "columns": [
+    "Nerve / Level",
+    "Root Values",
+    "Motor & Sensory Territory",
+    "Classic Lesion & Presentation"
+  ],
+  "records": [
+    {
+      "term": "Erb-Duchenne Palsy (Upper Trunk)",
+      "col2": "C5-C6",
+      "col3": "Deltoid, supraspinatus, infraspinatus, biceps, brachialis",
+      "col4": "Waiter's tip posture (arm adducted, internally rotated, pronated); traction on neck/shoulder."
+    },
+    {
+      "term": "Klumpke Palsy (Lower Trunk)",
+      "col2": "C8-T1",
+      "col3": "Intrinsic hand muscles (ulnar + median)",
+      "col4": "Total claw hand + possible Horner syndrome (ptosis, miosis, anhidrosis) if T1 sympathetics injured."
+    },
+    {
+      "term": "Long Thoracic Nerve",
+      "col2": "C5-C7",
+      "col3": "Serratus anterior (protracts/upwardly rotates scapula)",
+      "col4": "Medial winged scapula after axillary lymph node dissection or lateral thoracic stab wound."
+    },
+    {
+      "term": "Axillary Nerve",
+      "col2": "C5-C6",
+      "col3": "Deltoid, teres minor; regimental badge lateral shoulder skin",
+      "col4": "Surgical neck of humerus fracture or anterior shoulder dislocation; impaired abduction >15 deg."
+    },
+    {
+      "term": "Musculocutaneous Nerve",
+      "col2": "C5-C7",
+      "col3": "Biceps brachii, brachialis, coracobrachialis; lateral forearm skin",
+      "col4": "Weak elbow flexion/supination and lateral antebrachial sensory loss."
+    },
+    {
+      "term": "Radial Nerve",
+      "col2": "C5-T1",
+      "col3": "Triceps, brachioradialis, wrist/finger extensors; dorsal thumb web",
+      "col4": "Midshaft humeral fracture (radial groove) -> wrist drop; spares triceps if distal to axilla."
+    },
+    {
+      "term": "Median Nerve",
+      "col2": "C5-T1",
+      "col3": "Anterior forearm flexors (most), LOAF hand muscles; lateral 3.5 digits",
+      "col4": "Carpal tunnel -> thenar atrophy + Ape hand; supracondylar fracture -> Pope's blessing on fist."
+    },
+    {
+      "term": "Ulnar Nerve",
+      "col2": "C8-T1",
+      "col3": "FCU, medial FDP, interossei, hypothenar; medial 1.5 digits",
+      "col4": "Medial epicondyle fracture or Guyon canal -> ulnar claw, positive Froment sign (weak adductor pollicis)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "A patient with a midshaft humeral fracture cannot extend the wrist or MCP joints, yet elbow extension remains intact. Which nerve is injured?",
+      "options": [
+        "Axillary nerve",
+        "Radial nerve in the spiral groove",
+        "Median nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Radial nerve in the spiral groove",
+      "rationale": "Triceps branches arise proximal to the radial groove; midshaft fracture spares elbow extension while paralyzing wrist/finger extensors."
+    },
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "Following a difficult shoulder dystocia delivery, a newborn holds the right arm adducted, internally rotated, and forearm pronated. Which brachial plexus segment is damaged?",
+      "options": [
+        "Lower trunk (C8-T1)",
+        "Upper trunk (C5-C6)",
+        "Posterior cord",
+        "Medial cord"
+      ],
+      "answerIndex": 1,
+      "answerText": "Upper trunk (C5-C6)",
+      "rationale": "Traction on the upper trunk (C5-C6) causes Erb-Duchenne waiter's tip palsy."
+    },
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "After axillary lymph node dissection, a patient's medial scapular border protrudes posteriorly when pushing against a wall. Which nerve was injured?",
+      "options": [
+        "Thoracodorsal nerve",
+        "Long thoracic nerve",
+        "Dorsal scapular nerve",
+        "Suprascapular nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Long thoracic nerve",
+      "rationale": "Long thoracic nerve (C5-C7) innervates serratus anterior; injury causes medial scapular winging."
+    },
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "Which cord of the brachial plexus gives rise to both the axillary and radial nerves?",
+      "options": [
+        "Lateral cord",
+        "Medial cord",
+        "Posterior cord",
+        "Upper trunk"
+      ],
+      "answerIndex": 2,
+      "answerText": "Posterior cord",
+      "rationale": "The posterior cord (all three posterior divisions) terminates as the axillary and radial nerves."
+    },
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "A cyclist develops numbness over the 5th digit and weakness abducting/adducting the fingers without forearm flexor weakness. Where is the compression?",
+      "options": [
+        "Cubital tunnel",
+        "Guyon canal at the wrist",
+        "Carpal tunnel",
+        "Anterior interosseous branch"
+      ],
+      "answerIndex": 1,
+      "answerText": "Guyon canal at the wrist",
+      "rationale": "Guyon canal compresses the ulnar nerve distally at the wrist, affecting hand intrinsics and medial 1.5 digits while sparing FCU/FDP."
+    },
+    {
+      "section": "USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I",
+      "prompt": "Sensory loss over the regimental badge patch on the lateral deltoid indicates injury to which nerve?",
+      "options": [
+        "Suprascapular nerve",
+        "Axillary nerve",
+        "Lateral pectoral nerve",
+        "Radial nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Axillary nerve",
+      "rationale": "The superior lateral cutaneous nerve of the arm is a sensory branch of the axillary nerve."
+    }
+  ]
+}

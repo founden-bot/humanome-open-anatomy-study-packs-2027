@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-usmle-neuro-brainstem-rule-of-4-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-usmle-neuro-brainstem-rule-of-4-pack",
+  "title": "2027 USMLE Step 1 Brainstem Rule of 4 & Cranial Nerve Nuclei Pack",
+  "subtitle": "Medial vs lateral midbrain, pons, and medulla syndromes (Weber, Millard-Gubler, Wallenberg, Medial Medullary).",
+  "exam_focus": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+  "subjects": [
+    "Brainstem Syndromes",
+    "Rule of 4",
+    "Cranial Nerve Nuclei",
+    "USMLE Step 1",
+    "Neuroanatomy"
+  ],
+  "columns": [
+    "Brainstem Rule / Syndrome",
+    "Anatomical Level & Vessel",
+    "Structures Damaged",
+    "Classic Board Presentation"
+  ],
+  "records": [
+    {
+      "term": "Rule of 4: 4 Midline ('M') Structures",
+      "col2": "All levels (paramedian branches)",
+      "col3": "Motor pathway (CST), Medial lemniscus, Medial longitudinal fasciculus (MLF), Motor nuclei (CN 3,4,6,12)",
+      "col4": "CNs dividing evenly into 12 (3, 4, 6, 12) sit medially!"
+    },
+    {
+      "term": "Rule of 4: 4 Side ('S') Structures",
+      "col2": "All levels (circumferential branches)",
+      "col3": "Spinocerebellar, Spinothalamic, Sensory nucleus of V, Sympathetic pathway",
+      "col4": "Lateral brainstem lesions cause ipsilateral Horner + ataxia + facial pain/temp loss + contralateral body pain/temp loss."
+    },
+    {
+      "term": "CN Level Distribution",
+      "col2": "4 above pons (1,2,3,4); 4 in pons (5,6,7,8); 4 in medulla (9,10,11,12)",
+      "col3": "Midbrain: III, IV | Pons: V, VI, VII, VIII | Medulla: IX, X, XI, XII",
+      "col4": "Match the ipsilateral cranial nerve deficit to instantly pinpoint the brainstem level."
+    },
+    {
+      "term": "Medial Medullary Syndrome",
+      "col2": "Medulla (Anterior spinal artery)",
+      "col3": "CST, Medial lemniscus, CN XII",
+      "col4": "Contralateral limb hemiparesis & vibration loss + ipsilateral tongue deviation toward lesion."
+    },
+    {
+      "term": "Lateral Medullary (Wallenberg)",
+      "col2": "Medulla (PICA)",
+      "col3": "STT, Spinal V, Vestibular, Sympathetics, Nucleus ambiguus (IX/X)",
+      "col4": "Dysphagia/hoarseness + vertigo + ipsilateral Horner/facial pain loss + contralateral body pain loss."
+    },
+    {
+      "term": "Lateral Pontine (Marie-Foix)",
+      "col2": "Pons (AICA)",
+      "col3": "Same 'S' tracts + CN VII (facial paralysis) & CN VIII (deafness/vertigo)",
+      "col4": "Key differentiator from Wallenberg: facial droop & hearing loss (AICA) vs dysphagia/hoarseness (PICA)."
+    },
+    {
+      "term": "Medial Pontine Syndrome",
+      "col2": "Pons (Paramedian basilar branches)",
+      "col3": "CST, Medial lemniscus, CN VI (+/- CN VII)",
+      "col4": "Contralateral hemiparesis & vibration loss + ipsilateral lateral rectus palsy (medial strabismus)."
+    },
+    {
+      "term": "Weber Syndrome (Medial Midbrain)",
+      "col2": "Midbrain (PCA paramedian branches)",
+      "col3": "Cerebral peduncle (CST) + CN III fibers",
+      "col4": "Ipsilateral CN III palsy ('down and out' + ptosis + blown pupil) + contralateral hemiparesis."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "Which four cranial nerve motor nuclei sit in the MEDIAL brainstem according to the Rule of 4?",
+      "options": [
+        "CN I, II, V, VII",
+        "CN III, IV, VI, XII",
+        "CN V, VII, IX, X",
+        "CN VIII, IX, X, XI"
+      ],
+      "answerIndex": 1,
+      "answerText": "CN III, IV, VI, XII",
+      "rationale": "The 4 cranial nerves that divide evenly into 12 (3, 4, 6, 12) have midline motor nuclei."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "A patient has right-sided facial paralysis, right-sided hearing loss, vertigo, ipsilateral Horner syndrome, and left-sided body pain/temp loss. Which artery is occluded?",
+      "options": [
+        "Right PICA",
+        "Right AICA",
+        "Right anterior spinal artery",
+        "Left PCA"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right AICA",
+      "rationale": "AICA (lateral pontine syndrome) hits CN VII and CN VIII alongside lateral 'S' tracts; PICA hits nucleus ambiguus (dysphagia)."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "A stroke causes left-sided ptosis with a down-and-out left eye plus right-sided arm and leg paralysis. What is this syndrome and brainstem level?",
+      "options": [
+        "Wallenberg syndrome (medulla)",
+        "Weber syndrome (medial midbrain)",
+        "Locked-in syndrome (ventral pons)",
+        "Medial medullary syndrome"
+      ],
+      "answerIndex": 1,
+      "answerText": "Weber syndrome (medial midbrain)",
+      "rationale": "Ipsilateral CN III + contralateral corticospinal hemiparesis localizes to the medial midbrain (Weber syndrome)."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "Which structure distinguishes Medial Medullary syndrome (anterior spinal artery) from Medial Pontine syndrome?",
+      "options": [
+        "Contralateral hemiparesis",
+        "Ipsilateral CN XII tongue deviation vs Ipsilateral CN VI gaze palsy",
+        "Contralateral vibration loss",
+        "Ipsilateral Horner syndrome"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ipsilateral CN XII tongue deviation vs Ipsilateral CN VI gaze palsy",
+      "rationale": "CN XII exits the medial medulla; CN VI exits the medial pons."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "An ipsilateral Horner syndrome (ptosis, miosis, anhidrosis) in a lateral brainstem stroke results from damage to which tract?",
+      "options": [
+        "Medial lemniscus",
+        "Descending hypothalamic sympathetic fibers",
+        "Corticospinal tract",
+        "Medial longitudinal fasciculus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Descending hypothalamic sympathetic fibers",
+      "rationale": "Descending first-order sympathetic fibers travel in the lateral brainstem ('S' = Sympathetic pathway)."
+    },
+    {
+      "section": "USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy",
+      "prompt": "Damage to the right medial longitudinal fasciculus (MLF) in multiple sclerosis causes which eye movement deficit on attempted leftward gaze?",
+      "options": [
+        "Left eye cannot abduct",
+        "Right eye fails to adduct, with horizontal nystagmus of abducting left eye",
+        "Bilateral ptosis",
+        "Complete downward gaze paralysis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right eye fails to adduct, with horizontal nystagmus of abducting left eye",
+      "rationale": "Right internuclear ophthalmoplegia (INO): impaired ipsilateral (right) adduction with nystagmus in the contralateral abducting eye; convergence is spared."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-coronary-arteries-ecg-mi-territories-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-coronary-arteries-ecg-mi-territories-pack",
+  "title": "2027 Coronary Arteries, 12-Lead ECG & MI Territories Pack",
+  "subtitle": "LAD, LCX, and RCA anatomical territories, 12-lead STEMI localization, and conduction node blood supply.",
+  "exam_focus": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+  "subjects": [
+    "Coronary Arteries",
+    "12-Lead ECG",
+    "Myocardial Infarction",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "MI Territory",
+    "ECG Leads (ST Elevation)",
+    "Culprit Coronary Artery",
+    "Complication & Clinical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Anterior Wall MI",
+      "col2": "V1, V2, V3, V4",
+      "col3": "Left Anterior Descending (LAD)",
+      "col4": "Most common MI artery ('widowmaker'); risks LV aneurysm, septal rupture, anterior pump failure."
+    },
+    {
+      "term": "Lateral Wall MI",
+      "col2": "I, aVL, V5, V6",
+      "col3": "Left Circumflex Artery (LCX)",
+      "col4": "Supplies lateral wall of LV; left-dominant hearts (~10%) supply PDA from LCX."
+    },
+    {
+      "term": "Inferior Wall MI",
+      "col2": "II, III, aVF",
+      "col3": "Right Coronary Artery (RCA, ~85% right-dominant)",
+      "col4": "RCA supplies SA & AV nodes -> bradycardia/AV block; AVOID nitroglycerin if RV infarct (preload dependent)!"
+    },
+    {
+      "term": "Posterior Wall MI",
+      "col2": "ST depression V1-V3; ST elevation V7-V9",
+      "col3": "Posterior Descending Artery (PDA, usually RCA)",
+      "col4": "Posteromedial papillary muscle has SINGLE blood supply (PDA) -> acute mitral regurgitation."
+    },
+    {
+      "term": "SA Node Supply",
+      "col2": "Right atrium junction with SVC",
+      "col3": "RCA (~60%) or LCX (~40%)",
+      "col4": "Sinus bradycardia or sinus arrest in inferior STEMI."
+    },
+    {
+      "term": "AV Node Supply",
+      "col2": "Interatrial septum near coronary sinus",
+      "col3": "RCA (~85-90% via PDA)",
+      "col4": "AV nodal Wenckebach (Mobitz I) or complete heart block in inferior MI."
+    },
+    {
+      "term": "Great Cardiac Vein",
+      "col2": "Anterior interventricular sulcus",
+      "col3": "Travels alongside LAD -> drains into coronary sinus",
+      "col4": "Coronary sinus opens directly into the posterior right atrium."
+    },
+    {
+      "term": "Post-MI Timeline",
+      "col2": "0-4h normal; 1-3d neutrophils; 3-7d macrophages",
+      "col3": "Peak free wall / septal rupture risk: Days 4-7",
+      "col4": "Macrophages clear necrotic tissue -> softest myocardium around days 4-7 -> cardiac tamponade risk."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "A patient has ST-segment elevations in leads II, III, and aVF with hypotension and clear lungs. Which artery is occluded, and which medication must be held?",
+      "options": [
+        "LAD; hold aspirin",
+        "RCA (inferior/RV MI); hold nitroglycerin",
+        "LCX; hold heparin",
+        "LAD; hold oxygen"
+      ],
+      "answerIndex": 1,
+      "answerText": "RCA (inferior/RV MI); hold nitroglycerin",
+      "rationale": "Leads II, III, aVF localize to the inferior wall (RCA); RV involvement makes cardiac output preload-dependent, so nitrates can cause catastrophic hypotension."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "ST elevations in leads V1 through V4 indicate occlusion of which coronary vessel?",
+      "options": [
+        "Right coronary artery",
+        "Left circumflex artery",
+        "Left anterior descending artery (LAD)",
+        "Posterior descending artery"
+      ],
+      "answerIndex": 2,
+      "answerText": "Left anterior descending artery (LAD)",
+      "rationale": "LAD supplies the anterior wall and anterior 2/3 of the interventricular septum (V1-V4)."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Why is the posteromedial papillary muscle far more likely to rupture after an MI than the anterolateral papillary muscle?",
+      "options": [
+        "It has higher wall stress",
+        "It receives a SINGLE blood supply (PDA), whereas anterolateral gets dual LAD + LCX supply",
+        "It lacks chordae tendineae",
+        "It sits in the right ventricle"
+      ],
+      "answerIndex": 1,
+      "answerText": "It receives a SINGLE blood supply (PDA), whereas anterolateral gets dual LAD + LCX supply",
+      "rationale": "Single arterial supply from the PDA makes the posteromedial papillary muscle vulnerable to rupture."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Five days after a large anterior STEMI, a patient suddenly collapses with JVD, muffled heart sounds, and pulseless electrical activity. What occurred?",
+      "options": [
+        "Dressler syndrome",
+        "Ventricular free wall rupture causing cardiac tamponade",
+        "Pulmonary embolism",
+        "Mitral stenosis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ventricular free wall rupture causing cardiac tamponade",
+      "rationale": "Macrophage-mediated structural weakening peaks 4 to 7 days post-MI, risking ventricular free wall rupture and tamponade."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Where does the coronary sinus empty deoxygenated myocardial blood?",
+      "options": [
+        "Left atrium",
+        "Right atrium",
+        "Superior vena cava",
+        "Pulmonary trunk"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right atrium",
+      "rationale": "The coronary sinus empties directly into the right atrium between the IVC opening and tricuspid valve."
+    },
+    {
+      "section": "USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "ST elevation in leads I, aVL, V5, and V6 localizes ischemia to which myocardial wall?",
+      "options": [
+        "Inferior wall",
+        "Lateral wall (LCX)",
+        "Septal wall",
+        "Right ventricle"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lateral wall (LCX)",
+      "rationale": "Leads I, aVL, V5, and V6 view the lateral left ventricle supplied by the left circumflex artery."
+    }
+  ]
+}

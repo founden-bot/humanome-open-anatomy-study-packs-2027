@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-nclex-renal-diabetes-endocrine-emergencies-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-nclex-renal-diabetes-endocrine-emergencies-pack",
+  "title": "2027 Next-Gen NCLEX-RN DKA/HHS, SIADH/DI & AKI Priority Care Pack",
+  "subtitle": "DKA vs HHS insulin & potassium thresholds, SIADH vs Diabetes Insipidus sodium safety, and AKI/dialysis cues.",
+  "exam_focus": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+  "subjects": [
+    "Next-Gen NCLEX-RN",
+    "DKA & HHS",
+    "SIADH & DI",
+    "Acute Kidney Injury",
+    "Endocrine Nursing"
+  ],
+  "columns": [
+    "Endocrine / Renal Crisis",
+    "Key Diagnostic Labs",
+    "First-Line Treatment Sequence",
+    "Critical NCLEX Safety Rule"
+  ],
+  "records": [
+    {
+      "term": "Diabetic Ketoacidosis (DKA)",
+      "col2": "Glucose >250, pH <7.30, HCO3- <18, +ketones, Kussmaul breathing",
+      "col3": "1. IV 0.9% NS fluids -> 2. Check K+ -> 3. IV Regular insulin",
+      "col4": "HOLD insulin if K+ <3.3 mEq/L until K+ replaced! Add D5W when glucose reaches ~250 mg/dL."
+    },
+    {
+      "term": "Hyperosmolar Hyperglycemic State (HHS)",
+      "col2": "Glucose >600, osmolality >320, NO significant ketosis/acidosis (Type 2 DM)",
+      "col3": "Aggressive IV hydration first, then low-dose IV regular insulin",
+      "col4": "Extreme dehydration causes profound neuro changes (seizures/coma); monitor for fluid overload."
+    },
+    {
+      "term": "SIADH (Too Much ADH)",
+      "col2": "Hyponatremia (Na+ <135), low serum osmolality, HIGH urine osmolality/SG",
+      "col3": "Fluid restriction (800-1000 mL/day), 3% hypertonic saline ONLY if seizing",
+      "col4": "Seizure precautions! Correct Na+ slowly (<=8 mEq/L per 24h) to avoid osmotic demyelination."
+    },
+    {
+      "term": "Diabetes Insipidus (Too Little ADH)",
+      "col2": "Polyuria (4-20 L/day dilute urine, SG <1.005), HYPERnatremia",
+      "col3": "Desmopressin (DDAVP) for central DI + hypotonic fluids",
+      "col4": "Monitor daily weights & strict I&O; watch for hypovolemic shock."
+    },
+    {
+      "term": "Addisonian (Adrenal) Crisis",
+      "col2": "Severe hypotension, HYPOglycemia, HYPOnatremia, HYPERkalemia",
+      "col3": "IV Hydrocortisone + 0.9% NS + IV Dextrose",
+      "col4": "Never stop chronic corticosteroids abruptly; stress-dose steroids needed during infection/surgery."
+    },
+    {
+      "term": "Thyroid Storm",
+      "col2": "High fever, HR >140/AFib, agitation, delirium",
+      "col3": "Beta-blocker (propranolol) + PTU/methimazole + iodine (1 hr AFTER ATD) + steroids",
+      "col4": "Avoid aspirin (displaces bound thyroid hormone, worsening storm); cool with acetaminophen."
+    },
+    {
+      "term": "Acute Kidney Injury (Prerenal vs Intrinsic)",
+      "col2": "Prerenal: BUN:Cr >20:1, FENa <1% | Intrinsic ATN: muddy brown casts, FENa >2%",
+      "col3": "Restore perfusion (prerenal); stop nephrotoxins (NSAIDs, aminoglycosides, contrast)",
+      "col4": "Monitor for hyperkalemia, metabolic acidosis, and pulmonary edema in oliguric phase."
+    },
+    {
+      "term": "AV Fistula (Hemodialysis) Care",
+      "col2": "Palpable thrill & audible bruit",
+      "col3": "NEVER take BP, draw blood, or place IV in fistula arm",
+      "col4": "Absence of thrill/bruit = thrombosis emergency; notify provider immediately."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "A patient in DKA has glucose 540 mg/dL, pH 7.18, and serum potassium 2.9 mEq/L. What must the nurse verify BEFORE starting the IV regular insulin drip?",
+      "options": [
+        "Administer IV sodium bicarbonate first",
+        "Replace potassium first because insulin drives K+ intracellularly and risks fatal arrhythmia",
+        "Give subcutaneous NPH insulin",
+        "Restrict IV fluids"
+      ],
+      "answerIndex": 1,
+      "answerText": "Replace potassium first because insulin drives K+ intracellularly and risks fatal arrhythmia",
+      "rationale": "Insulin shifts K+ into cells; starting insulin when K+ <3.3 mEq/L can trigger lethal hypokalemic cardiac arrest."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "A patient with small-cell lung cancer develops SIADH with Na+ 118 mEq/L and confusion. Which intervention is the top nursing safety priority?",
+      "options": [
+        "Encourage 3 L/day oral fluids",
+        "Implement seizure precautions and strict fluid restriction",
+        "Administer desmopressin (DDAVP)",
+        "Rapidly raise Na+ by 20 mEq/L in 6 hours"
+      ],
+      "answerIndex": 1,
+      "answerText": "Implement seizure precautions and strict fluid restriction",
+      "rationale": "Severe hyponatremia causes cerebral edema and seizures; slow Na+ correction prevents osmotic demyelination syndrome."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "Which lab triad is classic for an acute Addisonian (adrenal) crisis?",
+      "options": [
+        "Hypernatremia, hypokalemia, hyperglycemia",
+        "Hyponatremia, hyperkalemia, hypoglycemia",
+        "Hypercalcemia, hypokalemia, alkalosis",
+        "Hyponatremia, hypokalemia, hypertension"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hyponatremia, hyperkalemia, hypoglycemia",
+      "rationale": "Aldosterone loss causes low Na+/high K+/hypotension; cortisol loss causes hypoglycemia."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "Which antipyretic is CONTRAINDICATED in a patient experiencing thyroid storm?",
+      "options": [
+        "Acetaminophen",
+        "Aspirin (salicylates)",
+        "Cooling blanket",
+        "IV normal saline"
+      ],
+      "answerIndex": 1,
+      "answerText": "Aspirin (salicylates)",
+      "rationale": "Salicylates displace T3/T4 from thyroid-binding globulin, acutely increasing free active thyroid hormone."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "When caring for a patient with a left forearm hemodialysis AV fistula, what assessment finding requires immediate provider notification?",
+      "options": [
+        "Palpable vibrating thrill",
+        "Audible swooshing bruit",
+        "Absent thrill and absent bruit",
+        "Warm pink fingers"
+      ],
+      "answerIndex": 2,
+      "answerText": "Absent thrill and absent bruit",
+      "rationale": "Loss of thrill or bruit signals acute fistula clotting/occlusion requiring urgent vascular intervention."
+    },
+    {
+      "section": "2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II",
+      "prompt": "Which finding differentiates Diabetes Insipidus from SIADH?",
+      "options": [
+        "Low urine specific gravity (<1.005) and massive dilute polyuria",
+        "High urine specific gravity (>1.030) and hyponatremia",
+        "Fluid overload and crackles",
+        "Elevated serum potassium"
+      ],
+      "answerIndex": 0,
+      "answerText": "Low urine specific gravity (<1.005) and massive dilute polyuria",
+      "rationale": "Lack of ADH prevents renal water reabsorption, causing high-volume dilute urine (low SG) and hypernatremia."
+    }
+  ]
+}

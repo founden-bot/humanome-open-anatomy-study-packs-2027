@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-vertebral-column-back-muscles-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-1-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-vertebral-column-back-muscles-pack",
+  "title": "2027 Vertebral Column, Back Muscles & Lumbar Puncture Levels Pack",
+  "subtitle": "Cervical/thoracic/lumbar vertebral ID, atlas/axis landmarks, spinal ligaments, and exact LP tissue layer sequence.",
+  "exam_focus": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+  "subjects": [
+    "Vertebral Column",
+    "Back Anatomy",
+    "Lumbar Puncture",
+    "Spring 2027 A&P I",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Structure / Level",
+    "Distinguishing Feature",
+    "Key Relationships",
+    "Practical & Clinical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Atlas (C1)",
+      "col2": "No vertebral body, no spinous process",
+      "col3": "Superior articular facets cradle occipital condyles",
+      "col4": "Allows 'yes' nodding motion at atlanto-occipital joint."
+    },
+    {
+      "term": "Axis (C2)",
+      "col2": "Dens (odontoid process) projects superiorly",
+      "col3": "Held against anterior arch of C1 by transverse ligament",
+      "col4": "Allows 'no' rotational motion; Hangman fracture = C2 pedicles."
+    },
+    {
+      "term": "Cervical Vertebrae (C3-C7)",
+      "col2": "Transverse foramina (vertebral artery C1-C6)",
+      "col3": "Bifid spinous processes; C7 = vertebra prominens",
+      "col4": "C8 nerve root exits BELOW C7; all thoracic/lumbar roots exit below their numbered vertebra."
+    },
+    {
+      "term": "Thoracic Vertebrae (T1-T12)",
+      "col2": "Costal demifacets on body + transverse costal facets",
+      "col3": "Long downward-sloping spinous processes",
+      "col4": "Heart-shaped vertebral bodies; articulate with rib heads and tubercles."
+    },
+    {
+      "term": "Lumbar Vertebrae (L1-L5)",
+      "col2": "Large kidney-shaped bodies, short blunt spinous processes",
+      "col3": "No transverse foramina, no costal facets",
+      "col4": "Most common disc herniations: L4-L5 (compresses L5 root) and L5-S1 (compresses S1 root)."
+    },
+    {
+      "term": "Lumbar Puncture Layers",
+      "col2": "Skin -> SubQ -> Supraspinous -> Interspinous -> Ligamentum flavum",
+      "col3": "Epidural space -> Dura mater -> Arachnoid -> Subarachnoid CSF",
+      "col4": "Pop felt piercing ligamentum flavum; supracristal plane (iliac crests) = L4."
+    },
+    {
+      "term": "Posterior Longitudinal Ligament",
+      "col2": "Runs along posterior vertebral bodies inside canal",
+      "col3": "Narrower laterally -> herniations go posterolateral",
+      "col4": "Posterolateral L4-L5 herniation compresses the traversing L5 nerve root."
+    },
+    {
+      "term": "Erector Spinae ('I Love Spine')",
+      "col2": "Iliocostalis (lat), Longissimus (mid), Spinalis (med)",
+      "col3": "Innervated by dorsal (posterior) rami of spinal nerves",
+      "col4": "Bilateral contraction extends spine; unilateral flexes spine ipsilaterally."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which structure is pierced immediately before entering the epidural space during a midline lumbar puncture?",
+      "options": [
+        "Dura mater",
+        "Ligamentum flavum",
+        "Posterior longitudinal ligament",
+        "Pia mater"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ligamentum flavum",
+      "rationale": "Sequence: skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura, arachnoid, subarachnoid space."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which single anatomical feature reliably identifies ANY cervical vertebra on a lab practical?",
+      "options": [
+        "Costal facets",
+        "Transverse foramina",
+        "Kidney-shaped body",
+        "Prominent dens"
+      ],
+      "answerIndex": 1,
+      "answerText": "Transverse foramina",
+      "rationale": "All 7 cervical vertebrae possess transverse foramina (vertebral arteries pass through C6-C1)."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "A posterolateral intervertebral disc herniation at L4-L5 most commonly compresses which spinal nerve root?",
+      "options": [
+        "L3",
+        "L4",
+        "L5",
+        "S1"
+      ],
+      "answerIndex": 2,
+      "answerText": "L5",
+      "rationale": "The L4 root already exited above the L4-L5 disc; the traversing L5 root is compressed by a posterolateral L4-L5 herniation."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which vertebral landmark aligns with the tops of the iliac crests (supracristal plane) to guide lumbar puncture?",
+      "options": [
+        "L1",
+        "L2",
+        "L4",
+        "S1"
+      ],
+      "answerIndex": 2,
+      "answerText": "L4",
+      "rationale": "A line connecting the iliac crests crosses the L4 spinous process, guiding safe L3-L4 or L4-L5 entry."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which spinal nerve group innervates the true intrinsic back muscles (erector spinae and transversospinalis)?",
+      "options": [
+        "Ventral (anterior) rami",
+        "Dorsal (posterior) rami",
+        "Spinal accessory nerve",
+        "Thoracodorsal nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Dorsal (posterior) rami",
+      "rationale": "Intrinsic back muscles are supplied by dorsal (posterior) rami; extrinsic back muscles (trapezius, latissimus) are supplied by ventral rami/CN XI."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which vertebra lacks both a vertebral body and a spinous process?",
+      "options": [
+        "C1 (Atlas)",
+        "C2 (Axis)",
+        "C7 (Vertebra prominens)",
+        "T1"
+      ],
+      "answerIndex": 0,
+      "answerText": "C1 (Atlas)",
+      "rationale": "The atlas (C1) is a ring with anterior/posterior arches and lateral masses, lacking a body and spinous process."
+    }
+  ]
+}

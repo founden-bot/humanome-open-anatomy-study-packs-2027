@@ -1,0 +1,156 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-pa-dpt-orthopedic-special-tests-anatomy-pack",
+  "quiz_url": "https://humanome.co/?quiz=muscles-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-pa-dpt-orthopedic-special-tests-anatomy-pack",
+  "title": "2027 PA, DPT & Orthopedic Special Tests Linked to 3D Anatomy Pack",
+  "subtitle": "Shoulder, elbow, wrist, spine, hip, knee, and ankle orthopedic physical exam tests mapped to exact anatomical structures.",
+  "exam_focus": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+  "subjects": [
+    "Orthopedic Special Tests",
+    "DPT NPTE",
+    "PA-C PANCE",
+    "Musculoskeletal Anatomy"
+  ],
+  "columns": [
+    "Special Test",
+    "Target Anatomical Structure",
+    "Maneuver",
+    "Positive Finding & Pathology"
+  ],
+  "records": [
+    {
+      "term": "Neer & Hawkins-Kennedy",
+      "col2": "Supraspinatus tendon & subacromial bursa",
+      "col3": "Passive forward flexion / internal rotation at 90 deg",
+      "col4": "Subacromial impingement pain beneath coracoacromial arch."
+    },
+    {
+      "term": "Speed & Yergason Tests",
+      "col2": "Long head of biceps tendon (bicipital groove)",
+      "col3": "Resisted shoulder flexion (Speed) / resisted supination (Yergason)",
+      "col4": "Anterior shoulder groove pain -> bicipital tendinopathy or SLAP tear."
+    },
+    {
+      "term": "Phalen & Tinel Signs",
+      "col2": "Median nerve in carpal tunnel",
+      "col3": "Maximal wrist flexion 60 sec (Phalen) / tap volar wrist (Tinel)",
+      "col4": "Tingling in thumb, index, middle, and radial half of ring finger."
+    },
+    {
+      "term": "Finkelstein Test",
+      "col2": "Abductor pollicis longus & Extensor pollicis brevis (1st dorsal compartment)",
+      "col3": "Ulnar deviation of wrist with thumb tucked in fist",
+      "col4": "Sharp radial styloid pain -> De Quervain tenosynovitis."
+    },
+    {
+      "term": "Straight Leg Raise (Lasegue)",
+      "col2": "L4-S1 lumbosacral nerve roots (sciatic tension)",
+      "col3": "Passive hip flexion with knee extended (30-70 deg)",
+      "col4": "Radiating radicular pain down posterior leg below knee -> lumbar disc herniation."
+    },
+    {
+      "term": "FABER (Patrick) & Thomas Tests",
+      "col2": "Hip joint / SI joint (FABER); Iliopsoas tightness (Thomas)",
+      "col3": "Flexion-Abduction-External Rotation; opposite knee to chest",
+      "col4": "Groin pain (hip OA/labrum) vs posterior pain (SI joint); rising thigh = iliopsoas contracture."
+    },
+    {
+      "term": "McMurray & Thessaly Tests",
+      "col2": "Medial & lateral menisci of knee",
+      "col3": "Tibial rotation + valgus/varus with knee extension",
+      "col4": "Joint-line pain or palpable mechanical click/pop -> meniscal tear."
+    },
+    {
+      "term": "Anterior Drawer & Talar Tilt (Ankle)",
+      "col2": "ATFL (Anterior drawer) & CFL (Talar tilt)",
+      "col3": "Pull calcaneus forward / invert talus",
+      "col4": "Excessive anterior translation or inversion laxity -> lateral ankle ligament tear."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "A new parent has radial wrist pain and a strongly positive Finkelstein test. Which two tendons in the 1st dorsal extensor compartment are inflamed?",
+      "options": [
+        "EPL and ECRL",
+        "Abductor pollicis longus (APL) and extensor pollicis brevis (EPB)",
+        "FCR and FPL",
+        "ECU and ED"
+      ],
+      "answerIndex": 1,
+      "answerText": "Abductor pollicis longus (APL) and extensor pollicis brevis (EPB)",
+      "rationale": "De Quervain tenosynovitis involves thickening of the 1st dorsal compartment sheath around APL and EPB."
+    },
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "During a Thomas test, the patient's contralateral thigh lifts off the exam table when one knee is pulled to the chest. Which muscle is tight?",
+      "options": [
+        "Hamstrings",
+        "Iliopsoas (hip flexors)",
+        "Gluteus maximus",
+        "Piriformis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Iliopsoas (hip flexors)",
+      "rationale": "Flexion contracture of the iliopsoas pulls the extended leg off the table once lumbar lordosis is flattened."
+    },
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "A patient has a positive McMurray test with a painful click along the medial joint line during tibial external rotation and knee extension. Which structure is torn?",
+      "options": [
+        "ACL",
+        "Medial meniscus",
+        "LCL",
+        "Patellar tendon"
+      ],
+      "answerIndex": 1,
+      "answerText": "Medial meniscus",
+      "rationale": "McMurray test traps a torn meniscal flap between the femoral condyle and tibial plateau."
+    },
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "Radiating electric pain down the posterior leg between 30 and 60 degrees during a Straight Leg Raise indicates tension on which structures?",
+      "options": [
+        "Femoral nerve (L2-L4)",
+        "Lumbosacral roots forming the sciatic nerve (L4-S1)",
+        "Obturator nerve",
+        "Lateral femoral cutaneous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lumbosacral roots forming the sciatic nerve (L4-S1)",
+      "rationale": "Straight leg raise stretches the L5 and S1 nerve roots across a herniated intervertebral disc."
+    },
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "Which test evaluates bicipital tendinopathy by resisting forearm supination with the elbow flexed to 90 degrees?",
+      "options": [
+        "Yergason test",
+        "Empty Can test",
+        "Phalen test",
+        "Lachman test"
+      ],
+      "answerIndex": 0,
+      "answerText": "Yergason test",
+      "rationale": "Yergason test loads the long head of biceps tendon inside the intertubercular groove."
+    },
+    {
+      "section": "PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology",
+      "prompt": "Pain at the posterolateral shoulder during passive internal rotation with the shoulder and elbow flexed at 90 degrees is a positive:",
+      "options": [
+        "Hawkins-Kennedy impingement test",
+        "Tinel sign",
+        "Thompson test",
+        "Froment sign"
+      ],
+      "answerIndex": 0,
+      "answerText": "Hawkins-Kennedy impingement test",
+      "rationale": "Hawkins-Kennedy drives the greater tubercle and supraspinatus tendon beneath the coracoacromial ligament."
+    }
+  ]
+}

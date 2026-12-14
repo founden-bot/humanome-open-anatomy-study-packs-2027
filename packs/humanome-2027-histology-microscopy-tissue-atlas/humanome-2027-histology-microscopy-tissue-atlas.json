@@ -1,0 +1,510 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-histology-microscopy-tissue-atlas",
+  "title": "2027 Histology & Light-Microscopy Tissue Identification Pack",
+  "subtitle": "At-a-glance slide tells, locations, functions, and confusion-pair breakdowns across epithelial, connective, muscle, and nervous tissue.",
+  "exam_focus": "College A&P I Lab Practical, Medical Histology & Pre-Health",
+  "subjects": [
+    "Histology",
+    "Tissue Identification",
+    "Microscopy",
+    "Epithelial Tissue",
+    "Connective Tissue"
+  ],
+  "columns": [
+    "Tissue Type",
+    "Category",
+    "Key Locations",
+    "Slide Tell & Function"
+  ],
+  "records": [
+    {
+      "term": "Simple squamous epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The air sacs (alveoli) of the lungs, the lining of the heart and blood vessels (endothelium), the serous membranes of the body cavities (mesothelium) and the glomerular capsule of the kidney.",
+      "col4": "One layer of thin, flat cells; seen from above, tiles each with a central nucleus. Function: Lets substances pass quickly by diffusion and filtration, and secretes the slippery fluid of the serous membranes."
+    },
+    {
+      "term": "Simple cuboidal epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The kidney tubules, the ducts of small glands, the follicles of the thyroid and the surface of the ovary.",
+      "col4": "One layer of square cells with round central nuclei, usually ringing a tubule. Function: Secretes and absorbs."
+    },
+    {
+      "term": "Simple columnar epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The lining of the stomach, the small and large intestine and the gallbladder; a ciliated kind lines the uterine tubes and the smallest bronchi.",
+      "col4": "One layer of tall cells with their nuclei in one row near the base, often with goblet cells. Function: Absorbs nutrients and secretes mucus and enzymes; the ciliated kind moves mucus or an egg along."
+    },
+    {
+      "term": "Pseudostratified ciliated columnar epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The lining of the trachea and most of the upper respiratory tract; a nonciliated kind lines parts of the male urethra and large gland ducts.",
+      "col4": "One layer that looks like several (nuclei at different heights), with cilia on top. Function: Secretes mucus and sweeps it, with the dust it traps, up and out of the airway."
+    },
+    {
+      "term": "Stratified squamous epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The epidermis of the skin (keratinized), and the lining of the mouth, esophagus and vagina (nonkeratinized).",
+      "col4": "Many layers, the cells flattening out toward the surface. Function: Protects the tissue under it from wear, and in the skin from drying out."
+    },
+    {
+      "term": "Stratified cuboidal epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The ducts of sweat glands, mammary glands and salivary glands.",
+      "col4": "Usually two layers of cube-shaped cells, ringing the lumen of a duct. Function: Protects the duct wall and helps move secretions along."
+    },
+    {
+      "term": "Stratified columnar epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The large ducts of salivary and mammary glands, part of the male urethra and the conjunctiva of the eye.",
+      "col4": "Several layers of cells with a top row of tall columnar cells, lining a larger duct. Function: Protects and secretes."
+    },
+    {
+      "term": "Transitional epithelium",
+      "col2": "epithelial tissue",
+      "col3": "The urinary bladder, the ureters and the first part of the urethra.",
+      "col4": "Several layers with large, dome-shaped cells at the surface. Function: Stretches as the bladder fills while keeping urine from leaking into the tissue under it."
+    },
+    {
+      "term": "Areolar connective tissue",
+      "col2": "connective tissue",
+      "col3": "Under the epithelia (the lamina propria), around blood vessels, nerves and organs, and in the papillary layer of the dermis.",
+      "col4": "A loose web of pink collagen and thin dark elastic fibers, with scattered cells. Function: Wraps and cushions organs, holds tissue fluid, and is where immune cells meet invaders."
+    },
+    {
+      "term": "Adipose tissue",
+      "col2": "connective tissue",
+      "col3": "Under the skin (the hypodermis), around the kidneys and heart, in the omentum of the abdomen and in the breasts.",
+      "col4": "Large empty-looking cells like chicken wire, their nuclei pressed to the edge. Function: Stores energy as fat, insulates the body and cushions organs."
+    },
+    {
+      "term": "Reticular connective tissue",
+      "col2": "connective tissue",
+      "col3": "The framework (stroma) of the lymph nodes, the spleen, the red bone marrow and the liver.",
+      "col4": "A fine black branching net with small round cells in its spaces. Function: Holds the cells of the lymphoid organs and the bone marrow in place."
+    },
+    {
+      "term": "Dense regular connective tissue",
+      "col2": "connective tissue",
+      "col3": "Tendons, most ligaments and aponeuroses.",
+      "col4": "Wavy collagen fibers all running one way, with flat nuclei between them. Function: Resists pulling in one direction, attaching muscle to bone and bone to bone."
+    },
+    {
+      "term": "Dense irregular connective tissue",
+      "col2": "connective tissue",
+      "col3": "The deep (reticular) layer of the dermis, the capsules of organs and joints, and the submucosa of the digestive tract.",
+      "col4": "Thick collagen bundles running every which way, with few nuclei between them. Function: Withstands pulling from many directions, giving organs and the skin their strength."
+    },
+    {
+      "term": "Elastic connective tissue",
+      "col2": "connective tissue",
+      "col3": "The walls of large arteries such as the aorta, some ligaments (the ligamenta flava between the vertebrae), the trachea and the bronchi.",
+      "col4": "Thin, wavy, branching fibers stained dark among pink collagen. Function: Stretches and recoils, so the aorta springs back after each heartbeat and the lungs recoil as you breathe out."
+    },
+    {
+      "term": "Hyaline cartilage",
+      "col2": "connective tissue",
+      "col3": "The ends of long bones (articular cartilage), the costal cartilages of the ribs, the trachea and larynx, the nose and the skeleton of the embryo.",
+      "col4": "Chondrocytes in lacunae in a smooth, glassy matrix with no visible fibers. Function: Supports with a little flexibility and makes the surfaces of joints smooth."
+    },
+    {
+      "term": "Elastic cartilage",
+      "col2": "connective tissue",
+      "col3": "The outer ear (auricle), the epiglottis and the auditory tube.",
+      "col4": "Chondrocytes in lacunae in a matrix full of dark elastic fibers. Function: Keeps its shape while it bends."
+    },
+    {
+      "term": "Fibrocartilage",
+      "col2": "connective tissue",
+      "col3": "The intervertebral discs, the pubic symphysis and the menisci of the knee.",
+      "col4": "Rows of chondrocytes between thick bundles of collagen. Function: Absorbs shock and resists being squeezed."
+    },
+    {
+      "term": "Compact bone",
+      "col2": "connective tissue",
+      "col3": "The outer wall of every bone and the shaft of the long bones.",
+      "col4": "Osteons: rings of lamellae around a central canal, with lacunae between the rings. Function: Supports and protects the body, anchors the muscles and stores calcium."
+    },
+    {
+      "term": "Blood",
+      "col2": "connective tissue",
+      "col3": "Inside the heart and blood vessels.",
+      "col4": "Loose round red cells with no nucleus, and a few white cells with dark nuclei. Function: Carries oxygen, carbon dioxide, nutrients, wastes and hormones, and the white blood cells that defend the body."
+    },
+    {
+      "term": "Skeletal muscle",
+      "col2": "muscle tissue",
+      "col3": "The muscles attached to the skeleton, and the muscles of the tongue, the face and the upper esophagus.",
+      "col4": "Long, unbranched, striated fibers with many nuclei at the edge. Function: Moves the body under voluntary control, holds posture and makes heat."
+    },
+    {
+      "term": "Cardiac muscle",
+      "col2": "muscle tissue",
+      "col3": "The wall of the heart (the myocardium).",
+      "col4": "Branching striated fibers with a central nucleus and intercalated discs. Function: Contracts without conscious control to pump blood."
+    },
+    {
+      "term": "Smooth muscle",
+      "col2": "muscle tissue",
+      "col3": "The walls of the hollow organs: the stomach and intestines, the urinary bladder, the uterus, the blood vessels and the airways.",
+      "col4": "Spindle-shaped cells with one central nucleus and no striations. Function: Moves material through the organs (peristalsis) and narrows vessels and airways, without conscious control."
+    },
+    {
+      "term": "Nervous tissue (multipolar neuron)",
+      "col2": "nervous tissue",
+      "col3": "The brain, the spinal cord (this slide is a smear of the spinal cord) and the ganglia.",
+      "col4": "A large cell body with long branches among the small nuclei of glial cells. Function: The neurons carry electrical signals; the neuroglia support, feed and protect them."
+    },
+    {
+      "term": "Peripheral nerve (cross section)",
+      "col2": "nervous tissue",
+      "col3": "Every nerve outside the brain and spinal cord, such as the sciatic nerve.",
+      "col4": "Round bundles of small rings (axons in their myelin), each bundle in a sheath. Function: Carries signals between the brain and spinal cord and the rest of the body."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The cell membrane and transport",
+      "prompt": "The plasma membrane is built mainly of:",
+      "options": [
+        "A single layer of protein",
+        "Cellulose",
+        "A double layer of phospholipids with proteins in it",
+        "Cholesterol alone"
+      ],
+      "answerIndex": 2,
+      "answerText": "A double layer of phospholipids with proteins in it",
+      "rationale": "The plasma membrane is a phospholipid bilayer, water-loving heads facing out and water-fearing tails facing in, studded with proteins and cholesterol: the fluid mosaic model."
+    },
+    {
+      "section": "The cell membrane and transport",
+      "prompt": "The movement of water across a membrane toward the side with more dissolved solute is:",
+      "options": [
+        "Active transport",
+        "Osmosis",
+        "Endocytosis",
+        "Filtration"
+      ],
+      "answerIndex": 1,
+      "answerText": "Osmosis",
+      "rationale": "Water moves by osmosis toward the side with more solute, through the membrane and its water channels."
+    },
+    {
+      "section": "The cell membrane and transport",
+      "prompt": "A cell placed in a hypotonic solution will:",
+      "options": [
+        "Shrink, as water moves out",
+        "Stay the same size",
+        "Swell, as water moves in",
+        "Pump water out using ATP"
+      ],
+      "answerIndex": 2,
+      "answerText": "Swell, as water moves in",
+      "rationale": "A hypotonic solution has fewer solutes than the cell, so water enters and the cell swells; a red blood cell may burst."
+    },
+    {
+      "section": "The cell membrane and transport",
+      "prompt": "Facilitated diffusion differs from simple diffusion in that it:",
+      "options": [
+        "Uses a channel or carrier protein",
+        "Uses ATP",
+        "Moves substances against their gradient",
+        "Moves only water"
+      ],
+      "answerIndex": 0,
+      "answerText": "Uses a channel or carrier protein",
+      "rationale": "Facilitated diffusion still moves a substance down its gradient without ATP, but through a protein channel or carrier, the way glucose enters most cells."
+    },
+    {
+      "section": "The cell membrane and transport",
+      "prompt": "A cell that takes in a bacterium by wrapping its membrane around it is performing:",
+      "options": [
+        "Exocytosis",
+        "Osmosis",
+        "Phagocytosis",
+        "Simple diffusion"
+      ],
+      "answerIndex": 2,
+      "answerText": "Phagocytosis",
+      "rationale": "Phagocytosis, or cell eating, is endocytosis of large particles such as bacteria, as white blood cells do; exocytosis releases material from the cell."
+    },
+    {
+      "section": "Organelles",
+      "prompt": "Where are the subunits of ribosomes assembled?",
+      "options": [
+        "In the Golgi apparatus",
+        "In the nucleolus",
+        "In lysosomes",
+        "In the centrioles"
+      ],
+      "answerIndex": 1,
+      "answerText": "In the nucleolus",
+      "rationale": "The nucleolus, inside the nucleus, makes ribosomal RNA and assembles the ribosome subunits."
+    },
+    {
+      "section": "Organelles",
+      "prompt": "Which organelle holds digestive enzymes that break down worn-out parts and bacteria?",
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Smooth endoplasmic reticulum",
+        "Centrosome"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lysosome",
+      "rationale": "Lysosomes are sacs of digestive enzymes that recycle old organelles and destroy what the cell takes in."
+    },
+    {
+      "section": "Organelles",
+      "prompt": "Which organelle makes lipids and, in liver cells, breaks down drugs?",
+      "options": [
+        "Rough endoplasmic reticulum",
+        "Golgi apparatus",
+        "Smooth endoplasmic reticulum",
+        "Nucleolus"
+      ],
+      "answerIndex": 2,
+      "answerText": "Smooth endoplasmic reticulum",
+      "rationale": "The smooth ER has no ribosomes: it makes lipids and steroids, stores calcium in muscle fibers and detoxifies drugs in the liver."
+    },
+    {
+      "section": "Organelles",
+      "prompt": "Proteins that a cell will export are made on the:",
+      "options": [
+        "Smooth endoplasmic reticulum",
+        "Lysosomes",
+        "Mitochondria",
+        "Rough endoplasmic reticulum"
+      ],
+      "answerIndex": 3,
+      "answerText": "Rough endoplasmic reticulum",
+      "rationale": "Ribosomes on the rough ER make proteins that go on to the Golgi apparatus and then out of the cell or into its membranes."
+    },
+    {
+      "section": "Organelles",
+      "prompt": "The hair-like projections that sweep mucus along the airway are:",
+      "options": [
+        "Microvilli",
+        "Cilia",
+        "Desmosomes",
+        "Centrioles"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cilia",
+      "rationale": "Cilia beat in waves to move fluid across the cell surface; microvilli are tiny finger-like projections that enlarge the surface for absorption."
+    },
+    {
+      "section": "The cell cycle and protein synthesis",
+      "prompt": "In which phase of the cell cycle is the DNA copied?",
+      "options": [
+        "The S phase of interphase",
+        "Prophase",
+        "Anaphase",
+        "Cytokinesis"
+      ],
+      "answerIndex": 0,
+      "answerText": "The S phase of interphase",
+      "rationale": "DNA is replicated during the S (synthesis) phase of interphase, before mitosis begins."
+    },
+    {
+      "section": "The cell cycle and protein synthesis",
+      "prompt": "In which phase of mitosis do the sister chromatids separate and move to opposite poles?",
+      "options": [
+        "Anaphase",
+        "Prophase",
+        "Metaphase",
+        "Telophase"
+      ],
+      "answerIndex": 0,
+      "answerText": "Anaphase",
+      "rationale": "In anaphase the chromatids split and are pulled apart; in metaphase they line up across the middle, and in telophase new nuclei form."
+    },
+    {
+      "section": "The cell cycle and protein synthesis",
+      "prompt": "Making an RNA copy of a gene is called:",
+      "options": [
+        "Translation",
+        "Replication",
+        "Transcription",
+        "Mutation"
+      ],
+      "answerIndex": 2,
+      "answerText": "Transcription",
+      "rationale": "Transcription, in the nucleus, copies a gene into messenger RNA; translation, at a ribosome, reads the mRNA to build a protein."
+    },
+    {
+      "section": "The cell cycle and protein synthesis",
+      "prompt": "A sequence of three mRNA bases that codes for one amino acid is a:",
+      "options": [
+        "Codon",
+        "Anticodon",
+        "Gene",
+        "Chromosome"
+      ],
+      "answerIndex": 0,
+      "answerText": "Codon",
+      "rationale": "Each codon of three bases calls for one amino acid; the matching anticodon is on the transfer RNA that brings it."
+    },
+    {
+      "section": "The cell cycle and protein synthesis",
+      "prompt": "Mitosis produces:",
+      "options": [
+        "Four different haploid cells",
+        "One larger cell",
+        "Two haploid gametes",
+        "Two genetically identical daughter cells"
+      ],
+      "answerIndex": 3,
+      "answerText": "Two genetically identical daughter cells",
+      "rationale": "Mitosis divides one nucleus into two identical ones, each with the full set of chromosomes; meiosis makes four haploid gametes."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which epithelium lines the alveoli and the capillaries, where substances must cross quickly?",
+      "options": [
+        "Stratified squamous epithelium",
+        "Simple squamous epithelium",
+        "Simple columnar epithelium",
+        "Transitional epithelium"
+      ],
+      "answerIndex": 1,
+      "answerText": "Simple squamous epithelium",
+      "rationale": "A single layer of flat cells is thin enough for fast diffusion and filtration."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which epithelium protects surfaces that face friction, such as the skin and the lining of the mouth?",
+      "options": [
+        "Simple cuboidal epithelium",
+        "Stratified squamous epithelium",
+        "Simple squamous epithelium",
+        "Pseudostratified columnar epithelium"
+      ],
+      "answerIndex": 1,
+      "answerText": "Stratified squamous epithelium",
+      "rationale": "Many layers of cells, flattened at the surface, resist wear; in the skin the outer layers are keratinized."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which epithelium stretches as the urinary bladder fills?",
+      "options": [
+        "Simple columnar epithelium",
+        "Transitional epithelium",
+        "Stratified cuboidal epithelium",
+        "Simple squamous epithelium"
+      ],
+      "answerIndex": 1,
+      "answerText": "Transitional epithelium",
+      "rationale": "Transitional epithelium changes from rounded cells to flat ones as the bladder stretches."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Tendons, which join muscle to bone, are made of:",
+      "options": [
+        "Areolar connective tissue",
+        "Adipose tissue",
+        "Hyaline cartilage",
+        "Dense regular connective tissue"
+      ],
+      "answerIndex": 3,
+      "answerText": "Dense regular connective tissue",
+      "rationale": "Tendons and ligaments are dense regular connective tissue: parallel bundles of collagen that resist pulling in one direction."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which cartilage covers the ends of bones at joints and forms the rings of the trachea?",
+      "options": [
+        "Elastic cartilage",
+        "Fibrocartilage",
+        "Dense irregular connective tissue",
+        "Hyaline cartilage"
+      ],
+      "answerIndex": 3,
+      "answerText": "Hyaline cartilage",
+      "rationale": "Smooth, glassy hyaline cartilage covers joint surfaces and forms the tracheal rings and the costal cartilages; fibrocartilage forms the intervertebral discs and elastic cartilage the outer ear."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which muscle tissue has branched, striated cells, usually with one nucleus each?",
+      "options": [
+        "Cardiac muscle",
+        "Skeletal muscle",
+        "Smooth muscle",
+        "Multi-unit smooth muscle"
+      ],
+      "answerIndex": 0,
+      "answerText": "Cardiac muscle",
+      "rationale": "Cardiac muscle cells are striated and branched and usually have one nucleus; skeletal muscle fibers are long, unbranched and have many nuclei."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which cells support, insulate and protect neurons?",
+      "options": [
+        "Fibroblasts",
+        "Osteocytes",
+        "Chondrocytes",
+        "Neuroglia (glial cells)"
+      ],
+      "answerIndex": 3,
+      "answerText": "Neuroglia (glial cells)",
+      "rationale": "Glial cells, among them astrocytes, oligodendrocytes, microglia and Schwann cells, support and protect neurons, and are about as numerous as they are."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Which membrane lines the body's tracts that open to the outside, such as the digestive tract?",
+      "options": [
+        "Serous membrane",
+        "Mucous membrane",
+        "Synovial membrane",
+        "Cutaneous membrane"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mucous membrane",
+      "rationale": "Mucous membranes line the digestive, respiratory, urinary and reproductive tracts and secrete mucus; serous membranes line closed body cavities."
+    },
+    {
+      "section": "Tissues and membranes",
+      "prompt": "Glands that release their secretions through ducts, such as sweat and salivary glands, are:",
+      "options": [
+        "Endocrine glands",
+        "Exocrine glands",
+        "Serous glands only",
+        "Lymph nodes"
+      ],
+      "answerIndex": 1,
+      "answerText": "Exocrine glands",
+      "rationale": "Exocrine glands secrete through ducts onto a surface or into a cavity; endocrine glands release hormones into the blood."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Humanome Virtual Histology Lab (Real Microscope Slides)",
+      "url": "https://humanome.co/virtual-histology-lab?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-histology"
+    },
+    {
+      "label": "Unlock Humanome Pro (All Histology & 3D Practicals)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-histology"
+    },
+    {
+      "label": "Spring 2027 Institutional Class Licenses",
+      "url": "https://humanome.co/for-departments?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-histology"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Diploma in Human Anatomy & Physiology (Alison)",
+      "url": "https://humanome.co/go/alison-anatomy?surface=openweb_pack_histology"
+    },
+    {
+      "label": "AnkiHub Histology & Anatomy Decks",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_histology"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

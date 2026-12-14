@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-gi-hormones-enzymes-digestion-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-gi-hormones-enzymes-digestion-pack",
+  "title": "2027 GI Hormones, Digestive Enzymes & Nutrient Absorption Pack",
+  "subtitle": "Gastrin, CCK, secretin, GIP, brush-border enzymes, bile salt recycling, and malabsorption localizations.",
+  "exam_focus": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+  "subjects": [
+    "GI Physiology",
+    "Digestive Hormones",
+    "Enzymes",
+    "MCAT B/B",
+    "Spring 2027 A&P II"
+  ],
+  "columns": [
+    "GI Hormone / Enzyme",
+    "Secreting Cell & Location",
+    "Primary Trigger",
+    "Target Action & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Gastrin",
+      "col2": "G cells (stomach antrum & duodenum)",
+      "col3": "Stomach distension, amino acids/peptides, vagal GRP",
+      "col4": "Increases parietal H+ secretion, gastric motility & mucosal growth; inhibited by pH <3 (somatostatin)."
+    },
+    {
+      "term": "Secretin",
+      "col2": "S cells (duodenum)",
+      "col3": "Acidic chyme (H+) entering duodenum",
+      "col4": "Stimulates pancreatic ductal HCO3- secretion to neutralize acid; inhibits gastric acid."
+    },
+    {
+      "term": "Cholecystokinin (CCK)",
+      "col2": "I cells (duodenum & jejunum)",
+      "col3": "Fatty acids & amino acids in duodenum",
+      "col4": "Contracts gallbladder (bile release), relaxes sphincter of Oddi, stimulates pancreatic enzyme secretion, slows gastric emptying."
+    },
+    {
+      "term": "Somatostatin",
+      "col2": "D cells (pancreatic islets & GI mucosa)",
+      "col3": "Acid in stomach/duodenum",
+      "col4": "Universal GI inhibitor: suppresses gastrin, secretin, CCK, insulin, glucagon, and HCl."
+    },
+    {
+      "term": "GLP-1 & GIP (Incretins)",
+      "col2": "L cells (ileum/colon) & K cells (duodenum)",
+      "col3": "Oral glucose (stronger insulin response than IV glucose)",
+      "col4": "Stimulate glucose-dependent insulin release; GLP-1 also slows gastric emptying & lowers appetite."
+    },
+    {
+      "term": "Enteropeptidase (Enterokinase)",
+      "col2": "Duodenal brush border",
+      "col3": "Presence of pancreatic trypsinogen",
+      "col4": "Converts trypsinogen -> active trypsin, which activates chymotrypsinogen, proelastase, and procarboxypeptidases."
+    },
+    {
+      "term": "Bile Salts (Enterohepatic Circulation)",
+      "col2": "Synthesized in liver, stored in gallbladder",
+      "col3": "Fat emulsification into micelles",
+      "col4": "95% actively reabsorbed in the TERMINAL ILEUM -> ileal resection causes fat/B12 malabsorption & gallstones."
+    },
+    {
+      "term": "Pepsinogen vs Amylase vs Lipase",
+      "col2": "Chief cells (pepsin), salivary/pancreatic (amylase), pancreatic (lipase)",
+      "col3": "Pepsin requires HCl (pH ~2); lipase needs colipase",
+      "col4": "Carbohydrate digestion begins in mouth (salivary amylase); protein begins in stomach (pepsin)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "Which duodenal hormone is released in response to fatty acids and causes gallbladder contraction plus relaxation of the sphincter of Oddi?",
+      "options": [
+        "Secretin",
+        "Gastrin",
+        "Cholecystokinin (CCK)",
+        "Somatostatin"
+      ],
+      "answerIndex": 2,
+      "answerText": "Cholecystokinin (CCK)",
+      "rationale": "I cells release CCK in response to luminal fats/amino acids to deliver bile and pancreatic enzymes."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "What is the primary physiologic stimulus for secretin release from duodenal S cells?",
+      "options": [
+        "Alkaline bile",
+        "Acidic chyme entering the duodenum",
+        "Vagal acetylcholine",
+        "Dietary fiber"
+      ],
+      "answerIndex": 1,
+      "answerText": "Acidic chyme entering the duodenum",
+      "rationale": "Low duodenal pH triggers secretin, which stimulates bicarbonate-rich pancreatic fluid to neutralize acid."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "Which brush-border enzyme initiates the entire pancreatic protease activation cascade in the duodenum?",
+      "options": [
+        "Pepsin",
+        "Enteropeptidase (enterokinase)",
+        "Lipase",
+        "Sucrase"
+      ],
+      "answerIndex": 1,
+      "answerText": "Enteropeptidase (enterokinase)",
+      "rationale": "Enteropeptidase cleaves trypsinogen to trypsin, which then activates all other pancreatic zymogens."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "Resection of the terminal ileum impairs reabsorption of which two key substances?",
+      "options": [
+        "Iron and folate",
+        "Bile salts and Vitamin B12",
+        "Calcium and glucose",
+        "Water-soluble Vitamin C"
+      ],
+      "answerIndex": 1,
+      "answerText": "Bile salts and Vitamin B12",
+      "rationale": "Both bile salts (enterohepatic circulation) and Vitamin B12-intrinsic factor complexes are absorbed in the terminal ileum."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "Why does oral glucose stimulate greater insulin secretion than an identical intravenous glucose dose?",
+      "options": [
+        "Liver absorbs IV glucose",
+        "Oral glucose triggers gut incretins (GIP and GLP-1) that amplify beta-cell insulin release",
+        "Gastrin blocks IV insulin",
+        "Stomach acid increases insulin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Oral glucose triggers gut incretins (GIP and GLP-1) that amplify beta-cell insulin release",
+      "rationale": "The incretin effect is mediated by intestinal GIP and GLP-1 released upon oral nutrient entry."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1",
+      "prompt": "Which GI hormone acts as a broad inhibitory 'brake' on gastrin, secretin, CCK, insulin, and glucagon?",
+      "options": [
+        "Motilin",
+        "Somatostatin",
+        "Histamine",
+        "Ghrelin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Somatostatin",
+      "rationale": "D-cell somatostatin inhibits nearly all GI endocrine and exocrine secretions."
+    }
+  ]
+}

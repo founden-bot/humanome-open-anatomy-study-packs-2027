@@ -1,0 +1,156 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-bone-joint-histology-fracture-healing-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-1-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-bone-joint-histology-fracture-healing-pack",
+  "title": "2027 Osteology, Joint Classifications, Bone Remodeling & Fracture Healing Pack",
+  "subtitle": "Fibrous/cartilaginous/synovial joint mechanics, endochondral vs intramembranous ossification, and calcium homeostasis.",
+  "exam_focus": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+  "subjects": [
+    "Joints & Articulations",
+    "Bone Remodeling",
+    "Ossification",
+    "Spring 2027 A&P I"
+  ],
+  "columns": [
+    "Concept / Joint Class",
+    "Structural Feature",
+    "Anatomical Examples",
+    "Practical & Clinical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Synarthroses (Fibrous)",
+      "col2": "Connected by dense fibrous tissue; immovable/minimal",
+      "col3": "Skull sutures, gomphoses (teeth), syndesmoses (distal tibiofibular)",
+      "col4": "Distal tibiofibular syndesmosis injury = 'high ankle sprain'."
+    },
+    {
+      "term": "Amphiarthroses (Cartilaginous)",
+      "col2": "Hyaline (synchondrosis) or Fibrocartilage (symphysis)",
+      "col3": "Epiphyseal growth plates (synchondrosis); pubic symphysis & IV discs (symphysis)",
+      "col4": "Epiphyseal plate closes into epiphyseal line when longitudinal growth finishes."
+    },
+    {
+      "term": "Synovial Joints (Diarthroses)",
+      "col2": "Articular cartilage + joint cavity + synovial fluid + capsule",
+      "col3": "Hinge (elbow), Pivot (C1-C2), Saddle (1st CMC thumb), Ball-and-socket (hip/shoulder)",
+      "col4": "1st carpometacarpal (trapezium-1st metacarpal) saddle joint enables thumb opposition."
+    },
+    {
+      "term": "Intramembranous Ossification",
+      "col2": "Mesenchyme differentiates directly into osteoblasts (no cartilage model)",
+      "col3": "Flat skull bones (calvaria), facial bones, clavicle",
+      "col4": "Achondroplasia (FGFR3 mutation) SPARES intramembranous skull vault while impairing endochondral long bones."
+    },
+    {
+      "term": "Endochondral Ossification",
+      "col2": "Hyaline cartilage template replaced by bone",
+      "col3": "Long bones (femur, humerus), vertebrae, ribs, skull base",
+      "col4": "Growth occurs at epiphyseal plate zones: Reserve -> Proliferation -> Hypertrophy -> Calcification -> Ossification."
+    },
+    {
+      "term": "Osteoblasts vs Osteoclasts",
+      "col2": "Osteoblasts BUILD (mesenchymal, alkaline phosphatase); Osteoclasts RESORB (macrophage lineage, TRAP)",
+      "col3": "RANKL on osteoblasts activates RANK on osteoclasts; OPG is decoy blocker",
+      "col4": "Estrogen increases OPG / suppresses RANKL -> menopause accelerates bone loss (osteoporosis)."
+    },
+    {
+      "term": "PTH vs Calcitonin vs Vitamin D",
+      "col2": "PTH raises Ca2+, lowers PO4; Calcitonin ('tones down' Ca2+); Vit D raises BOTH Ca2+ & PO4",
+      "col3": "PTH acts on bone & kidney; Vit D acts on gut",
+      "col4": "Vitamin D deficiency -> Rickets (children, bowed legs) or Osteomalacia (adults)."
+    },
+    {
+      "term": "Fracture Healing Sequence",
+      "col2": "1. Hematoma -> 2. Fibrocartilaginous soft callus -> 3. Bony hard callus -> 4. Remodeling",
+      "col3": "Wolff's Law: bone remodels along lines of mechanical stress",
+      "col4": "Osteoblasts lay woven bone first, then osteoclasts/osteoblasts remodel into lamellar bone."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "Which joint classification describes the 1st carpometacarpal joint at the base of the thumb?",
+      "options": [
+        "Hinge joint",
+        "Pivot joint",
+        "Saddle joint",
+        "Ball-and-socket joint"
+      ],
+      "answerIndex": 2,
+      "answerText": "Saddle joint",
+      "rationale": "The saddle joint between the trapezium and 1st metacarpal permits flexion, extension, abduction, adduction, and opposition."
+    },
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "Achondroplasia impairs endochondral ossification while sparing intramembranous ossification. Which bones develop normally in size?",
+      "options": [
+        "Femur and humerus",
+        "Flat bones of the cranial vault and clavicle",
+        "Tibia and fibula",
+        "Vertebral bodies"
+      ],
+      "answerIndex": 1,
+      "answerText": "Flat bones of the cranial vault and clavicle",
+      "rationale": "Calvarial flat bones, facial bones, and the clavicle form via intramembranous ossification directly from mesenchyme."
+    },
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "Which hormone raises serum calcium while simultaneously LOWERING serum phosphate via renal excretion?",
+      "options": [
+        "Calcitonin",
+        "Parathyroid hormone (PTH)",
+        "Calcitriol (Vitamin D)",
+        "Aldosterone"
+      ],
+      "answerIndex": 1,
+      "answerText": "Parathyroid hormone (PTH)",
+      "rationale": "PTH increases Ca2+ reabsorption in the DCT and inhibits phosphate reabsorption in the PCT."
+    },
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "Which bone cell expresses RANK receptors and derives from monocyte-macrophage hematopoietic stem cells?",
+      "options": [
+        "Osteoblast",
+        "Osteocyte",
+        "Osteoclast",
+        "Chondroblast"
+      ],
+      "answerIndex": 2,
+      "answerText": "Osteoclast",
+      "rationale": "Osteoclasts are multinucleated macrophage-lineage cells that dissolve mineralized matrix using H+ and cathepsin K."
+    },
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "The atlantoaxial joint (dens of C2 rotating inside C1) is an example of which synovial joint subtype?",
+      "options": [
+        "Condyloid",
+        "Pivot",
+        "Gliding (plane)",
+        "Saddle"
+      ],
+      "answerIndex": 1,
+      "answerText": "Pivot",
+      "rationale": "The median atlantoaxial joint is a classic uniaxial pivot joint."
+    },
+    {
+      "section": "Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1",
+      "prompt": "What is the correct chronological order of bone fracture repair?",
+      "options": [
+        "Hard callus -> Hematoma -> Soft callus -> Remodeling",
+        "Hematoma -> Fibrocartilaginous soft callus -> Bony hard callus -> Remodeling",
+        "Remodeling -> Soft callus -> Hematoma",
+        "Hematoma -> Remodeling -> Soft callus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hematoma -> Fibrocartilaginous soft callus -> Bony hard callus -> Remodeling",
+      "rationale": "Fracture repair progresses from hematoma to fibrocartilaginous soft callus, bony callus, and final lamellar remodeling."
+    }
+  ]
+}

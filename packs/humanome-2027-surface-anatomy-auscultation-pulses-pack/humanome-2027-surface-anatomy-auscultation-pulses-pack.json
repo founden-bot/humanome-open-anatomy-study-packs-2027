@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-surface-anatomy-auscultation-pulses-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-surface-anatomy-auscultation-pulses-pack",
+  "title": "2027 Clinical Surface Anatomy, Pulse Points & Procedural Landmarks Pack",
+  "subtitle": "All 9 arterial pulse points, spinal/organ surface planes, McBurney/Murphy signs, and safe injection sites.",
+  "exam_focus": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+  "subjects": [
+    "Surface Anatomy",
+    "Pulse Points",
+    "OSCE Physical Exam",
+    "Nursing Fundamentals",
+    "Spring 2027 A&P"
+  ],
+  "columns": [
+    "Surface Landmark / Pulse",
+    "Exact Anatomical Location",
+    "Underlying Structure",
+    "Clinical / OSCE Pearl"
+  ],
+  "records": [
+    {
+      "term": "Radial & Brachial Pulses",
+      "col2": "Lateral wrist (lateral to FCR); Medial cubital fossa (medial to biceps tendon)",
+      "col3": "Radial & brachial arteries",
+      "col4": "Brachial artery = blood pressure cuff auscultation site; Allen test checks ulnar collateral before radial ABG."
+    },
+    {
+      "term": "Femoral, Popliteal, PT & DP Pulses",
+      "col2": "Mid-inguinal; Posterior knee; Behind medial malleolus; Lateral to EHL tendon",
+      "col3": "Lower-extremity arterial tree",
+      "col4": "Diminished pedal pulses with hairless shiny skin signal peripheral arterial disease (PAD)."
+    },
+    {
+      "term": "McBurney Point",
+      "col2": "1/3 distance from right ASIS to umbilicus",
+      "col3": "Base of vermiform appendix",
+      "col4": "Maximal rebound tenderness in acute appendicitis (after visceral periumbilical pain localizes)."
+    },
+    {
+      "term": "Murphy Sign",
+      "col2": "Right subcostal margin at midclavicular line",
+      "col3": "Gallbladder fundus (9th costal cartilage)",
+      "col4": "Inspiratory arrest on deep RUQ palpation -> acute cholecystitis."
+    },
+    {
+      "term": "Ventrogluteal IM Injection Site",
+      "col2": "Palm on greater trochanter, index on ASIS, middle toward iliac crest ('V')",
+      "col3": "Gluteus medius & minimus",
+      "col4": "Safest adult IM injection site: completely avoids sciatic nerve and superior gluteal vessels."
+    },
+    {
+      "term": "Deltoid IM Injection Site",
+      "col2": "2-3 fingerbreadths (1-2 inches) below acromion process",
+      "col3": "Middle deltoid muscle (<=1-2 mL volume)",
+      "col4": "Injecting too low risks radial nerve; too high risks subacromial bursa/axillary nerve."
+    },
+    {
+      "term": "Supracristal & Transpyloric Planes",
+      "col2": "Transpyloric = L1 (pylorus, renal hila, pancreas neck); Supracristal = L4",
+      "col3": "Key abdominal & spinal landmarks",
+      "col4": "L1 = lower end of adult spinal cord; L4 = lumbar puncture guide."
+    },
+    {
+      "term": "Costovertebral Angle (CVA)",
+      "col2": "Angle between 12th rib and vertebral column posteriorly",
+      "col3": "Underlying renal capsule",
+      "col4": "CVA percussion tenderness is a classic sign of acute pyelonephritis."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Which intramuscular injection site is considered the SAFEST for large-volume (>2 mL) injections in adults because it avoids the sciatic nerve and major vessels?",
+      "options": [
+        "Dorsogluteal",
+        "Ventrogluteal",
+        "Deltoid",
+        "Upper outer forearm"
+      ],
+      "answerIndex": 1,
+      "answerText": "Ventrogluteal",
+      "rationale": "The ventrogluteal site targets the thick gluteus medius away from the sciatic nerve and major gluteal arteries."
+    },
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Where is McBurney point located on the anterior abdominal wall?",
+      "options": [
+        "Left lower quadrant",
+        "One-third the distance from the right ASIS to the umbilicus",
+        "Midway between xiphoid and umbilicus",
+        "Right subcostal margin"
+      ],
+      "answerIndex": 1,
+      "answerText": "One-third the distance from the right ASIS to the umbilicus",
+      "rationale": "McBurney point overlies the typical anatomical base of the appendix."
+    },
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Which artery is palpated immediately posterior to the medial malleolus?",
+      "options": [
+        "Dorsalis pedis artery",
+        "Posterior tibial artery",
+        "Fibular artery",
+        "Popliteal artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "Posterior tibial artery",
+      "rationale": "The posterior tibial pulse is felt behind the medial malleolus inside the tarsal tunnel."
+    },
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Before drawing a radial arterial blood gas (ABG), why is a modified Allen test performed?",
+      "options": [
+        "To check brachial blood pressure",
+        "To confirm adequate ulnar artery collateral perfusion to the hand",
+        "To locate the median nerve",
+        "To check venous return"
+      ],
+      "answerIndex": 1,
+      "answerText": "To confirm adequate ulnar artery collateral perfusion to the hand",
+      "rationale": "Confirming patent ulnar-palmar arch collateral flow prevents hand ischemia if radial artery thrombosis occurs."
+    },
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Sharp pain and inspiratory arrest when palpating beneath the right costal margin at the midclavicular line (Murphy sign) indicates inflammation of which organ?",
+      "options": [
+        "Appendix",
+        "Gallbladder (acute cholecystitis)",
+        "Spleen",
+        "Left kidney"
+      ],
+      "answerIndex": 1,
+      "answerText": "Gallbladder (acute cholecystitis)",
+      "rationale": "Descent of the inflamed gallbladder against the examiner's fingers halts inspiration."
+    },
+    {
+      "section": "Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE",
+      "prompt": "Percussion tenderness at the costovertebral angle (CVA, junction of 12th rib and spine) classically localizes to which organ?",
+      "options": [
+        "Liver",
+        "Kidney (pyelonephritis)",
+        "Pancreas",
+        "Urinary bladder"
+      ],
+      "answerIndex": 1,
+      "answerText": "Kidney (pyelonephritis)",
+      "rationale": "Inflammatory stretching of the renal capsule produces CVA tenderness."
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-digestive-hepatobiliary-anatomy-pack",
+  "title": "2027 Digestive System, GI Secretions & Hepatic Portal Pack",
+  "subtitle": "GI histology layers, gastric cells, secretin/CCK regulation, portal triad, portacaval shunts, and digestive exam questions.",
+  "exam_focus": "College A&P II, MCAT & USMLE Step 1",
+  "subjects": [
+    "Digestive System",
+    "Hepatic Portal System",
+    "GI Physiology",
+    "Abdominal Anatomy",
+    "A&P II"
+  ],
+  "columns": [
+    "Structure / Concept",
+    "Anatomical Region",
+    "Key Components",
+    "Clinical & Exam Correlation"
+  ],
+  "records": [
+    {
+      "term": "Four GI Tract Wall Layers",
+      "col2": "Histology (Inner -> Outer)",
+      "col3": "Mucosa, Submucosa, Muscularis Externa, Serosa",
+      "col4": "Meissner (submucosal) plexus controls secretions; Auerbach (myenteric) plexus controls peristalsis."
+    },
+    {
+      "term": "Gastric Gland Cells",
+      "col2": "Stomach Physiology",
+      "col3": "Parietal, Chief, G cells, Mucous",
+      "col4": "Parietal: HCl + Intrinsic Factor (B12 absorption); Chief: Pepsinogen; G cells: Gastrin."
+    },
+    {
+      "term": "Phases of Gastric Secretion",
+      "col2": "Cephalic, Gastric, Intestinal",
+      "col3": "Vagus -> Gastrin -> Secretin/CCK",
+      "col4": "Secretin (S cells) stimulates pancreatic HCO3-; CCK (I cells) contracts gallbladder and releases enzymes."
+    },
+    {
+      "term": "Biliary Tree & Hepatoduodenal Ligament",
+      "col2": "Portal Triad",
+      "col3": "Portal Vein, Hepatic Artery, Common Bile Duct",
+      "col4": "Pringle maneuver compresses hepatoduodenal ligament to control hepatic bleeding."
+    },
+    {
+      "term": "Hepatic Portal System & Portacaval Shunts",
+      "col2": "Venous Drainage",
+      "col3": "SMV + Splenic Vein -> Portal Vein",
+      "col4": "Portal hypertension dilates esophageal varices, caput medusae (paraumbilical), and anorectal hemorrhoids."
+    },
+    {
+      "term": "Small Intestine Absorption Zones",
+      "col2": "Duodenum / Jejunum / Ileum",
+      "col3": "Iron / Folate / Vitamin B12 + Bile Salts",
+      "col4": "Terminal ileum resection impairs B12 and bile acid reabsorption (risk of megaloblastic anemia & gallstones)."
+    },
+    {
+      "term": "Foregut, Midgut & Hindgut Blood Supply",
+      "col2": "Abdominal Aorta Branches",
+      "col3": "Celiac (T12) / SMA (L1) / IMA (L3)",
+      "col4": "Watershed zones: Splenic flexure (Griffiths point) and rectosigmoid junction (Sudecks point)."
+    },
+    {
+      "term": "Pancreatic Exocrine Enzymes",
+      "col2": "Acinar Cells",
+      "col3": "Trypsinogen, Amylase, Lipase",
+      "col4": "Enterokinase on duodenal brush border activates trypsinogen -> trypsin, which activates all other zymogens."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "How many permanent teeth does an adult have, wisdom teeth included?",
+      "options": [
+        "20",
+        "28",
+        "36",
+        "32"
+      ],
+      "answerIndex": 3,
+      "answerText": "32",
+      "rationale": "Adults have 32 permanent teeth: 8 incisors, 4 canines, 8 premolars and 12 molars, wisdom teeth included; children have 20 baby teeth."
+    },
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "Which is the largest salivary gland, in front of the ear?",
+      "options": [
+        "Submandibular gland",
+        "Sublingual gland",
+        "Thyroid gland",
+        "Parotid gland"
+      ],
+      "answerIndex": 3,
+      "answerText": "Parotid gland",
+      "rationale": "The parotid gland lies in front of the ear and opens into the mouth beside the upper second molar; the submandibular and sublingual glands lie under the jaw and the tongue."
+    },
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "Which tube carries food from the pharynx to the stomach?",
+      "options": [
+        "Trachea",
+        "Duodenum",
+        "Larynx",
+        "Esophagus"
+      ],
+      "answerIndex": 3,
+      "answerText": "Esophagus",
+      "rationale": "The esophagus runs down behind the trachea and through the diaphragm to the stomach; waves of peristalsis push food along it."
+    },
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "Which ring of muscle at the lower end of the esophagus keeps stomach acid from flowing back up?",
+      "options": [
+        "Lower esophageal sphincter",
+        "Pyloric sphincter",
+        "Ileocecal valve",
+        "Upper esophageal sphincter"
+      ],
+      "answerIndex": 0,
+      "answerText": "Lower esophageal sphincter",
+      "rationale": "The lower esophageal (cardiac) sphincter closes the way back from the stomach; when it is weak, acid refluxes and causes heartburn."
+    },
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "What is a bolus?",
+      "options": [
+        "Partly digested food in the stomach",
+        "A rounded mass of chewed food mixed with saliva",
+        "Waste stored in the rectum",
+        "An enzyme of the pancreas"
+      ],
+      "answerIndex": 1,
+      "answerText": "A rounded mass of chewed food mixed with saliva",
+      "rationale": "Chewing and saliva shape food into a bolus for swallowing; in the stomach it is churned into a soupy chyme."
+    },
+    {
+      "section": "The mouth, the pharynx and the esophagus",
+      "prompt": "Breaking food into smaller pieces by chewing and churning, without changing its molecules, is:",
+      "options": [
+        "Chemical digestion",
+        "Mechanical digestion",
+        "Absorption",
+        "Elimination"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mechanical digestion",
+      "rationale": "Mechanical digestion breaks food apart physically and gives the enzymes more surface; chemical digestion breaks the molecules themselves."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "Partly digested food that leaves the stomach is called:",
+      "options": [
+        "Bolus",
+        "Bile",
+        "Chyme",
+        "Feces"
+      ],
+      "answerIndex": 2,
+      "answerText": "Chyme",
+      "rationale": "The stomach churns food with its juice into chyme, which the pyloric sphincter lets into the duodenum a little at a time."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "Which ring of muscle controls the passage of chyme from the stomach into the duodenum?",
+      "options": [
+        "Lower esophageal sphincter",
+        "Ileocecal valve",
+        "Internal anal sphincter",
+        "Pyloric sphincter"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pyloric sphincter",
+      "rationale": "The pyloric sphincter, at the outlet of the stomach, releases chyme into the duodenum in small amounts."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "The folds of the stomach lining that let it stretch when it fills are the:",
+      "options": [
+        "Villi",
+        "Haustra",
+        "Circular folds",
+        "Rugae"
+      ],
+      "answerIndex": 3,
+      "answerText": "Rugae",
+      "rationale": "Rugae flatten out as the stomach fills; villi and circular folds enlarge the surface of the small intestine, and haustra are the pouches of the colon."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "Which substance made by the stomach is needed to absorb vitamin B12?",
+      "options": [
+        "Pepsinogen",
+        "Gastrin",
+        "Intrinsic factor",
+        "Secretin"
+      ],
+      "answerIndex": 2,
+      "answerText": "Intrinsic factor",
+      "rationale": "Parietal cells secrete intrinsic factor, which binds vitamin B12 so the ileum can absorb it; without it, pernicious anemia develops."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "In what order does food pass through the small intestine?",
+      "options": [
+        "Jejunum, duodenum, ileum",
+        "Ileum, jejunum, duodenum",
+        "Duodenum, ileum, jejunum",
+        "Duodenum, jejunum, ileum"
+      ],
+      "answerIndex": 3,
+      "answerText": "Duodenum, jejunum, ileum",
+      "rationale": "The short duodenum receives chyme, bile and pancreatic juice; the jejunum and then the ileum absorb most nutrients before the ileocecal valve."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "The finger-like projections of the small intestine's lining that absorb nutrients are the:",
+      "options": [
+        "Rugae",
+        "Haustra",
+        "Villi",
+        "Taeniae coli"
+      ],
+      "answerIndex": 2,
+      "answerText": "Villi",
+      "rationale": "Villi, covered with cells that carry microvilli (the brush border), give the small intestine an enormous surface for absorption."
+    },
+    {
+      "section": "The stomach and the small intestine",
+      "prompt": "Which hormone from the duodenum makes the pancreas release a juice rich in bicarbonate?",
+      "options": [
+        "Gastrin",
+        "Secretin",
+        "Insulin",
+        "Cholecystokinin"
+      ],
+      "answerIndex": 1,
+      "answerText": "Secretin",
+      "rationale": "Acid chyme in the duodenum releases secretin, which makes the pancreas pour out bicarbonate to neutralize it; cholecystokinin calls for enzymes and bile."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "Which is the largest internal organ?",
+      "options": [
+        "Stomach",
+        "Liver",
+        "Pancreas",
+        "Spleen"
+      ],
+      "answerIndex": 1,
+      "answerText": "Liver",
+      "rationale": "The liver, in the upper right of the abdomen under the diaphragm, weighs about 1.5 kg."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "Which hormone makes the gallbladder contract and release bile?",
+      "options": [
+        "Secretin",
+        "Cholecystokinin (CCK)",
+        "Gastrin",
+        "Glucagon"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cholecystokinin (CCK)",
+      "rationale": "Fat and protein in the duodenum release cholecystokinin, which contracts the gallbladder and relaxes the sphincter at the end of the bile duct."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "What does bile do in digestion?",
+      "options": [
+        "Digests proteins into amino acids",
+        "Digests starch into sugars",
+        "Breaks fat into small droplets (emulsifies it)",
+        "Kills bacteria in the stomach"
+      ],
+      "answerIndex": 2,
+      "answerText": "Breaks fat into small droplets (emulsifies it)",
+      "rationale": "Bile salts break fat into tiny droplets, giving lipase more surface to work on; bile carries no digestive enzymes of its own."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "Which duct carries bile from the liver and the gallbladder into the duodenum?",
+      "options": [
+        "Cystic duct alone",
+        "Pancreatic duct alone",
+        "Common bile duct",
+        "Thoracic duct"
+      ],
+      "answerIndex": 2,
+      "answerText": "Common bile duct",
+      "rationale": "The hepatic duct from the liver and the cystic duct from the gallbladder join as the common bile duct, which opens into the duodenum with the pancreatic duct."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "Which pancreatic enzyme digests fats?",
+      "options": [
+        "Trypsin",
+        "Pepsin",
+        "Salivary amylase",
+        "Pancreatic lipase"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pancreatic lipase",
+      "rationale": "Pancreatic lipase splits fats into fatty acids and monoglycerides; trypsin digests proteins and pancreatic amylase digests starch."
+    },
+    {
+      "section": "The liver, the gallbladder and the pancreas",
+      "prompt": "Which organ is both an endocrine gland and an exocrine gland of digestion?",
+      "options": [
+        "Liver",
+        "Gallbladder",
+        "Spleen",
+        "Pancreas"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pancreas",
+      "rationale": "The pancreas secretes digestive juice into the duodenum (exocrine) and insulin and glucagon into the blood from its islets (endocrine)."
+    },
+    {
+      "section": "The large intestine and absorption",
+      "prompt": "Which part of the large intestine receives what leaves the ileum?",
+      "options": [
+        "Sigmoid colon",
+        "Rectum",
+        "Transverse colon",
+        "Cecum"
+      ],
+      "answerIndex": 3,
+      "answerText": "Cecum",
+      "rationale": "The ileum empties into the cecum through the ileocecal valve; then come the ascending, transverse, descending and sigmoid colon, the rectum and the anal canal."
+    },
+    {
+      "section": "The large intestine and absorption",
+      "prompt": "The pouches along the wall of the colon are the:",
+      "options": [
+        "Haustra",
+        "Rugae",
+        "Villi",
+        "Circular folds"
+      ],
+      "answerIndex": 0,
+      "answerText": "Haustra",
+      "rationale": "Haustra are the pouches formed where the three bands of muscle along the colon, the taeniae coli, gather its wall."
+    },
+    {
+      "section": "The large intestine and absorption",
+      "prompt": "Bacteria of the large intestine make which vitamin, which the body absorbs?",
+      "options": [
+        "Vitamin K",
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin D"
+      ],
+      "answerIndex": 0,
+      "answerText": "Vitamin K",
+      "rationale": "Gut bacteria make vitamin K, needed for blood clotting, and some B vitamins, which the colon absorbs."
+    },
+    {
+      "section": "The large intestine and absorption",
+      "prompt": "Proteins are finally absorbed as:",
+      "options": [
+        "Fatty acids",
+        "Monosaccharides",
+        "Amino acids",
+        "Nucleotides"
+      ],
+      "answerIndex": 2,
+      "answerText": "Amino acids",
+      "rationale": "Proteases cut proteins into amino acids and short peptides, which the cells of the small intestine take up and pass into the blood."
+    },
+    {
+      "section": "The large intestine and absorption",
+      "prompt": "The membrane that lines the abdominal cavity and covers most of the digestive organs is the:",
+      "options": [
+        "Pleura",
+        "Pericardium",
+        "Peritoneum",
+        "Meninges"
+      ],
+      "answerIndex": 2,
+      "answerText": "Peritoneum",
+      "rationale": "The parietal peritoneum lines the abdominal wall and the visceral peritoneum covers the organs; the mesentery, a double fold of it, carries the vessels of the intestines."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Digestive System 3D & Hepatic Portal Guide",
+      "url": "https://humanome.co/hepatic-portal-system?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-digestive"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-digestive"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Netter Atlas of Human Anatomy (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-netter?surface=openweb_pack_digestive"
+    },
+    {
+      "label": "Diploma in Human Anatomy & Physiology (Alison)",
+      "url": "https://humanome.co/go/alison-anatomy?surface=openweb_pack_digestive"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-mcat-neuroscience-behavior-anatomy-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-mcat-neuroscience-behavior-anatomy-pack",
+  "title": "2027 MCAT Brain Structures, Neurotransmitters & P/S Neurobiology Pack",
+  "subtitle": "Limbic system, basal ganglia, sleep stages, neurotransmitter pathways, and MCAT Psych/Soc brain localization.",
+  "exam_focus": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+  "subjects": [
+    "MCAT Psych/Soc",
+    "Neurobiology",
+    "Limbic System",
+    "Neurotransmitters",
+    "MCAT 2027"
+  ],
+  "columns": [
+    "Brain Region / Neurotransmitter",
+    "Primary Function",
+    "Pathway / Location",
+    "MCAT Clinical Correlation"
+  ],
+  "records": [
+    {
+      "term": "Hippocampus",
+      "col2": "Consolidates short-term into long-term declarative memory",
+      "col3": "Medial temporal lobe (limbic system)",
+      "col4": "Damage -> anterograde amnesia (cannot form new memories; old memories & procedural skills intact)."
+    },
+    {
+      "term": "Amygdala",
+      "col2": "Fear conditioning, emotional salience, aggression",
+      "col3": "Anterior to hippocampus in temporal lobe",
+      "col4": "Bilateral lesions -> Kluver-Bucy syndrome (placidity, hyperorality, hypersexuality)."
+    },
+    {
+      "term": "Hypothalamus (4 Fs)",
+      "col2": "Homeostasis: Feeding, Fighting, Fleeing, Reproduction; autonomic/endocrine",
+      "col3": "Lateral = hunger ('L' = eat); Ventromedial = satiety",
+      "col4": "Suprachiasmatic nucleus (SCN) controls circadian melatonin rhythm via pineal gland."
+    },
+    {
+      "term": "Basal Ganglia",
+      "col2": "Smooths voluntary movement & motor planning",
+      "col3": "Caudate, putamen, globus pallidus, substantia nigra",
+      "col4": "Loss of substantia nigra dopaminergic neurons -> Parkinson disease (resting tremor, bradykinesia)."
+    },
+    {
+      "term": "Cerebellum",
+      "col2": "Balance, posture, fine motor coordination",
+      "col3": "Posterior cranial fossa",
+      "col4": "Ipsilateral ataxia, intention tremor, dysmetria (overshooting); impaired by alcohol."
+    },
+    {
+      "term": "Broca vs Wernicke Areas",
+      "col2": "Broca (inferior frontal) = speech production; Wernicke (superior temporal) = comprehension",
+      "col3": "Connected by arcuate fasciculus (dominant/left hemisphere)",
+      "col4": "Broca: non-fluent broken speech, intact comprehension. Wernicke: fluent word salad, poor comprehension."
+    },
+    {
+      "term": "Sleep Stages & EEG Waves",
+      "col2": "Awake: Beta/Alpha | N1: Theta | N2: Spindles/K-complexes | N3: Delta",
+      "col3": "REM: Beta-like sawtooth waves + muscle atonia ('paradoxical sleep')",
+      "col4": "Sleepwalking & night terrors occur in N3 slow-wave sleep; nightmares occur in REM."
+    },
+    {
+      "term": "Major Neurotransmitters",
+      "col2": "GABA = main CNS inhibitory; Glutamate = main excitatory",
+      "col3": "Dopamine (reward/motor), Serotonin (mood/sleep), ACh (memory/NMJ)",
+      "col4": "Alzheimer disease -> loss of ACh neurons in basal forebrain (nucleus basalis of Meynert)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "A patient has bilateral damage to the lateral hypothalamus. What feeding behavior change is expected?",
+      "options": [
+        "Uncontrolled overeating and obesity",
+        "Loss of hunger and severe aphagia",
+        "Loss of circadian rhythm only",
+        "Anterograde amnesia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Loss of hunger and severe aphagia",
+      "rationale": "Lateral hypothalamus is the hunger center ('L' = makes you hungry); ventromedial hypothalamus is the satiety center."
+    },
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "Which brain structure converts short-term declarative experiences into long-term explicit memory?",
+      "options": [
+        "Amygdala",
+        "Hippocampus",
+        "Cerebellum",
+        "Thalamus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hippocampus",
+      "rationale": "Hippocampal damage causes anterograde amnesia while sparing procedural (cerebellum/basal ganglia) learning."
+    },
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "A stroke patient speaks fluently in long sentences filled with nonsensical words and cannot follow simple spoken commands. Which region is damaged?",
+      "options": [
+        "Broca area (frontal lobe)",
+        "Wernicke area (superior temporal gyrus)",
+        "Arcuate fasciculus",
+        "Primary motor cortex"
+      ],
+      "answerIndex": 1,
+      "answerText": "Wernicke area (superior temporal gyrus)",
+      "rationale": "Wernicke (receptive) aphasia produces fluent but meaningless speech with severely impaired comprehension."
+    },
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "Sleep spindles and K-complexes on an EEG are diagnostic of which sleep stage?",
+      "options": [
+        "Stage N1",
+        "Stage N2",
+        "Stage N3 (slow-wave)",
+        "REM sleep"
+      ],
+      "answerIndex": 1,
+      "answerText": "Stage N2",
+      "rationale": "Stage N2 is marked by theta waves punctuated by sleep spindles and K-complexes; N3 shows high-amplitude delta waves."
+    },
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "Which neurotransmitter pathway degenerates in the substantia nigra pars compacta in Parkinson disease?",
+      "options": [
+        "Serotonergic (raphe nuclei)",
+        "Nigrostriatal dopaminergic pathway",
+        "Noradrenergic (locus coeruleus)",
+        "Cholinergic (basal forebrain)"
+      ],
+      "answerIndex": 1,
+      "answerText": "Nigrostriatal dopaminergic pathway",
+      "rationale": "Loss of nigrostriatal dopamine neurons causes resting pill-rolling tremor, cogwheel rigidity, and bradykinesia."
+    },
+    {
+      "section": "2027 MCAT B/B & Psychological/Social Foundations (P/S)",
+      "prompt": "Which structure acts as the central sensory relay station for all senses EXCEPT olfaction?",
+      "options": [
+        "Hypothalamus",
+        "Thalamus",
+        "Pons",
+        "Medulla"
+      ],
+      "answerIndex": 1,
+      "answerText": "Thalamus",
+      "rationale": "All sensory pathways except smell synapse in the thalamus before projecting to primary sensory cortices."
+    }
+  ]
+}

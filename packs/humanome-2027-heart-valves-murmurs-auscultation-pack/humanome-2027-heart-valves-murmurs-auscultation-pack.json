@@ -1,0 +1,158 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-heart-valves-murmurs-auscultation-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-heart-valves-murmurs-auscultation-pack",
+  "title": "2027 Heart Valves, Murmurs, Wiggers Diagram & Auscultation Pack",
+  "subtitle": "Chest wall auscultation landmarks, systolic vs diastolic murmurs, heart sounds S1-S4, and pressure-volume loop mechanics.",
+  "exam_focus": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+  "subjects": [
+    "Heart Valves",
+    "Heart Murmurs",
+    "Wiggers Diagram",
+    "Spring 2027 A&P II",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "Sound / Valve",
+    "Auscultation Landmark",
+    "Timing & Mechanism",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "S1 ('Lub')",
+      "col2": "Apex (Mitral) & LLSB (Tricuspid)",
+      "col3": "Closure of mitral & tricuspid (AV) valves at start of systole",
+      "col4": "Loudest at apex; marks beginning of isovolumetric contraction."
+    },
+    {
+      "term": "S2 ('Dub')",
+      "col2": "2nd Right & 2nd Left ICS",
+      "col3": "Closure of aortic (A2) & pulmonic (P2) valves at start of diastole",
+      "col4": "Physiologic splitting widens during inspiration (delayed P2 closure from increased venous return)."
+    },
+    {
+      "term": "S3 Gallop ('Kentucky')",
+      "col2": "Apex, left lateral decubitus",
+      "col3": "Early diastole: rapid ventricular filling into dilated/compliant LV",
+      "col4": "Normal in children/athletes/pregnancy; in older adults signals systolic heart failure (volume overload)."
+    },
+    {
+      "term": "S4 Gallop ('Tennessee')",
+      "col2": "Apex, left lateral decubitus",
+      "col3": "Late diastole: atrial kick against stiff/hypertrophic LV",
+      "col4": "Classic in long-standing hypertension or aortic stenosis; absent in atrial fibrillation."
+    },
+    {
+      "term": "Aortic Stenosis",
+      "col2": "2nd Right ICS, radiates to carotids",
+      "col3": "Crescendo-decrescendo systolic ejection murmur",
+      "col4": "Pulsus parvus et tardus; triad of Angina, Syncope, Dyspnea (SAD)."
+    },
+    {
+      "term": "Mitral Regurgitation",
+      "col2": "5th Left ICS MCL, radiates to axilla",
+      "col3": "Holosystolic blowing murmur",
+      "col4": "Increases with handgrip (raises afterload); left atrial enlargement."
+    },
+    {
+      "term": "Aortic Regurgitation",
+      "col2": "Left sternal border, leaning forward",
+      "col3": "Early diastolic decrescendo murmur",
+      "col4": "Wide pulse pressure, bounding water-hammer pulse, head bobbing."
+    },
+    {
+      "term": "Mitral Stenosis",
+      "col2": "Apex, left lateral decubitus",
+      "col3": "Opening snap followed by diastolic rumble",
+      "col4": "Most often rheumatic heart disease; LA dilation risks AFib & hoarseness (Ortner syndrome)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "At which chest wall location is the mitral valve best auscultated?",
+      "options": [
+        "2nd right intercostal space",
+        "2nd left intercostal space",
+        "4th left sternal border",
+        "5th left intercostal space, midclavicular line"
+      ],
+      "answerIndex": 3,
+      "answerText": "5th left intercostal space, midclavicular line",
+      "rationale": "APTM (All Physicians Take Money): Aortic 2R, Pulmonic 2L, Tricuspid 4L, Mitral 5L MCL."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "A harsh crescendo-decrescendo systolic murmur at the 2nd right intercostal space radiating to the carotid arteries is characteristic of:",
+      "options": [
+        "Mitral regurgitation",
+        "Aortic stenosis",
+        "Aortic regurgitation",
+        "Mitral stenosis"
+      ],
+      "answerIndex": 1,
+      "answerText": "Aortic stenosis",
+      "rationale": "Aortic stenosis causes a systolic ejection murmur radiating to the carotids."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "Why does physiologic splitting of S2 widen during inspiration?",
+      "options": [
+        "Aortic valve closes later",
+        "Increased venous return to right heart delays pulmonic valve closure (P2)",
+        "Mitral valve closes earlier",
+        "Left ventricular afterload drops"
+      ],
+      "answerIndex": 1,
+      "answerText": "Increased venous return to right heart delays pulmonic valve closure (P2)",
+      "rationale": "Negative intrathoracic pressure draws more blood into the right ventricle, prolonging RV ejection and delaying P2."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "An S4 heart sound disappears when a patient develops atrial fibrillation. Why?",
+      "options": [
+        "Ventricular filling stops",
+        "S4 is produced by atrial contraction (atrial kick), which is lost in AFib",
+        "Aortic valve cannot close",
+        "S4 only occurs in systole"
+      ],
+      "answerIndex": 1,
+      "answerText": "S4 is produced by atrial contraction (atrial kick), which is lost in AFib",
+      "rationale": "S4 occurs in late diastole when the atria contract forcefully against a stiff ventricle."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "During isovolumetric contraction on the Wiggers diagram, what is the status of the heart valves?",
+      "options": [
+        "AV open, semilunar closed",
+        "AV closed, semilunar open",
+        "All four valves closed",
+        "All four valves open"
+      ],
+      "answerIndex": 2,
+      "answerText": "All four valves closed",
+      "rationale": "Both AV and semilunar valves are closed during isovolumetric contraction and isovolumetric relaxation."
+    },
+    {
+      "section": "Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN",
+      "prompt": "A holosystolic murmur heard best at the cardiac apex and radiating to the left axilla indicates:",
+      "options": [
+        "Tricuspid stenosis",
+        "Mitral regurgitation",
+        "Aortic stenosis",
+        "Pulmonic regurgitation"
+      ],
+      "answerIndex": 1,
+      "answerText": "Mitral regurgitation",
+      "rationale": "Mitral regurgitation produces a holosystolic murmur at the apex radiating toward the axilla."
+    }
+  ]
+}

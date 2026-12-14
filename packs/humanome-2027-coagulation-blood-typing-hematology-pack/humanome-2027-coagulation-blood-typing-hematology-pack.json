@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-coagulation-blood-typing-hematology-pack",
+  "quiz_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-coagulation-blood-typing-hematology-pack",
+  "title": "2027 Coagulation Cascade, Blood Typing & Hematology Lab Pack",
+  "subtitle": "Intrinsic (aPTT) vs Extrinsic (PT/INR) pathways, warfarin/heparin monitoring, ABO/Rh compatibility, and WBC differential.",
+  "exam_focus": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+  "subjects": [
+    "Coagulation Cascade",
+    "Blood Typing",
+    "Hematology",
+    "NCLEX-RN",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Pathway / Blood Type / Cell",
+    "Lab / Antigen-Antibody Profile",
+    "Mechanism / Drug Target",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Extrinsic Pathway (PT / INR)",
+      "col2": "Factor VII + Tissue Factor (III) -> Factor X",
+      "col3": "Monitored by PT/INR; inhibited by Warfarin",
+      "col4": "Warfarin blocks Vitamin K epoxide reductase -> Factors II, VII, IX, X, Protein C & S."
+    },
+    {
+      "term": "Intrinsic Pathway (aPTT)",
+      "col2": "Factors XII -> XI -> IX + VIII -> Factor X",
+      "col3": "Monitored by aPTT; enhanced by Unfractionated Heparin",
+      "col4": "Hemophilia A (Factor VIII) & B (Factor IX): X-linked recessive, prolonged aPTT, normal PT."
+    },
+    {
+      "term": "Common Pathway",
+      "col2": "Factor X + V -> Prothrombin (II) -> Thrombin -> Fibrin (I)",
+      "col3": "Cross-linked by Factor XIII",
+      "col4": "Direct Xa inhibitors (apixaban, rivaroxaban) & direct thrombin inhibitor (dabigatran)."
+    },
+    {
+      "term": "Type O-Negative RBCs",
+      "col2": "Zero A, B, or Rh antigens on RBC surface",
+      "col3": "Universal RBC donor (carries anti-A & anti-B in plasma)",
+      "col4": "Type AB-Positive = universal RBC recipient (universal plasma donor)."
+    },
+    {
+      "term": "Rh Incompatibility (HDN)",
+      "col2": "Rh-negative mother carrying Rh-positive fetus",
+      "col3": "Anti-D IgG crosses placenta in subsequent pregnancies",
+      "col4": "Prevent with RhoGAM (anti-D IgG) at 28 weeks gestation and within 72 hours post-delivery."
+    },
+    {
+      "term": "Neutrophils (60-70% WBCs)",
+      "col2": "Multilobed nucleus (3-5 lobes), primary phagocyte",
+      "col3": "First responders in acute bacterial infection",
+      "col4": "Left shift = increased immature band neutrophils in severe bacterial sepsis."
+    },
+    {
+      "term": "Eosinophils (2-4%) & Basophils (<1%)",
+      "col2": "Eosinophils: bilobed red granules; Basophils: dark blue histamine granules",
+      "col3": "Eosinophils fight helminths & allergies; Basophils mediate anaphylaxis",
+      "col4": "WBC frequency mnemonic: Never Let Monkeys Eat Bananas (Neut, Lymph, Mono, Eos, Baso)."
+    },
+    {
+      "term": "Reversal Antidotes",
+      "col2": "Heparin -> Protamine sulfate; Warfarin -> Vitamin K + PCC/FFP",
+      "col3": "tPA / Fibrinolytics -> Aminocaproic acid / TXA",
+      "col4": "HIT (Heparin-Induced Thrombocytopenia): stop ALL heparin immediately, switch to argatroban/bivalirudin."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "A boy presents with hemarthrosis after minor knee trauma; labs show prolonged aPTT, normal PT, and normal platelet count. Which factor is most likely deficient?",
+      "options": [
+        "Factor VII",
+        "Factor VIII (Hemophilia A)",
+        "Factor XIII",
+        "Fibrinogen"
+      ],
+      "answerIndex": 1,
+      "answerText": "Factor VIII (Hemophilia A)",
+      "rationale": "Factor VIII deficiency disrupts the intrinsic pathway, prolonging aPTT while leaving PT normal."
+    },
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "Which lab test monitors therapeutic anticoagulation with warfarin, and what is its reversal antidote?",
+      "options": [
+        "aPTT; Protamine sulfate",
+        "PT/INR; Vitamin K (plus 4-factor PCC for active bleeding)",
+        "Bleeding time; Desmopressin",
+        "D-dimer; Aspirin"
+      ],
+      "answerIndex": 1,
+      "answerText": "PT/INR; Vitamin K (plus 4-factor PCC for active bleeding)",
+      "rationale": "Warfarin inhibits Vitamin K-dependent factors (2, 7, 9, 10) and is monitored via PT/INR."
+    },
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "Which blood type is the universal RED BLOOD CELL donor versus the universal PLASMA donor?",
+      "options": [
+        "AB+ RBC; O- Plasma",
+        "O- RBC; AB Plasma",
+        "O+ RBC; A- Plasma",
+        "AB- RBC; O+ Plasma"
+      ],
+      "answerIndex": 1,
+      "answerText": "O- RBC; AB Plasma",
+      "rationale": "O- RBCs lack A, B, and Rh antigens; AB plasma lacks anti-A and anti-B antibodies."
+    },
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "When should RhoGAM be administered to an unsensitized Rh-negative pregnant patient?",
+      "options": [
+        "Only after the second delivery",
+        "At 28 weeks gestation and within 72 hours after delivering an Rh-positive infant",
+        "At 8 weeks gestation only",
+        "Never if father is Rh-positive"
+      ],
+      "answerIndex": 1,
+      "answerText": "At 28 weeks gestation and within 72 hours after delivering an Rh-positive infant",
+      "rationale": "RhoGAM clears fetal Rh+ RBCs before maternal sensitization occurs."
+    },
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "A patient on unfractionated heparin for 6 days has platelets drop by 60% and develops a new DVT. What is the immediate priority?",
+      "options": [
+        "Continue heparin and add warfarin",
+        "Stop all heparin immediately and start a direct thrombin inhibitor (argatroban)",
+        "Transfuse platelets immediately",
+        "Give protamine and discharge"
+      ],
+      "answerIndex": 1,
+      "answerText": "Stop all heparin immediately and start a direct thrombin inhibitor (argatroban)",
+      "rationale": "HIT is a prothrombotic immune reaction (anti-PF4); stop all heparin immediately and anticoagulate with a non-heparin agent."
+    },
+    {
+      "section": "Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT",
+      "prompt": "Which white blood cell is most abundant in normal human blood and elevates with a 'left shift' in acute bacterial infections?",
+      "options": [
+        "Lymphocyte",
+        "Monocyte",
+        "Neutrophil",
+        "Eosinophil"
+      ],
+      "answerIndex": 2,
+      "answerText": "Neutrophil",
+      "rationale": "Neutrophils make up 60-70% of WBCs and increase with immature bands during bacterial infection."
+    }
+  ]
+}

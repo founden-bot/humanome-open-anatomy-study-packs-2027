@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-foot-ankle-leg-compartments-pack",
+  "quiz_url": "https://humanome.co/?quiz=muscles-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-foot-ankle-leg-compartments-pack",
+  "title": "2027 Leg Compartments, Ankle Ligaments & Tarsal Tunnel Pack",
+  "subtitle": "Anterior, lateral, and posterior leg compartments, inversion ankle sprain ATFL, and Tom Dick And Very Nervous Harry.",
+  "exam_focus": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+  "subjects": [
+    "Leg Compartments",
+    "Ankle Ligaments",
+    "Tarsal Tunnel",
+    "DPT Anatomy",
+    "Spring 2027 A&P I"
+  ],
+  "columns": [
+    "Compartment / Tunnel",
+    "Key Muscles / Contents",
+    "Nerve & Artery",
+    "Clinical & Practical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Anterior Leg Compartment",
+      "col2": "Tibialis anterior, EHL, EDL, fibularis tertius",
+      "col3": "Deep fibular nerve; Anterior tibial artery",
+      "col4": "Dorsiflexion & toe extension; highest risk of acute compartment syndrome after tibial shaft fracture."
+    },
+    {
+      "term": "Lateral Leg Compartment",
+      "col2": "Fibularis (peroneus) longus & brevis",
+      "col3": "Superficial fibular nerve; Fibular artery branches",
+      "col4": "Foot eversion; sensory to dorsum of foot (except 1st web space = deep fibular)."
+    },
+    {
+      "term": "Superficial Posterior Compartment",
+      "col2": "Gastrocnemius, soleus, plantaris",
+      "col3": "Tibial nerve; Posterior tibial artery",
+      "col4": "Plantarflexion via Achilles tendon; positive Thompson squeeze test in Achilles rupture."
+    },
+    {
+      "term": "Deep Posterior Compartment",
+      "col2": "Popliteus, tibialis posterior, FDL, FHL",
+      "col3": "Tibial nerve; Posterior tibial & fibular arteries",
+      "col4": "Popliteus 'unlocks' extended knee by laterally rotating femur on planted tibia."
+    },
+    {
+      "term": "Tarsal Tunnel (Medial Malleolus)",
+      "col2": "Tibialis post, FDL, Post tibial Artery/Vein, Tibial Nerve, FHL",
+      "col3": "'Tom, Dick, And Very Nervous Harry'",
+      "col4": "Compression causes burning paresthesia on the plantar surface of the foot."
+    },
+    {
+      "term": "Lateral Ankle Ligaments",
+      "col2": "ATFL, CFL, PTFL",
+      "col3": "Stabilize lateral malleolus against inversion",
+      "col4": "Anterior talofibular ligament (ATFL) is the #1 torn ligament in inversion ankle sprains."
+    },
+    {
+      "term": "Medial (Deltoid) Ligament",
+      "col2": "Four-part strong fan from medial malleolus",
+      "col3": "Resists eversion stress",
+      "col4": "So strong that severe eversion often causes an avulsion fracture of the medial malleolus."
+    },
+    {
+      "term": "Dorsalis Pedis Pulse",
+      "col2": "Dorsum of foot lateral to EHL tendon",
+      "col3": "Continuation of anterior tibial artery",
+      "col4": "Key bedside vascular check alongside posterior tibial pulse behind medial malleolus."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which ankle ligament is most frequently injured in a classic lateral inversion sprain?",
+      "options": [
+        "Deltoid ligament",
+        "Anterior talofibular ligament (ATFL)",
+        "Posterior talofibular ligament",
+        "Spring ligament"
+      ],
+      "answerIndex": 1,
+      "answerText": "Anterior talofibular ligament (ATFL)",
+      "rationale": "The ATFL is the weakest lateral ligament and is injured first when a plantarflexed foot inverts."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Numbness strictly isolated to the dorsal web space between the 1st and 2nd toes indicates compression of which nerve?",
+      "options": [
+        "Superficial fibular nerve",
+        "Deep fibular nerve",
+        "Sural nerve",
+        "Saphenous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Deep fibular nerve",
+      "rationale": "The deep fibular nerve supplies cutaneous sensation exclusively to the first dorsal web space."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which muscle 'unlocks' a fully extended knee during stance by laterally rotating the femur on the fixed tibia?",
+      "options": [
+        "Soleus",
+        "Popliteus",
+        "Tibialis posterior",
+        "Plantaris"
+      ],
+      "answerIndex": 1,
+      "answerText": "Popliteus",
+      "rationale": "Popliteus initiates knee flexion by unlocking the screw-home mechanism."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "In the tarsal tunnel posterior to the medial malleolus, which mnemonic orders the structures from anterior to posterior?",
+      "options": [
+        "NAVEL",
+        "Tom, Dick, And Very Nervous Harry",
+        "SITS",
+        "LOAF"
+      ],
+      "answerIndex": 1,
+      "answerText": "Tom, Dick, And Very Nervous Harry",
+      "rationale": "Tibialis posterior, Flexor Digitorum longus, Artery, Vein, Nerve (tibial), Flexor Hallucis longus."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Which leg compartment is most commonly affected by acute compartment syndrome after a tibial shaft fracture?",
+      "options": [
+        "Anterior compartment",
+        "Lateral compartment",
+        "Superficial posterior compartment",
+        "Plantar compartment"
+      ],
+      "answerIndex": 0,
+      "answerText": "Anterior compartment",
+      "rationale": "The tight osseofascial anterior compartment swells rapidly, threatening the deep fibular nerve and anterior tibial artery."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/OT, USMLE Step 1",
+      "prompt": "Absence of plantarflexion when squeezing the calf (positive Thompson test) confirms rupture of which structure?",
+      "options": [
+        "Tibialis anterior tendon",
+        "Calcaneal (Achilles) tendon",
+        "Plantar fascia",
+        "Fibularis longus tendon"
+      ],
+      "answerIndex": 1,
+      "answerText": "Calcaneal (Achilles) tendon",
+      "rationale": "Gastrocnemius and soleus transmit force through the Achilles tendon; rupture abolishes passive plantarflexion on calf squeeze."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-cardiovascular-anatomy-ecg-hemodynamics",
+  "title": "2027 Cardiovascular Anatomy, ECG & Hemodynamics Study Pack",
+  "subtitle": "Coronary artery territories, valve auscultation points, cardiac cycle, MAP/CO formulas, and clinical exam questions.",
+  "exam_focus": "A&P II, NCLEX-RN, MCAT & USMLE Step 1",
+  "subjects": [
+    "Cardiovascular Anatomy",
+    "ECG Interpretation",
+    "Hemodynamics",
+    "Heart Valves",
+    "Coronary Arteries"
+  ],
+  "columns": [
+    "Structure / Concept",
+    "Domain",
+    "Key Value / Site",
+    "High-Yield Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "SA Node -> AV Node -> Bundle of His -> Purkinje",
+      "col2": "Conduction Pathway",
+      "col3": "60-100 bpm intrinsic",
+      "col4": "AV node delay (0.1 s) allows ventricular filling; PR interval reflects AV conduction time."
+    },
+    {
+      "term": "Left Anterior Descending (LAD)",
+      "col2": "Coronary Circulation",
+      "col3": "Anterior LV + Ant 2/3 septum",
+      "col4": "Most commonly occluded coronary artery ('widowmaker'); anterior STEMI in leads V1-V4."
+    },
+    {
+      "term": "Right Coronary Artery (RCA)",
+      "col2": "Coronary Circulation",
+      "col3": "SA/AV nodes, RV, Inf LV",
+      "col4": "Inferior MI in II, III, aVF; frequently causes bradycardia or AV heart block."
+    },
+    {
+      "term": "Aortic Valve Auscultation",
+      "col2": "2nd Right ICS, sternal border",
+      "col3": "S2 (closure)",
+      "col4": "Systolic crescendo-decrescendo murmur radiating to carotids = Aortic Stenosis."
+    },
+    {
+      "term": "Mitral (Bicuspid) Valve",
+      "col2": "5th Left ICS, midclavicular line",
+      "col3": "S1 (closure)",
+      "col4": "Holosystolic murmur radiating to axilla = Mitral Regurgitation; opening snap = Mitral Stenosis."
+    },
+    {
+      "term": "Mean Arterial Pressure (MAP)",
+      "col2": "Hemodynamics Equation",
+      "col3": "MAP = DBP + 1/3(SBP - DBP)",
+      "col4": "Also MAP = CO x TPR. Target >= 65 mmHg for adequate renal and cerebral perfusion."
+    },
+    {
+      "term": "Cardiac Output (CO)",
+      "col2": "Hemodynamics Equation",
+      "col3": "CO = HR x SV",
+      "col4": "Normal ~5 L/min. Stroke volume governed by Preload (Frank-Starling), Contractility, and Afterload."
+    },
+    {
+      "term": "S3 vs S4 Heart Sounds",
+      "col2": "Diastolic Sounds",
+      "col3": "Early vs Late Diastole",
+      "col4": "S3: rapid ventricular filling (volume overload/HF); S4: stiff ventricle during atrial kick (HTN/LVH)."
+    },
+    {
+      "term": "P Wave / QRS / T Wave",
+      "col2": "ECG Intervals",
+      "col3": "Atrial depol / Vent depol / Repol",
+      "col4": "PR: 0.12-0.20 s; QRS: <0.12 s; prolonged QT risks Torsades de Pointes."
+    },
+    {
+      "term": "Fetal Shunts: Foramen Ovale & Ductus Arteriosus",
+      "col2": "Embryology / Cardio",
+      "col3": "RA->LA and PA->Aorta",
+      "col4": "Bypass high-resistance fetal lungs; close after birth as O2 rises and prostaglandins fall."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The heart",
+      "prompt": "The heart lies in which part of the thoracic cavity?",
+      "options": [
+        "Pleural cavity",
+        "Abdominal cavity",
+        "Retroperitoneum",
+        "Mediastinum"
+      ],
+      "answerIndex": 3,
+      "answerText": "Mediastinum",
+      "rationale": "The heart sits in the mediastinum, the central compartment between the two lungs, inside the pericardium."
+    },
+    {
+      "section": "The heart",
+      "prompt": "The double-walled sac around the heart is the:",
+      "options": [
+        "Pleura",
+        "Peritoneum",
+        "Endocardium",
+        "Pericardium"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pericardium",
+      "rationale": "The pericardium encloses the heart; a little fluid between its layers lets the heart beat without friction."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which layer of the heart wall is the thick cardiac muscle?",
+      "options": [
+        "Myocardium",
+        "Epicardium",
+        "Endocardium",
+        "Parietal pericardium"
+      ],
+      "answerIndex": 0,
+      "answerText": "Myocardium",
+      "rationale": "The myocardium is the muscular middle layer; the epicardium covers the outside and the endocardium lines the chambers and the valves."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which valve lies between the right atrium and the right ventricle?",
+      "options": [
+        "Mitral valve",
+        "Pulmonary valve",
+        "Aortic valve",
+        "Tricuspid valve"
+      ],
+      "answerIndex": 3,
+      "answerText": "Tricuspid valve",
+      "rationale": "The tricuspid valve, with three cusps, guards the right atrioventricular opening; the mitral (bicuspid) valve guards the left one."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which cords anchor the cusps of the atrioventricular valves to the papillary muscles?",
+      "options": [
+        "Trabeculae carneae",
+        "Pectinate muscles",
+        "Fossa ovalis",
+        "Chordae tendineae"
+      ],
+      "answerIndex": 3,
+      "answerText": "Chordae tendineae",
+      "rationale": "The chordae tendineae, pulled taut by the papillary muscles, keep the cusps from turning inside out when the ventricles contract."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Why is the wall of the left ventricle thicker than the right?",
+      "options": [
+        "It pumps blood around the whole body, at higher pressure",
+        "It holds more blood",
+        "It receives blood from the lungs",
+        "It contains the pacemaker"
+      ],
+      "answerIndex": 0,
+      "answerText": "It pumps blood around the whole body, at higher pressure",
+      "rationale": "The left ventricle drives blood through the systemic circulation at several times the pressure the right ventricle needs to send it through the lungs."
+    },
+    {
+      "section": "The heart",
+      "prompt": "Which artery runs in the groove between the ventricles on the front of the heart?",
+      "options": [
+        "Right coronary artery",
+        "Anterior interventricular (left anterior descending) artery",
+        "Circumflex artery",
+        "Posterior interventricular artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "Anterior interventricular (left anterior descending) artery",
+      "rationale": "The anterior interventricular artery, from the left coronary artery, supplies the front of both ventricles and most of the septum; a block in it is a common cause of heart attack."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "After the SA node, the impulse reaches which structure, where it is delayed so the atria can finish contracting?",
+      "options": [
+        "Atrioventricular (AV) node",
+        "Purkinje fibers",
+        "Bundle branches",
+        "Papillary muscles"
+      ],
+      "answerIndex": 0,
+      "answerText": "Atrioventricular (AV) node",
+      "rationale": "The AV node holds the impulse back for about a tenth of a second before it passes into the bundle of His and on to the ventricles."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "The P wave of an ECG shows:",
+      "options": [
+        "The ventricles depolarizing",
+        "The ventricles repolarizing",
+        "The atria depolarizing",
+        "The valves closing"
+      ],
+      "answerIndex": 2,
+      "answerText": "The atria depolarizing",
+      "rationale": "The P wave is atrial depolarization; the QRS complex is ventricular depolarization and the T wave ventricular repolarization."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "The second heart sound (dub) is made by the closing of the:",
+      "options": [
+        "Tricuspid and mitral valves",
+        "Aortic and pulmonary (semilunar) valves",
+        "Foramen ovale",
+        "Coronary sinus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Aortic and pulmonary (semilunar) valves",
+      "rationale": "The second sound is the semilunar valves snapping shut as the ventricles relax; the first is the atrioventricular valves closing."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "The volume of blood one ventricle ejects in one beat is the:",
+      "options": [
+        "Cardiac output",
+        "End-diastolic volume",
+        "Stroke volume",
+        "Ejection fraction"
+      ],
+      "answerIndex": 2,
+      "answerText": "Stroke volume",
+      "rationale": "Stroke volume, about 70 mL at rest, multiplied by the heart rate gives the cardiac output."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "The phase in which the ventricles relax and fill with blood is:",
+      "options": [
+        "Systole",
+        "Diastole",
+        "Fibrillation",
+        "Depolarization"
+      ],
+      "answerIndex": 1,
+      "answerText": "Diastole",
+      "rationale": "Diastole is relaxation and filling; systole is contraction and ejection."
+    },
+    {
+      "section": "The heartbeat",
+      "prompt": "Sympathetic stimulation of the heart:",
+      "options": [
+        "Raises the heart rate and the force of contraction",
+        "Slows the heart rate",
+        "Has no effect on the heart",
+        "Closes the coronary arteries"
+      ],
+      "answerIndex": 0,
+      "answerText": "Raises the heart rate and the force of contraction",
+      "rationale": "Sympathetic nerves and adrenaline raise both the rate and the strength of each beat, increasing cardiac output; the vagus nerve slows the heart."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Which vessels carry blood away from the heart?",
+      "options": [
+        "Arteries",
+        "Veins",
+        "Venules",
+        "Lymphatic vessels"
+      ],
+      "answerIndex": 0,
+      "answerText": "Arteries",
+      "rationale": "Arteries carry blood away from the heart, oxygen-rich in the aorta and oxygen-poor in the pulmonary arteries; veins bring it back."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "What do the valves inside veins do?",
+      "options": [
+        "Keep blood from flowing backward",
+        "Push blood forward by contracting",
+        "Exchange gases with the tissues",
+        "Raise blood pressure"
+      ],
+      "answerIndex": 0,
+      "answerText": "Keep blood from flowing backward",
+      "rationale": "Venous valves keep blood moving toward the heart, helped by the squeeze of skeletal muscles; when they fail, veins swell into varicose veins."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Which is the first unpaired branch of the abdominal aorta, supplying the stomach, the liver and the spleen?",
+      "options": [
+        "Superior mesenteric artery",
+        "Renal artery",
+        "Celiac trunk",
+        "Inferior mesenteric artery"
+      ],
+      "answerIndex": 2,
+      "answerText": "Celiac trunk",
+      "rationale": "The celiac trunk leaves the front of the aorta just below the diaphragm and divides into the left gastric, splenic and common hepatic arteries."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Which ring of arteries at the base of the brain links its blood supplies?",
+      "options": [
+        "Aortic arch",
+        "Palmar arch",
+        "Circle of Willis (cerebral arterial circle)",
+        "Coronary sinus"
+      ],
+      "answerIndex": 2,
+      "answerText": "Circle of Willis (cerebral arterial circle)",
+      "rationale": "The circle of Willis joins the internal carotid and the vertebral-basilar supplies, so the brain can still be fed if one artery narrows."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Which vein returns blood from the lower body to the right atrium?",
+      "options": [
+        "Superior vena cava",
+        "Hepatic portal vein",
+        "Inferior vena cava",
+        "Azygos vein"
+      ],
+      "answerIndex": 2,
+      "answerText": "Inferior vena cava",
+      "rationale": "The inferior vena cava returns blood from below the diaphragm; the superior vena cava returns it from the head, the neck and the arms."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Before birth, which vessel lets blood bypass the lungs by joining the pulmonary trunk to the aorta?",
+      "options": [
+        "Foramen ovale",
+        "Ductus venosus",
+        "Ductus arteriosus",
+        "Umbilical vein"
+      ],
+      "answerIndex": 2,
+      "answerText": "Ductus arteriosus",
+      "rationale": "The ductus arteriosus shunts blood from the pulmonary trunk into the aorta in the fetus; it closes after birth and leaves the ligamentum arteriosum."
+    },
+    {
+      "section": "Blood vessels and circulation",
+      "prompt": "Where is the popliteal artery?",
+      "options": [
+        "In front of the elbow",
+        "In the neck",
+        "In the groin",
+        "Behind the knee"
+      ],
+      "answerIndex": 3,
+      "answerText": "Behind the knee",
+      "rationale": "The femoral artery becomes the popliteal artery behind the knee, which then divides into the anterior and posterior tibial arteries."
+    },
+    {
+      "section": "Blood pressure and blood",
+      "prompt": "A blood pressure of 120/80 means:",
+      "options": [
+        "Diastolic 120, systolic 80",
+        "Heart rate 120, pressure 80",
+        "Systolic 120, diastolic 80",
+        "Arterial 120, venous 80"
+      ],
+      "answerIndex": 2,
+      "answerText": "Systolic 120, diastolic 80",
+      "rationale": "The top number is the systolic pressure, while the ventricles contract; the bottom number is the diastolic pressure, while they relax."
+    },
+    {
+      "section": "Blood pressure and blood",
+      "prompt": "Which vessels set most of the resistance and decide where blood flows?",
+      "options": [
+        "Large arteries",
+        "Large veins",
+        "Capillaries",
+        "Arterioles"
+      ],
+      "answerIndex": 3,
+      "answerText": "Arterioles",
+      "rationale": "Arterioles, with their ring of smooth muscle, narrow or widen to set resistance and send blood to the tissues that need it."
+    },
+    {
+      "section": "Blood pressure and blood",
+      "prompt": "Where are the baroreceptors that sense blood pressure?",
+      "options": [
+        "In the kidney tubules",
+        "In the alveoli",
+        "In the spleen",
+        "In the carotid sinus and the aortic arch"
+      ],
+      "answerIndex": 3,
+      "answerText": "In the carotid sinus and the aortic arch",
+      "rationale": "Stretch receptors in the carotid sinus and the aortic arch report blood pressure to the medulla, which adjusts the heart rate and the tone of the vessels."
+    },
+    {
+      "section": "Blood pressure and blood",
+      "prompt": "About what share of the blood's volume is plasma?",
+      "options": [
+        "About 55%",
+        "About 15%",
+        "About 85%",
+        "About 99%"
+      ],
+      "answerIndex": 0,
+      "answerText": "About 55%",
+      "rationale": "Plasma is about 55% of blood; the formed elements, mostly red cells (the hematocrit, about 40 to 45%), make up the rest."
+    },
+    {
+      "section": "Blood pressure and blood",
+      "prompt": "Which formed elements stick at a wound and start the clotting of blood?",
+      "options": [
+        "Erythrocytes",
+        "Platelets",
+        "Neutrophils",
+        "Lymphocytes"
+      ],
+      "answerIndex": 1,
+      "answerText": "Platelets",
+      "rationale": "Platelets cling to the damaged vessel wall, form a plug and release factors that start the clotting cascade."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "3D Heart & Blood Vessels Lab Practical",
+      "url": "https://humanome.co/?quiz=heart-and-vessels"
+    },
+    {
+      "label": "Unlock Humanome Pro for Spring 2027",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-cardio"
+    },
+    {
+      "label": "Spring 2027 Study Packs",
+      "url": "https://humanome.co/study-packs?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-cardio"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Next-Gen NCLEX-RN Question Bank (NCLEXDeck)",
+      "url": "https://humanome.co/go/nclexdeck?surface=openweb_pack_cardio"
+    },
+    {
+      "label": "AnKing Medical & Cardiovascular Decks (AnkiHub)",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_cardio"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

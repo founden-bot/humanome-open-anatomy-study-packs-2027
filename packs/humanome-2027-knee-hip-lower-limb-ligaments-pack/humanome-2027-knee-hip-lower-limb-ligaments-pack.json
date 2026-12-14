@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-knee-hip-lower-limb-ligaments-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-1-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-knee-hip-lower-limb-ligaments-pack",
+  "title": "2027 Knee, Hip & Lower Limb Ligaments, Nerves & Gait Pack",
+  "subtitle": "ACL/PCL/MCL/LCL biomechanics, unhappy triad, Trendelenburg gait, sciatic nerve divisions, and femoral triangle.",
+  "exam_focus": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+  "subjects": [
+    "Knee Ligaments",
+    "Lower Limb Anatomy",
+    "Hip Joint",
+    "DPT Anatomy",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Structure / Nerve",
+    "Anatomical Attachments / Course",
+    "Primary Function",
+    "Clinical Sign & Practical Trap"
+  ],
+  "records": [
+    {
+      "term": "Anterior Cruciate Ligament (ACL)",
+      "col2": "Anterior intercondylar tibia -> Lateral femoral condyle",
+      "col3": "Prevents anterior translation of tibia on femur",
+      "col4": "Positive Lachman & anterior drawer tests; non-contact pivot tear with pop + rapid hemarthrosis."
+    },
+    {
+      "term": "Posterior Cruciate Ligament (PCL)",
+      "col2": "Posterior intercondylar tibia -> Medial femoral condyle",
+      "col3": "Prevents posterior translation of tibia on femur",
+      "col4": "Dashboard knee injury; positive posterior drawer & tibial sag sign."
+    },
+    {
+      "term": "Medial Collateral Ligament (MCL)",
+      "col2": "Medial femoral epicondyle -> Medial tibia",
+      "col3": "Resists valgus stress; firmly attached to medial meniscus",
+      "col4": "Lateral blow to knee injures MCL + medial meniscus + ACL (unhappy triad)."
+    },
+    {
+      "term": "Lateral Collateral Ligament (LCL)",
+      "col2": "Lateral femoral epicondyle -> Fibular head",
+      "col3": "Resists varus stress; NOT attached to lateral meniscus",
+      "col4": "Cord-like extracapsular ligament separated from lateral meniscus by popliteus tendon."
+    },
+    {
+      "term": "Superior Gluteal Nerve (L4-S1)",
+      "col2": "Exits greater sciatic foramen superior to piriformis",
+      "col3": "Innervates gluteus medius, gluteus minimus, TFL",
+      "col4": "Injury causes Trendelenburg gait: pelvis drops on CONTRALATERAL (swing) side."
+    },
+    {
+      "term": "Common Fibular (Peroneal) Nerve",
+      "col2": "Wraps laterally around neck of fibula",
+      "col3": "Splits into superficial (eversion) & deep (dorsiflexion) fibular",
+      "col4": "Most commonly injured lower limb nerve -> foot drop + steppage gait."
+    },
+    {
+      "term": "Femoral Triangle (NAVEL)",
+      "col2": "Inguinal ligament, sartorius, adductor longus",
+      "col3": "Lateral to medial: Nerve, Artery, Vein, Empty space, Lymphatics",
+      "col4": "Femoral nerve lies OUTSIDE the femoral sheath; femoral vein sits medial to artery."
+    },
+    {
+      "term": "Femoral Head Blood Supply",
+      "col2": "Medial circumflex femoral artery (retinacular branches)",
+      "col3": "Primary arterial supply to femoral head & neck in adults",
+      "col4": "Intracapsular femoral neck fracture disrupts MCFA -> avascular necrosis of femoral head."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "A soccer player takes a forceful blow to the lateral aspect of a planted knee. Which three structures are classically injured together?",
+      "options": [
+        "PCL, LCL, lateral meniscus",
+        "ACL, MCL, medial meniscus",
+        "ACL, LCL, popliteus",
+        "PCL, MCL, patellar tendon"
+      ],
+      "answerIndex": 1,
+      "answerText": "ACL, MCL, medial meniscus",
+      "rationale": "Valgus + rotational force tears the MCL, its attached medial meniscus, and the ACL (unhappy triad)."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "When a patient stands on their right leg, the left hip drops downward. Which nerve is injured?",
+      "options": [
+        "Left superior gluteal nerve",
+        "Right superior gluteal nerve",
+        "Right inferior gluteal nerve",
+        "Left femoral nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right superior gluteal nerve",
+      "rationale": "Right gluteus medius/minimus (right superior gluteal nerve) fails to hold the contralateral (left) pelvis level."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "A tight lower-leg cast compresses a nerve winding around the fibular neck, causing inability to dorsiflex or evert the foot. Which nerve is compressed?",
+      "options": [
+        "Tibial nerve",
+        "Common fibular nerve",
+        "Obturator nerve",
+        "Saphenous nerve"
+      ],
+      "answerIndex": 1,
+      "answerText": "Common fibular nerve",
+      "rationale": "The common fibular nerve wraps superficially around the fibular neck and supplies anterior (dorsiflexor) and lateral (evertor) compartments."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "In the femoral triangle, what is the correct order of major structures from LATERAL to MEDIAL?",
+      "options": [
+        "Vein, Artery, Nerve",
+        "Artery, Vein, Nerve",
+        "Nerve, Artery, Vein",
+        "Nerve, Vein, Artery"
+      ],
+      "answerIndex": 2,
+      "answerText": "Nerve, Artery, Vein",
+      "rationale": "NAVEL (lateral to medial): femoral Nerve, Artery, Vein, Empty space, Lymphatics."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which structure is the primary arterial supply to the adult femoral head, most endangered by intracapsular femoral neck fractures?",
+      "options": [
+        "Obturator artery",
+        "Medial circumflex femoral artery",
+        "Deep femoral vein",
+        "Superior gluteal artery"
+      ],
+      "answerIndex": 1,
+      "answerText": "Medial circumflex femoral artery",
+      "rationale": "Retinacular branches of the medial circumflex femoral artery supply the majority of the adult femoral head."
+    },
+    {
+      "section": "Spring 2027 A&P I, DPT/PA, USMLE Step 1",
+      "prompt": "Which test is the most sensitive physical maneuver for an acute ACL tear?",
+      "options": [
+        "Posterior drawer test",
+        "Lachman test",
+        "Varus stress test",
+        "Trendelenburg test"
+      ],
+      "answerIndex": 1,
+      "answerText": "Lachman test",
+      "rationale": "The Lachman test (20-30 deg knee flexion) is the most sensitive bedside test for anterior tibial translation (ACL tear)."
+    }
+  ]
+}

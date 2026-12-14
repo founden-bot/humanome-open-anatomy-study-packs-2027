@@ -1,0 +1,451 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-cranial-nerves-neuroanatomy-usmle-mcat",
+  "title": "2027 Cranial Nerves I-XII & Neuroanatomy High-Yield Pack",
+  "subtitle": "Complete CN I-XII foramina, modalities, brainstem nuclei, clinical lesion signs, and nervous system exam questions.",
+  "exam_focus": "USMLE Step 1, MCAT, College A&P I/II & Neuroanatomy",
+  "subjects": [
+    "Cranial Nerves",
+    "Neuroanatomy",
+    "USMLE Step 1",
+    "Brainstem Lesions",
+    "Skull Foramina"
+  ],
+  "columns": [
+    "Cranial Nerve",
+    "Skull Exit / Foramen",
+    "Modality",
+    "High-Yield Clinical Lesion"
+  ],
+  "records": [
+    {
+      "term": "CN I: Olfactory",
+      "col2": "Cribriform plate (Ethmoid)",
+      "col3": "Special Sensory (Smell)",
+      "col4": "Lesion: Anosmia (ipsilateral). Bypasses thalamus directly to olfactory cortex."
+    },
+    {
+      "term": "CN II: Optic",
+      "col2": "Optic canal (Sphenoid)",
+      "col3": "Special Sensory (Vision)",
+      "col4": "Lesion: Monocular blindness, loss of afferent pupillary light reflex."
+    },
+    {
+      "term": "CN III: Oculomotor",
+      "col2": "Superior orbital fissure",
+      "col3": "Motor + Parasympathetic",
+      "col4": "SR, IR, MR, IO, levator palpebrae, sphincter pupillae. Lesion: 'Down and out' eye, ptosis, mydriasis."
+    },
+    {
+      "term": "CN IV: Trochlear",
+      "col2": "Superior orbital fissure",
+      "col3": "Motor (Superior oblique)",
+      "col4": "Only CN exiting dorsal brainstem. Lesion: Vertical diplopia worse looking down and in (stairs)."
+    },
+    {
+      "term": "CN V: Trigeminal (V1/V2/V3)",
+      "col2": "SOF / Rotundum / Ovale",
+      "col3": "Both (Face sensation, Mastication)",
+      "col4": "Afferent corneal reflex (V1). V3 motor to muscles of mastication (jaw deviates toward lesion)."
+    },
+    {
+      "term": "CN VI: Abducens",
+      "col2": "Superior orbital fissure",
+      "col3": "Motor (Lateral rectus)",
+      "col4": "Longest intracranial course (ICP sensitive). Lesion: Medial strabismus, loss of abduction."
+    },
+    {
+      "term": "CN VII: Facial",
+      "col2": "Internal acoustic meatus -> Stylomastoid",
+      "col3": "Both + Parasympathetic",
+      "col4": "Facial expression, anterior 2/3 taste, efferent corneal reflex. Bell palsy paralyzes upper + lower face."
+    },
+    {
+      "term": "CN VIII: Vestibulocochlear",
+      "col2": "Internal acoustic meatus",
+      "col3": "Special Sensory (Hearing, Balance)",
+      "col4": "Lesion: Sensorineural hearing loss, tinnitus, vertigo, nystagmus (vestibular schwannoma)."
+    },
+    {
+      "term": "CN IX: Glossopharyngeal",
+      "col2": "Jugular foramen",
+      "col3": "Both + Parasympathetic",
+      "col4": "Posterior 1/3 taste, afferent gag reflex, carotid body/sinus baroreceptors, parotid gland."
+    },
+    {
+      "term": "CN X: Vagus",
+      "col2": "Jugular foramen",
+      "col3": "Both + Parasympathetic",
+      "col4": "Efferent gag reflex, palate/pharynx/larynx motor, thoracic/abdominal parasympathetics. Uvula deviates away."
+    },
+    {
+      "term": "CN XI: Accessory",
+      "col2": "Foramen magnum -> Jugular foramen",
+      "col3": "Motor (SCM, Trapezius)",
+      "col4": "Lesion: Weak shoulder shrug (ipsilateral trapezius) and weak head turn to opposite side (SCM)."
+    },
+    {
+      "term": "CN XII: Hypoglossal",
+      "col2": "Hypoglossal canal",
+      "col3": "Motor (Tongue)",
+      "col4": "All intrinsic and extrinsic tongue muscles except palatoglossus. Tongue deviates TOWARD lesion."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which parts of a neuron receive signals from other neurons?",
+      "options": [
+        "Axon terminals",
+        "Dendrites",
+        "Myelin sheath",
+        "Nodes of Ranvier"
+      ],
+      "answerIndex": 1,
+      "answerText": "Dendrites",
+      "rationale": "The dendrites and the cell body receive input; the axon carries the impulse away to its terminals."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "The gaps in the myelin sheath, where the impulse jumps from one to the next, are the:",
+      "options": [
+        "Synaptic clefts",
+        "Axon hillocks",
+        "Schwann cells",
+        "Nodes of Ranvier"
+      ],
+      "answerIndex": 3,
+      "answerText": "Nodes of Ranvier",
+      "rationale": "In saltatory conduction the action potential jumps from node to node of Ranvier, which makes myelinated axons much faster."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which cells myelinate axons in the peripheral nervous system?",
+      "options": [
+        "Oligodendrocytes",
+        "Schwann cells",
+        "Astrocytes",
+        "Microglia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Schwann cells",
+      "rationale": "Schwann cells wrap peripheral axons, one segment each; oligodendrocytes myelinate axons in the brain and spinal cord."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Repolarization after an action potential is caused mainly by:",
+      "options": [
+        "Sodium entering the cell",
+        "Calcium entering the cell",
+        "Potassium leaving the cell",
+        "Chloride leaving the cell"
+      ],
+      "answerIndex": 2,
+      "answerText": "Potassium leaving the cell",
+      "rationale": "As the sodium channels close, voltage-gated potassium channels open and potassium leaves, making the inside negative again."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "Which pump keeps sodium high outside and potassium high inside a resting neuron?",
+      "options": [
+        "The calcium pump",
+        "The proton pump",
+        "The chloride shift",
+        "The sodium-potassium pump"
+      ],
+      "answerIndex": 3,
+      "answerText": "The sodium-potassium pump",
+      "rationale": "The sodium-potassium pump uses ATP to move 3 sodium ions out and 2 potassium ions in, keeping the gradients that every impulse depends on."
+    },
+    {
+      "section": "Neurons and nerve impulses",
+      "prompt": "A neuron that carries signals from sensory receptors toward the central nervous system is:",
+      "options": [
+        "Efferent (motor)",
+        "An interneuron",
+        "Afferent (sensory)",
+        "Preganglionic"
+      ],
+      "answerIndex": 2,
+      "answerText": "Afferent (sensory)",
+      "rationale": "Afferent neurons carry input toward the brain and spinal cord; efferent neurons carry commands out to muscles and glands; interneurons connect them."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Which band of nerve fibers connects the right and left cerebral hemispheres?",
+      "options": [
+        "Fornix",
+        "Pons",
+        "Corpus callosum",
+        "Internal capsule"
+      ],
+      "answerIndex": 2,
+      "answerText": "Corpus callosum",
+      "rationale": "The corpus callosum, the largest commissure of the brain, carries signals between the two hemispheres."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Which lobe holds the primary somatosensory cortex, which receives touch and pain?",
+      "options": [
+        "Frontal lobe",
+        "Temporal lobe",
+        "Occipital lobe",
+        "Parietal lobe"
+      ],
+      "answerIndex": 3,
+      "answerText": "Parietal lobe",
+      "rationale": "The postcentral gyrus of the parietal lobe receives touch, pain and position; the precentral gyrus just in front of it, in the frontal lobe, is the motor cortex."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Sound is processed mainly in which lobe?",
+      "options": [
+        "Temporal lobe",
+        "Occipital lobe",
+        "Parietal lobe",
+        "Frontal lobe"
+      ],
+      "answerIndex": 0,
+      "answerText": "Temporal lobe",
+      "rationale": "The primary auditory cortex lies in the temporal lobe, on the superior temporal gyrus."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Which structure relays almost all sensory signals, except smell, to the cerebral cortex?",
+      "options": [
+        "Hypothalamus",
+        "Cerebellum",
+        "Thalamus",
+        "Pituitary gland"
+      ],
+      "answerIndex": 2,
+      "answerText": "Thalamus",
+      "rationale": "The thalamus is the relay station for sensory signals on their way to the cortex; smell is the one sense that reaches the cortex without passing through it."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Which part of the brainstem lies between the midbrain and the medulla oblongata?",
+      "options": [
+        "Thalamus",
+        "Cerebellum",
+        "Corpus callosum",
+        "Pons"
+      ],
+      "answerIndex": 3,
+      "answerText": "Pons",
+      "rationale": "The pons connects the midbrain above with the medulla below; its respiratory centers work with the medulla's to shape the breathing pattern."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Where in and around the brain is cerebrospinal fluid found?",
+      "options": [
+        "In the ventricles and the subarachnoid space",
+        "Only in the epidural space",
+        "Inside the cerebral arteries",
+        "In the synaptic clefts"
+      ],
+      "answerIndex": 0,
+      "answerText": "In the ventricles and the subarachnoid space",
+      "rationale": "CSF fills the four ventricles and flows through the subarachnoid space around the brain and spinal cord, cushioning them."
+    },
+    {
+      "section": "The brain",
+      "prompt": "Which area of the frontal lobe, usually on the left, is needed to produce speech?",
+      "options": [
+        "Wernicke's area",
+        "The primary visual cortex",
+        "Broca's area",
+        "The insula"
+      ],
+      "answerIndex": 2,
+      "answerText": "Broca's area",
+      "rationale": "Broca's area in the left inferior frontal gyrus plans the movements of speech; Wernicke's area, in the temporal lobe, is needed to understand language."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "In an adult, the spinal cord ends at about the level of:",
+      "options": [
+        "The sacrum",
+        "The seventh cervical vertebra",
+        "The first or second lumbar vertebra",
+        "The coccyx"
+      ],
+      "answerIndex": 2,
+      "answerText": "The first or second lumbar vertebra",
+      "rationale": "The cord ends at the conus medullaris around L1 to L2; below it the nerve roots run on as the cauda equina, which is why a lumbar puncture is done lower down."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "In the spinal cord, the gray matter is:",
+      "options": [
+        "In the center, shaped like a butterfly",
+        "On the outside, around the white matter",
+        "Only in the cervical region",
+        "Only in the sacral region"
+      ],
+      "answerIndex": 0,
+      "answerText": "In the center, shaped like a butterfly",
+      "rationale": "The cord's gray matter is a central butterfly of cell bodies; the white matter around it is tracts of myelinated axons running up and down."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "Which nerve supplies the diaphragm?",
+      "options": [
+        "Vagus nerve",
+        "Intercostal nerves",
+        "Accessory nerve",
+        "Phrenic nerve"
+      ],
+      "answerIndex": 3,
+      "answerText": "Phrenic nerve",
+      "rationale": "The phrenic nerve, from spinal segments C3 to C5, supplies the diaphragm: hence the saying that C3, 4 and 5 keep the diaphragm alive."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "Which nerve of the lumbar plexus supplies the quadriceps on the front of the thigh?",
+      "options": [
+        "Sciatic nerve",
+        "Obturator nerve",
+        "Tibial nerve",
+        "Femoral nerve"
+      ],
+      "answerIndex": 3,
+      "answerText": "Femoral nerve",
+      "rationale": "The femoral nerve (L2 to L4) supplies the quadriceps and the skin of the front of the thigh; the obturator nerve supplies the adductors and the sciatic nerve the back of the thigh."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "Which nerve, when knocked behind the elbow, makes the little finger tingle?",
+      "options": [
+        "Ulnar nerve",
+        "Median nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answerIndex": 0,
+      "answerText": "Ulnar nerve",
+      "rationale": "The ulnar nerve passes behind the medial epicondyle, the funny bone, where a knock sends tingling along the little finger and half of the ring finger."
+    },
+    {
+      "section": "The spinal cord and the nerves",
+      "prompt": "A reflex with no interneuron, such as the knee jerk, is:",
+      "options": [
+        "Polysynaptic",
+        "Autonomic",
+        "Monosynaptic",
+        "Crossed extensor"
+      ],
+      "answerIndex": 2,
+      "answerText": "Monosynaptic",
+      "rationale": "In the patellar reflex the sensory neuron from the muscle spindle synapses directly on the motor neuron in the spinal cord: one synapse."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which division of the autonomic nervous system slows the heart and stimulates digestion?",
+      "options": [
+        "Parasympathetic",
+        "Sympathetic",
+        "Somatic",
+        "Central"
+      ],
+      "answerIndex": 0,
+      "answerText": "Parasympathetic",
+      "rationale": "The parasympathetic division, the rest-and-digest system, slows the heart and promotes digestion, largely through the vagus nerve."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which cranial nerve carries most of the parasympathetic supply to the heart, the lungs and the gut?",
+      "options": [
+        "Vagus (X)",
+        "Facial (VII)",
+        "Glossopharyngeal (IX)",
+        "Hypoglossal (XII)"
+      ],
+      "answerIndex": 0,
+      "answerText": "Vagus (X)",
+      "rationale": "The vagus nerve runs from the brainstem down to the heart, the lungs and most of the digestive tract, carrying about three quarters of the body's parasympathetic fibers."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which cranial nerve moves the tongue?",
+      "options": [
+        "Trigeminal (V)",
+        "Facial (VII)",
+        "Hypoglossal (XII)",
+        "Accessory (XI)"
+      ],
+      "answerIndex": 2,
+      "answerText": "Hypoglossal (XII)",
+      "rationale": "The hypoglossal nerve supplies the muscles of the tongue; the trigeminal nerve carries sensation from the face and moves the jaw."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which photoreceptors give color vision and sharp detail in bright light?",
+      "options": [
+        "Rods",
+        "Cones",
+        "Ganglion cells",
+        "Bipolar cells"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cones",
+      "rationale": "Cones work in bright light and give color and sharp detail, packed into the fovea; rods are more sensitive and serve vision in dim light."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which ossicle is attached to the eardrum?",
+      "options": [
+        "Malleus",
+        "Incus",
+        "Stapes",
+        "Cochlea"
+      ],
+      "answerIndex": 0,
+      "answerText": "Malleus",
+      "rationale": "The malleus is attached to the tympanic membrane and passes its vibrations to the incus and then the stapes, which pushes on the oval window."
+    },
+    {
+      "section": "The autonomic nervous system and the senses",
+      "prompt": "Which spot of the retina gives the sharpest vision?",
+      "options": [
+        "Fovea centralis",
+        "Optic disc",
+        "Ciliary body",
+        "Ora serrata"
+      ],
+      "answerIndex": 0,
+      "answerText": "Fovea centralis",
+      "rationale": "The fovea centralis, in the middle of the macula, is packed with cones and gives the sharpest vision; the optic disc has no receptors and is the blind spot."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Interactive 3D Brain & Cranial Nerves Practical",
+      "url": "https://humanome.co/?quiz=nervous-system-lab-practical"
+    },
+    {
+      "label": "Unlock Humanome Pro (Neuroanatomy & All 3D Quizzes)",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-cranial-nerves"
+    },
+    {
+      "label": "Spring 2027 Study Packs Hub",
+      "url": "https://humanome.co/study-packs?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-cranial-nerves"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "AnKing Medical & Neuroanatomy Flashcards (AnkiHub)",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_neuro"
+    },
+    {
+      "label": "Netter Atlas of Human Anatomy (Bookshop.org)",
+      "url": "https://humanome.co/go/bookshop-netter?surface=openweb_pack_neuro"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

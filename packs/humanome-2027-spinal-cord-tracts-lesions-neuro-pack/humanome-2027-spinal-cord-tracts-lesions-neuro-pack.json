@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-spinal-cord-tracts-lesions-neuro-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-spinal-cord-tracts-lesions-neuro-pack",
+  "title": "2027 Spinal Cord Tracts, Dermatomes & Lesion Syndromes Pack",
+  "subtitle": "DCML, spinothalamic, and corticospinal decussation maps, Brown-Sequard hemisection, and key dermatome landmarks.",
+  "exam_focus": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+  "subjects": [
+    "Spinal Cord Tracts",
+    "Neuroanatomy",
+    "USMLE Step 1",
+    "Dermatomes",
+    "Spring 2027 A&P"
+  ],
+  "columns": [
+    "Tract / Syndrome",
+    "Function Carried",
+    "Point of Decussation",
+    "Clinical Deficit Below Lesion"
+  ],
+  "records": [
+    {
+      "term": "Dorsal Column-Medial Lemniscus (DCML)",
+      "col2": "Fine touch, vibration, conscious proprioception",
+      "col3": "Caudal medulla (internal arcuate fibers)",
+      "col4": "Ipsilateral loss below cord lesion; contralateral loss above medulla."
+    },
+    {
+      "term": "Lateral Spinothalamic Tract (STT)",
+      "col2": "Pain and temperature sensation",
+      "col3": "Spinal cord (anterior white commissure, 1-2 levels up)",
+      "col4": "Contralateral pain/temp loss starting 1-2 levels below cord lesion."
+    },
+    {
+      "term": "Lateral Corticospinal Tract (LCST)",
+      "col2": "Voluntary motor control of limbs",
+      "col3": "Pyramidal decussation in caudal medulla",
+      "col4": "Ipsilateral UMN weakness (hyperreflexia, Babinski+) below cord lesion."
+    },
+    {
+      "term": "Brown-Sequard (Hemisection)",
+      "col2": "Loss of DCML + LCST + STT on one half of cord",
+      "col3": "Mixed ipsilateral & contralateral",
+      "col4": "Ipsilateral UMN paralysis & vibration loss + contralateral pain/temp loss."
+    },
+    {
+      "term": "Syringomyelia (Central Cord)",
+      "col2": "Expanding central canal cyst (often C8-T1)",
+      "col3": "Anterior white commissure fibers crossing",
+      "col4": "Bilateral cape-like loss of pain & temperature in upper limbs; preserves DCML."
+    },
+    {
+      "term": "Anterior Spinal Artery Occlusion",
+      "col2": "Infarcts anterior 2/3 of spinal cord",
+      "col3": "Spares dorsal columns (posterior spinal arteries)",
+      "col4": "Bilateral UMN/LMN paralysis + pain/temp loss; vibration & proprioception SPARED."
+    },
+    {
+      "term": "Subacute Combined Degeneration",
+      "col2": "Vitamin B12 deficiency demyelination",
+      "col3": "Dorsal columns + lateral corticospinal tracts",
+      "col4": "Symmetric loss of vibration/proprioception, ataxia, and spastic weakness."
+    },
+    {
+      "term": "Key Clinical Dermatomes",
+      "col2": "T4 = Nipple, T10 = Umbilicus, L1 = Inguinal",
+      "col3": "C6 = Thumb, C7 = Middle finger, S1 = Lateral foot",
+      "col4": "Conus medullaris ends at L1-L2; safe lumbar puncture at L3-L4 or L4-L5."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "A patient has right-sided hemisection of the spinal cord at T10. Which pattern of deficits appears below T10?",
+      "options": [
+        "Right pain/temp loss, left paralysis",
+        "Right paralysis & vibration loss, left pain/temp loss",
+        "Bilateral pain/temp loss only",
+        "Left paralysis & vibration loss, right pain/temp loss"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right paralysis & vibration loss, left pain/temp loss",
+      "rationale": "Brown-Sequard causes ipsilateral LCST (motor) + DCML (vibration) loss and contralateral spinothalamic (pain/temp) loss."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "A patient develops bilateral loss of pain and temperature across both shoulders and hands ('cape-like' distribution) with intact vibration sense. Which structure is compressed?",
+      "options": [
+        "Dorsal columns",
+        "Anterior white commissure",
+        "Pyramidal decussation",
+        "Lateral corticospinal tract"
+      ],
+      "answerIndex": 1,
+      "answerText": "Anterior white commissure",
+      "rationale": "Syringomyelia compresses decussating spinothalamic fibers in the anterior white commissure."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "Which sensation is SPARED in an anterior spinal artery infarction?",
+      "options": [
+        "Pain",
+        "Temperature",
+        "Voluntary motor",
+        "Vibration and proprioception"
+      ],
+      "answerIndex": 3,
+      "answerText": "Vibration and proprioception",
+      "rationale": "The dorsal columns are supplied by paired posterior spinal arteries, preserving vibration and proprioception."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "Where do second-order neurons of the dorsal column-medial lemniscus (DCML) pathway decussate?",
+      "options": [
+        "Anterior white commissure of spinal cord",
+        "Caudal medulla via internal arcuate fibers",
+        "Midbrain cerebral peduncles",
+        "Ventral posterolateral (VPL) thalamus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Caudal medulla via internal arcuate fibers",
+      "rationale": "First-order DCML axons synapse in nucleus gracilis/cuneatus in the medulla; second-order internal arcuate fibers cross there."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "Which dermatome landmark corresponds to the umbilicus?",
+      "options": [
+        "T4",
+        "T6",
+        "T10",
+        "L1"
+      ],
+      "answerIndex": 2,
+      "answerText": "T10",
+      "rationale": "T4 = nipples, T10 = umbilicus, L1 = inguinal ligament."
+    },
+    {
+      "section": "USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B",
+      "prompt": "Which reflex and muscle tone findings distinguish an upper motor neuron (UMN) lesion from a lower motor neuron (LMN) lesion?",
+      "options": [
+        "Flaccid paralysis and fasciculations",
+        "Spasticity, hyperreflexia, and Babinski sign",
+        "Hyporeflexia and severe early atrophy",
+        "Isolated loss of pain sensation"
+      ],
+      "answerIndex": 1,
+      "answerText": "Spasticity, hyperreflexia, and Babinski sign",
+      "rationale": "UMN lesions remove descending inhibition, producing spasticity, hyperreflexia, clonus, and upgoing plantar (Babinski) response."
+    }
+  ]
+}

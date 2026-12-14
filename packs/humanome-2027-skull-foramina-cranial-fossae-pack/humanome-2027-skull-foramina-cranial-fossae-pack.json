@@ -1,0 +1,169 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-skull-foramina-cranial-fossae-pack",
+  "quiz_url": "https://humanome.co/?quiz=skull-bones",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-skull-foramina-cranial-fossae-pack",
+  "title": "2027 Skull Foramina, Sutures & Cranial Fossae Practical Pack",
+  "subtitle": "Every cranial base foramen, traversing cranial nerve and vessel, suture landmark, and osteology bell-ringer trap.",
+  "exam_focus": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+  "subjects": [
+    "Skull Anatomy",
+    "Cranial Foramina",
+    "Osteology",
+    "Spring 2027 A&P I",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Foramen / Landmark",
+    "Cranial Bone / Fossa",
+    "Traversing Structures",
+    "Clinical & Practical Pearl"
+  ],
+  "records": [
+    {
+      "term": "Cribriform Plate",
+      "col2": "Ethmoid (Anterior Fossa)",
+      "col3": "CN I (olfactory nerve filaments)",
+      "col4": "Fracture causes anosmia and CSF rhinorrhea (clear fluid beta-2 transferrin positive)."
+    },
+    {
+      "term": "Optic Canal",
+      "col2": "Sphenoid (Middle Fossa)",
+      "col3": "CN II (optic nerve), ophthalmic artery",
+      "col4": "Compression causes monocular vision loss and afferent pupillary defect."
+    },
+    {
+      "term": "Superior Orbital Fissure",
+      "col2": "Sphenoid (Middle Fossa)",
+      "col3": "CN III, IV, V1, VI; superior ophthalmic vein",
+      "col4": "Cavernous sinus syndrome affects all of these plus CN V2."
+    },
+    {
+      "term": "Foramen Rotundum",
+      "col2": "Sphenoid (Middle Fossa)",
+      "col3": "CN V2 (maxillary nerve)",
+      "col4": "Mnemonic standing room only: Superior orbital (V1), Rotundum (V2), Ovale (V3)."
+    },
+    {
+      "term": "Foramen Ovale",
+      "col2": "Sphenoid (Middle Fossa)",
+      "col3": "CN V3 (mandibular nerve), lesser petrosal nerve",
+      "col4": "CN V3 carries motor to muscles of mastication and sensory to anterior 2/3 tongue."
+    },
+    {
+      "term": "Foramen Spinosum",
+      "col2": "Sphenoid (Middle Fossa)",
+      "col3": "Middle meningeal artery (branch of maxillary artery)",
+      "col4": "Pterion trauma tears the middle meningeal artery -> lens-shaped epidural hematoma."
+    },
+    {
+      "term": "Internal Acoustic Meatus",
+      "col2": "Temporal (Posterior Fossa)",
+      "col3": "CN VII, CN VIII, labyrinthine artery",
+      "col4": "Vestibular schwannoma causes sensorineural hearing loss, tinnitus, and facial weakness."
+    },
+    {
+      "term": "Jugular Foramen",
+      "col2": "Temporal/Occipital (Posterior)",
+      "col3": "CN IX, X, XI; internal jugular vein",
+      "col4": "Jugular foramen syndrome causes hoarseness, dysphagia, loss of gag reflex, and trapezius weakness."
+    },
+    {
+      "term": "Hypoglossal Canal",
+      "col2": "Occipital (Posterior Fossa)",
+      "col3": "CN XII (hypoglossal nerve)",
+      "col4": "Unilateral lesion makes the protruded tongue deviate toward the injured side."
+    },
+    {
+      "term": "Foramen Magnum",
+      "col2": "Occipital (Posterior Fossa)",
+      "col3": "Medulla/spinal cord, vertebral arteries, spinal CN XI",
+      "col4": "Cerebellar tonsillar herniation compresses medullary respiratory centers here."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "Blunt trauma to the lateral skull at the pterion ruptures a vessel entering through which foramen?",
+      "options": [
+        "Foramen ovale",
+        "Foramen spinosum",
+        "Foramen lacerum",
+        "Jugular foramen"
+      ],
+      "answerIndex": 1,
+      "answerText": "Foramen spinosum",
+      "rationale": "The middle meningeal artery enters the cranial cavity via the foramen spinosum and courses beneath the pterion."
+    },
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "Which three cranial nerves exit together through the jugular foramen alongside the internal jugular vein?",
+      "options": [
+        "CN III, IV, VI",
+        "CN V, VII, VIII",
+        "CN IX, X, XI",
+        "CN X, XI, XII"
+      ],
+      "answerIndex": 2,
+      "answerText": "CN IX, X, XI",
+      "rationale": "Glossopharyngeal (IX), vagus (X), and accessory (XI) nerves traverse the jugular foramen."
+    },
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "A patient has clear nasal fluid leak and loss of smell after a frontal impact. Which bone structure is fractured?",
+      "options": [
+        "Optic canal of sphenoid",
+        "Cribriform plate of ethmoid",
+        "Foramen rotundum",
+        "Petrous temporal bone"
+      ],
+      "answerIndex": 1,
+      "answerText": "Cribriform plate of ethmoid",
+      "rationale": "Olfactory filaments pierce the cribriform plate of the ethmoid bone; fracture causes anosmia and CSF rhinorrhea."
+    },
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "Which division of the trigeminal nerve exits the skull via the foramen ovale?",
+      "options": [
+        "Ophthalmic (V1)",
+        "Maxillary (V2)",
+        "Mandibular (V3)",
+        "Facial (VII)"
+      ],
+      "answerIndex": 2,
+      "answerText": "Mandibular (V3)",
+      "rationale": "CN V3 (mandibular) passes through foramen ovale; V2 passes through foramen rotundum; V1 via superior orbital fissure."
+    },
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "An acoustic neuroma expanding inside the internal acoustic meatus compresses CN VIII and which adjacent cranial nerve?",
+      "options": [
+        "CN V",
+        "CN VI",
+        "CN VII",
+        "CN IX"
+      ],
+      "answerIndex": 2,
+      "answerText": "CN VII",
+      "rationale": "CN VII (facial) and CN VIII (vestibulocochlear) travel together through the internal acoustic meatus."
+    },
+    {
+      "section": "Spring 2027 A&P I, USMLE Step 1, Dental INBDE",
+      "prompt": "Which skull suture joins the frontal bone to the two parietal bones?",
+      "options": [
+        "Sagittal suture",
+        "Coronal suture",
+        "Lambdoid suture",
+        "Squamous suture"
+      ],
+      "answerIndex": 1,
+      "answerText": "Coronal suture",
+      "rationale": "The coronal suture separates the frontal bone anteriorly from the paired parietal bones posteriorly."
+    }
+  ]
+}

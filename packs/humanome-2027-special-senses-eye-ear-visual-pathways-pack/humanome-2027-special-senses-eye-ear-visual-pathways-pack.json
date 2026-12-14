@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-special-senses-eye-ear-visual-pathways-pack",
+  "quiz_url": "https://humanome.co/?quiz=nervous-system-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-special-senses-eye-ear-visual-pathways-pack",
+  "title": "2027 Eye, Ear, Visual Field Defects & Auditory Pathways Pack",
+  "subtitle": "Extraocular muscles (LR6 SO4), visual pathway lesions, pupillary light reflex, and cochlear/vestibular mechanics.",
+  "exam_focus": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+  "subjects": [
+    "Eye Anatomy",
+    "Visual Pathways",
+    "Ear & Hearing",
+    "MCAT B/B",
+    "USMLE Step 1"
+  ],
+  "columns": [
+    "Structure / Lesion Site",
+    "Anatomical Mechanism",
+    "Clinical Deficit",
+    "High-Yield Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Extraocular Muscles ('LR6 SO4 R3')",
+      "col2": "Lateral rectus (CN VI), Superior oblique (CN IV), rest (CN III)",
+      "col3": "SO depresses & intorts eye (worse walking downstairs)",
+      "col4": "CN VI palsy -> medial strabismus (inability to abduct); CN IV palsy -> head tilt away from lesion."
+    },
+    {
+      "term": "Optic Nerve Lesion (CN II)",
+      "col2": "Anterior to optic chiasm",
+      "col3": "Monocular blindness in ipsilateral eye",
+      "col4": "Afferent pupillary defect (Marcus Gunn pupil) on swinging flashlight test."
+    },
+    {
+      "term": "Optic Chiasm Lesion",
+      "col2": "Pituitary adenoma or craniopharyngioma",
+      "col3": "Bitemporal hemianopia ('tunnel vision')",
+      "col4": "Compresses crossing nasal retinal fibers carrying temporal visual fields."
+    },
+    {
+      "term": "Optic Tract Lesion",
+      "col2": "Posterior to chiasm, anterior to LGN",
+      "col3": "Contralateral homonymous hemianopia",
+      "col4": "Affects temporal ipsilateral + nasal contralateral retinal fibers."
+    },
+    {
+      "term": "Meyer Loop (Temporal Lobe)",
+      "col2": "Inferior optic radiation carrying superior visual field",
+      "col3": "Contralateral superior quadrantanopia ('pie in the sky')",
+      "col4": "Affected in temporal lobe strokes or anterior temporal lobectomy."
+    },
+    {
+      "term": "Dorsal Optic Radiation (Parietal)",
+      "col2": "Superior optic radiation carrying inferior visual field",
+      "col3": "Contralateral inferior quadrantanopia ('pie on the floor')",
+      "col4": "Affected in parietal lobe MCA lesions."
+    },
+    {
+      "term": "Auditory Ossicles & Cochlea",
+      "col2": "Malleus -> Incus -> Stapes -> Oval window",
+      "col3": "Basilar membrane: base = high freq, apex = low freq",
+      "col4": "Organ of Corti hair cells bathed in K+-rich endolymph (scala media)."
+    },
+    {
+      "term": "Weber & Rinne Tuning Fork Tests",
+      "col2": "Conductive vs Sensorineural hearing loss",
+      "col3": "Conductive: Weber to BAD ear, BC > AC on Rinne",
+      "col4": "Sensorineural: Weber to GOOD ear, AC > BC (normal Rinne, both reduced)."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "A patient with a pituitary macroadenoma loses peripheral vision on both outer sides (bitemporal hemianopia). Which structure is compressed?",
+      "options": [
+        "Right optic nerve",
+        "Optic chiasm",
+        "Left optic tract",
+        "Meyer loop"
+      ],
+      "answerIndex": 1,
+      "answerText": "Optic chiasm",
+      "rationale": "Crossing nasal retinal fibers (which view the temporal visual fields) decussate at the optic chiasm directly above the pituitary."
+    },
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "Which extraocular muscle is innervated by the trochlear nerve (CN IV), causing vertical diplopia when looking down to walk downstairs?",
+      "options": [
+        "Inferior oblique",
+        "Superior oblique",
+        "Lateral rectus",
+        "Superior rectus"
+      ],
+      "answerIndex": 1,
+      "answerText": "Superior oblique",
+      "rationale": "LR6 SO4 R3: Superior oblique (CN IV) depresses an adducted eye."
+    },
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "A left temporal lobe stroke damages Meyer loop. What visual field defect results?",
+      "options": [
+        "Left monocular blindness",
+        "Right superior quadrantanopia ('pie in the sky')",
+        "Right inferior quadrantanopia",
+        "Bitemporal hemianopia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Right superior quadrantanopia ('pie in the sky')",
+      "rationale": "Meyer loop carries inferior retinal fibers representing the contralateral superior visual quadrant."
+    },
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "Which region of the cochlear basilar membrane resonates best with HIGH-frequency sounds?",
+      "options": [
+        "Narrow, stiff base near the oval window",
+        "Wide, flexible apex near the helicotrema",
+        "Tympanic membrane",
+        "Semicircular canals"
+      ],
+      "answerIndex": 0,
+      "answerText": "Narrow, stiff base near the oval window",
+      "rationale": "The basilar membrane is stiff and narrow at the base (high frequencies) and wide/floppy at the apex (low frequencies)."
+    },
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "In right-sided conductive hearing loss (e.g., cerumen impaction), how do Weber and Rinne tests respond?",
+      "options": [
+        "Weber lateralizes left; AC > BC right",
+        "Weber lateralizes right; BC > AC right",
+        "Weber midline; AC > BC bilateral",
+        "Weber lateralizes left; BC > AC left"
+      ],
+      "answerIndex": 1,
+      "answerText": "Weber lateralizes right; BC > AC right",
+      "rationale": "In conductive loss, Weber lateralizes to the affected ear and bone conduction exceeds air conduction (abnormal Rinne)."
+    },
+    {
+      "section": "Spring 2027 A&P I, MCAT B/B, USMLE Step 1",
+      "prompt": "What are the afferent and efferent cranial nerves of the pupillary light reflex?",
+      "options": [
+        "Afferent CN III, Efferent CN II",
+        "Afferent CN II, Efferent CN III",
+        "Afferent CN V1, Efferent CN VII",
+        "Afferent CN II, Efferent CN IV"
+      ],
+      "answerIndex": 1,
+      "answerText": "Afferent CN II, Efferent CN III",
+      "rationale": "CN II senses light -> pretectal nucleus -> bilateral Edinger-Westphal nuclei -> CN III constricts both pupils."
+    }
+  ]
+}

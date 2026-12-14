@@ -1,2 +1,100 @@
-# humanome-open-anatomy-study-packs-2027
-Open-licensed (CC BY-SA 4.0) Spring 2027 Human Anatomy, Physiology, MCAT, NCLEX-RN, TEAS 7, HESI A2 &amp; USMLE Step 1 study packs (CSV, JSON, Markdown) with interactive 3D lab practicals at humanome.co
+# Humanome Open Anatomy & Physiology Study Packs (Spring 2027 Edition)
+
+Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashcard decks, CSV tables, JSON schemas, and Markdown review sheets covering **57 high-yield topics** for College Anatomy & Physiology I & II, Pre-Nursing (TEAS 7, HESI A2), Next-Gen NCLEX-RN, MCAT Biology/Organ Systems, PA/DPT Orthopedic Practicals, and USMLE Step 1.
+
+Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
+
+## High-Yield Interactive 3D Practice Routes (Free to Start)
+
+- [Interactive 3D Human Body Explorer](https://humanome.co/) (2,585+ labeled anatomical structures)
+- [3D Muscles Lab Practical Quiz](https://humanome.co/quiz/muscles-lab-practical)
+- [Major Bones 3D Identification Quiz](https://humanome.co/quiz/major-bones)
+- [Major Muscles 3D Identification Quiz](https://humanome.co/quiz/major-muscles)
+- [Bones Lab Practical Quiz](https://humanome.co/quiz/bones-lab-practical)
+- [Skull & Cranial Bones 3D Quiz](https://humanome.co/quiz/skull)
+- [Heart Lab Practical 3D Quiz](https://humanome.co/quiz/heart-lab-practical)
+- [Timed 3D Anatomy Practical Exam](https://humanome.co/quiz/practical-exam)
+- [Virtual 3D Anatomy Lab](https://humanome.co/virtual-anatomy-lab)
+- [Interactive & Printable Anatomy Worksheets](https://humanome.co/worksheets)
+- [Online Skeleton Labeling Worksheet](https://humanome.co/worksheets/skeleton/online)
+- [A&P 1 Final Exam Study Guide](https://humanome.co/anatomy-physiology-1-final-exam-study-guide)
+- [A&P 2 Final Exam Study Guide](https://humanome.co/anatomy-physiology-2-final-exam-study-guide)
+- [Pre-Nursing, TEAS 7, HESI A2 & NCLEX Anatomy Hub](https://humanome.co/pre-nursing)
+- [Free Anatomy Anki Decks](https://humanome.co/anatomy-anki-deck)
+- [All 57 Free 2027 Open Study Packs](https://humanome.co/study-packs)
+
+## Full Catalog of 57 Open Study Packs (CSV + JSON + Anki TSV)
+
+| Study Pack | Exam / Course Focus | Records | Interactive Route | Files |
+| --- | --- | ---: | --- | --- |
+| **2027 Abdominal Aorta Branches, Foregut/Midgut/Hindgut & Portal-Caval Pack** | USMLE Step 1, Spring 2027 A&P II, MCAT B/B | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-abdominal-aorta-portal-caval-pack) | [Folder](packs/humanome-2027-abdominal-aorta-portal-caval-pack/) |
+| **2027 Acid-Base Disorders, Winter Formula & Electrolyte Emergencies Pack** | Next-Gen NCLEX-RN, USMLE Step 1, Spring 2027 A&P II | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-acid-base-abg-electrolyte-compensation-pack) | [Folder](packs/humanome-2027-acid-base-abg-electrolyte-compensation-pack/) |
+| **2027 Autonomic Nervous System Receptors & Pharmacology Pack** | MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-autonomic-nervous-system-pharmacology-pack) | [Folder](packs/humanome-2027-autonomic-nervous-system-pharmacology-pack/) |
+| **2027 Osteology, Joint Classifications, Bone Remodeling & Fracture Healing Pack** | Spring 2027 A&P I, Pre-Nursing TEAS 7, MCAT B/B, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-bone-joint-histology-fracture-healing-pack) | [Folder](packs/humanome-2027-bone-joint-histology-fracture-healing-pack/) |
+| **2027 Brachial Plexus Roots-to-Branches & Nerve Injuries Pack** | USMLE Step 1, DPT/PA Anatomy, Spring 2027 A&P I | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-brachial-plexus-nerve-injuries-pack) | [Folder](packs/humanome-2027-brachial-plexus-nerve-injuries-pack/) |
+| **2027 Cardiac Action Potentials, Pacemaker Currents & Antiarrhythmics Pack** | Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN, MCAT | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-cardiac-action-potential-antiarrhythmics-pack) | [Folder](packs/humanome-2027-cardiac-action-potential-antiarrhythmics-pack/) |
+| **2027 Cardiovascular Anatomy, ECG & Hemodynamics Study Pack** | A&P II, NCLEX-RN, MCAT & USMLE Step 1 | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-cardiovascular-anatomy-ecg-hemodynamics) | [Folder](packs/humanome-2027-cardiovascular-anatomy-ecg-hemodynamics/) |
+| **2027 Circle of Willis, Cerebral Arteries & Stroke Territories Pack** | USMLE Step 1, Next-Gen NCLEX-RN, Neuroanatomy | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-circle-of-willis-stroke-syndromes-pack) | [Folder](packs/humanome-2027-circle-of-willis-stroke-syndromes-pack/) |
+| **2027 Coagulation Cascade, Blood Typing & Hematology Lab Pack** | Spring 2027 A&P II, Next-Gen NCLEX-RN, USMLE Step 1, MCAT | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-coagulation-blood-typing-hematology-pack) | [Folder](packs/humanome-2027-coagulation-blood-typing-hematology-pack/) |
+| **2027 Coronary Arteries, 12-Lead ECG & MI Territories Pack** | USMLE Step 1, Next-Gen NCLEX-RN, Spring 2027 A&P II | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-coronary-arteries-ecg-mi-territories-pack) | [Folder](packs/humanome-2027-coronary-arteries-ecg-mi-territories-pack/) |
+| **2027 Cranial Nerves I-XII & Neuroanatomy High-Yield Pack** | USMLE Step 1, MCAT, College A&P I/II & Neuroanatomy | 12 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-cranial-nerves-neuroanatomy-usmle-mcat) | [Folder](packs/humanome-2027-cranial-nerves-neuroanatomy-usmle-mcat/) |
+| **2027 Digestive System, GI Secretions & Hepatic Portal Pack** | College A&P II, MCAT & USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-digestive-hepatobiliary-anatomy-pack) | [Folder](packs/humanome-2027-digestive-hepatobiliary-anatomy-pack/) |
+| **2027 Endocrine Glands, Hormones & Feedback Loops Study Pack** | College A&P II, MCAT, NCLEX-RN & Pharmacology | 9 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-endocrine-hormones-feedback-loops) | [Folder](packs/humanome-2027-endocrine-hormones-feedback-loops/) |
+| **2027 Pituitary, Adrenal Cortex Zones & Thyroid Synthesis Pack** | Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-endocrine-pituitary-adrenal-thyroid-pathways-pack) | [Folder](packs/humanome-2027-endocrine-pituitary-adrenal-thyroid-pathways-pack/) |
+| **2027 Facial Expression, Mastication & Neck Muscles OIA Pack** | Spring 2027 A&P I, Dental INBDE, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-facial-head-neck-muscles-oia-pack) | [Folder](packs/humanome-2027-facial-head-neck-muscles-oia-pack/) |
+| **2027 Leg Compartments, Ankle Ligaments & Tarsal Tunnel Pack** | Spring 2027 A&P I, DPT/OT, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-foot-ankle-leg-compartments-pack) | [Folder](packs/humanome-2027-foot-ankle-leg-compartments-pack/) |
+| **2027 Forearm Compartments, Hand Intrinsics & Carpal Tunnel Pack** | Spring 2027 A&P I, DPT/OT, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-forearm-hand-carpal-tunnel-nerves-pack) | [Folder](packs/humanome-2027-forearm-hand-carpal-tunnel-nerves-pack/) |
+| **2027 GI Hormones, Digestive Enzymes & Nutrient Absorption Pack** | Spring 2027 A&P II, MCAT B/B, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-gi-hormones-enzymes-digestion-pack) | [Folder](packs/humanome-2027-gi-hormones-enzymes-digestion-pack/) |
+| **2027 Heart Valves, Murmurs, Wiggers Diagram & Auscultation Pack** | Spring 2027 A&P II, USMLE Step 1, Next-Gen NCLEX-RN | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-heart-valves-murmurs-auscultation-pack) | [Folder](packs/humanome-2027-heart-valves-murmurs-auscultation-pack/) |
+| **2027 Histology & Light-Microscopy Tissue Identification Pack** | College A&P I Lab Practical, Medical Histology & Pre-Health | 24 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-histology-microscopy-tissue-atlas) | [Folder](packs/humanome-2027-histology-microscopy-tissue-atlas/) |
+| **2027 Lymphatic, Immune System & Hematology High-Yield Pack** | College A&P II, MCAT, NCLEX-RN & Immunology | 7 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-immune-lymphatic-hematology-pack) | [Folder](packs/humanome-2027-immune-lymphatic-hematology-pack/) |
+| **2027 Knee, Hip & Lower Limb Ligaments, Nerves & Gait Pack** | Spring 2027 A&P I, DPT/PA, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-knee-hip-lower-limb-ligaments-pack) | [Folder](packs/humanome-2027-knee-hip-lower-limb-ligaments-pack/) |
+| **2027 MCAT Biology & Organ Systems High-Yield Study Pack** | 2027 MCAT Biological and Biochemical Foundations (B/B) | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-mcat-biology-anatomy-high-yield-dataset) | [Folder](packs/humanome-2027-mcat-biology-anatomy-high-yield-dataset/) |
+| **2027 MCAT Enzyme Kinetics, Glycolysis, Krebs & Bioenergetics Pack** | 2027 MCAT Biological & Biochemical Foundations (B/B) | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-mcat-enzyme-kinetics-metabolism-pack) | [Folder](packs/humanome-2027-mcat-enzyme-kinetics-metabolism-pack/) |
+| **2027 MCAT Molecular Biology, Transcription, Operons & Genetics Pack** | 2027 MCAT Biological & Biochemical Foundations (B/B) | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-mcat-genetics-molecular-biology-pack) | [Folder](packs/humanome-2027-mcat-genetics-molecular-biology-pack/) |
+| **2027 MCAT & USMLE Immunology: Innate, Adaptive, MHC & Hypersensitivity Pack** | 2027 MCAT B/B, USMLE Step 1, Spring 2027 A&P II | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-mcat-immunology-innate-adaptive-pack) | [Folder](packs/humanome-2027-mcat-immunology-innate-adaptive-pack/) |
+| **2027 MCAT Brain Structures, Neurotransmitters & P/S Neurobiology Pack** | 2027 MCAT B/B & Psychological/Social Foundations (P/S) | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-mcat-neuroscience-behavior-anatomy-pack) | [Folder](packs/humanome-2027-mcat-neuroscience-behavior-anatomy-pack/) |
+| **2027 Muscular System OIA Master Dataset & Lab Practical Pack** | College A&P I, Kinesiology, DPT Gross Anatomy & MBLEx | 65 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-muscular-system-oia-lab-practical) | [Folder](packs/humanome-2027-muscular-system-oia-lab-practical/) |
+| **2027 Next-Gen NCLEX-RN Shock Types, Vasopressors & Cardiac Rhythms Pack** | 2027 Next-Gen NCLEX-RN, BSN/ADN Critical Care | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-nclex-cardiac-shock-hemodynamics-pack) | [Folder](packs/humanome-2027-nclex-cardiac-shock-hemodynamics-pack/) |
+| **2027 Next-Gen NCLEX-RN High-Alert Pharmacology & Therapeutic Ranges Pack** | 2027 Next-Gen NCLEX-RN, BSN/ADN Pharmacology | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-nclex-pharmacology-high-alert-meds-pack) | [Folder](packs/humanome-2027-nclex-pharmacology-high-alert-meds-pack/) |
+| **2027 Next-Gen NCLEX-RN DKA/HHS, SIADH/DI & AKI Priority Care Pack** | 2027 Next-Gen NCLEX-RN, BSN/ADN, Spring 2027 A&P II | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-nclex-renal-diabetes-endocrine-emergencies-pack) | [Folder](packs/humanome-2027-nclex-renal-diabetes-endocrine-emergencies-pack/) |
+| **2027 Next-Gen NCLEX-RN Oxygenation, Chest Tubes & Respiratory Care Pack** | 2027 Next-Gen NCLEX-RN, BSN/ADN Medical-Surgical | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-nclex-respiratory-ventilator-airway-pack) | [Folder](packs/humanome-2027-nclex-respiratory-ventilator-airway-pack/) |
+| **2027 Next-Gen NCLEX-RN Anatomy, Pathophysiology & Pharm Pack** | 2027 Next-Gen NCLEX-RN (NGN), BSN/ADN Nursing Programs | 9 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-nclex-rn-anatomy-pharmacology-clinical-pack) | [Folder](packs/humanome-2027-nclex-rn-anatomy-pharmacology-clinical-pack/) |
+| **2027 PA, DPT & Orthopedic Special Tests Linked to 3D Anatomy Pack** | PA-C PANCE, DPT NPTE, USMLE Step 1, Spring 2027 Kinesiology | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-pa-dpt-orthopedic-special-tests-anatomy-pack) | [Folder](packs/humanome-2027-pa-dpt-orthopedic-special-tests-anatomy-pack/) |
+| **2027 Pelvis, Perineum, Inguinal Canal & Hernia Landmarks Pack** | USMLE Step 1, Spring 2027 A&P II, PA Anatomy | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-pelvis-perineum-inguinal-canal-pack) | [Folder](packs/humanome-2027-pelvis-perineum-inguinal-canal-pack/) |
+| **2027 Renal Clearance, GFR Starling Forces & Diuretic Nephron Sites Pack** | USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-renal-diuretics-clearance-nephron-pack) | [Folder](packs/humanome-2027-renal-diuretics-clearance-nephron-pack/) |
+| **2027 Renal Anatomy, Nephron Physiology, RAAS & Electrolytes Pack** | A&P II, USMLE Step 1, MCAT & NCLEX-RN | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-renal-nephron-raas-fluid-electrolytes) | [Folder](packs/humanome-2027-renal-nephron-raas-fluid-electrolytes/) |
+| **2027 Reproductive Anatomy, Ovarian/Uterine Cycles & Embryology Pack** | College A&P II, Pre-Nursing, MCAT & OB/GYN Foundations | 7 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-reproductive-embryology-anatomy-pack) | [Folder](packs/humanome-2027-reproductive-embryology-anatomy-pack/) |
+| **2027 Ovarian Cycle, Spermatogenesis, Placental Hormones & OB Anatomy Pack** | Spring 2027 A&P II, MCAT B/B, USMLE Step 1, Next-Gen NCLEX-RN | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-reproductive-menstrual-placenta-embryo-pack) | [Folder](packs/humanome-2027-reproductive-menstrual-placenta-embryo-pack/) |
+| **2027 Respiratory Anatomy, Spirometry & ABG Interpretation Pack** | A&P II, Next-Gen NCLEX-RN, Respiratory Care & USMLE | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-respiratory-anatomy-abg-pulmonary-pack) | [Folder](packs/humanome-2027-respiratory-anatomy-abg-pulmonary-pack/) |
+| **2027 Pulmonary Mechanics, Oxygen-Hemoglobin Curve & V/Q Matching Pack** | Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-respiratory-ventilation-perfusion-vq-pack) | [Folder](packs/humanome-2027-respiratory-ventilation-perfusion-vq-pack/) |
+| **2027 Rotator Cuff, Shoulder Joint & Upper Limb OIA Pack** | Spring 2027 A&P I, DPT/OT, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-rotator-cuff-shoulder-biomechanics-pack) | [Folder](packs/humanome-2027-rotator-cuff-shoulder-biomechanics-pack/) |
+| **2027 Skeletal System & Bone Markings Lab Practical Pack** | College A&P I, Pre-Nursing, Physical Therapy & Pre-Med | 55 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-skeletal-system-bone-markings-practical) | [Folder](packs/humanome-2027-skeletal-system-bone-markings-practical/) |
+| **2027 Skull Foramina, Sutures & Cranial Fossae Practical Pack** | Spring 2027 A&P I, USMLE Step 1, Dental INBDE | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-skull-foramina-cranial-fossae-pack) | [Folder](packs/humanome-2027-skull-foramina-cranial-fossae-pack/) |
+| **2027 Eye, Ear, Visual Field Defects & Auditory Pathways Pack** | Spring 2027 A&P I, MCAT B/B, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-special-senses-eye-ear-visual-pathways-pack) | [Folder](packs/humanome-2027-special-senses-eye-ear-visual-pathways-pack/) |
+| **2027 Spinal Cord Tracts, Dermatomes & Lesion Syndromes Pack** | USMLE Step 1, Spring 2027 A&P I/II, MCAT B/B | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-spinal-cord-tracts-lesions-neuro-pack) | [Folder](packs/humanome-2027-spinal-cord-tracts-lesions-neuro-pack/) |
+| **2027 Spring A&P I & II Organ & Epithelial Histology Bell-Ringer Pack** | Spring 2027 A&P I & II Lab Practicals, Medical Histology | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-spring-ap1-ap2-histology-microscopy-pack) | [Folder](packs/humanome-2027-spring-ap1-ap2-histology-microscopy-pack/) |
+| **2027 Spring A&P I Comprehensive Lab Practical Master Checklist Pack** | Spring 2027 A&P I (BIO 201 / BIOL 2401), Pre-Nursing, Pre-Med | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-spring-ap1-comprehensive-lab-checklist-pack) | [Folder](packs/humanome-2027-spring-ap1-comprehensive-lab-checklist-pack/) |
+| **2027 Spring A&P II Comprehensive Lab Practical Master Checklist Pack** | Spring 2027 A&P II (BIO 202 / BIOL 2402), Pre-Nursing, Pre-Med | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-spring-ap2-comprehensive-lab-checklist-pack) | [Folder](packs/humanome-2027-spring-ap2-comprehensive-lab-checklist-pack/) |
+| **2027 Clinical Surface Anatomy, Pulse Points & Procedural Landmarks Pack** | Spring 2027 A&P I & II, BSN/ADN Nursing, PA/Medical OSCE | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-surface-anatomy-auscultation-pulses-pack) | [Folder](packs/humanome-2027-surface-anatomy-auscultation-pulses-pack/) |
+| **2027 TEAS 7 & HESI A2 Pre-Nursing Anatomy & Physiology Pack** | ATI TEAS 7 & Elsevier HESI A2 Nursing School Entrance Exams | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-teas-7-hesi-a2-nursing-ap-study-pack) | [Folder](packs/humanome-2027-teas-7-hesi-a2-nursing-ap-study-pack/) |
+| **2027 Thorax, Mediastinum, Diaphragm & Intercostal Anatomy Pack** | Spring 2027 A&P I/II, USMLE Step 1, PA/Nursing | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-thorax-mediastinum-diaphragm-pack) | [Folder](packs/humanome-2027-thorax-mediastinum-diaphragm-pack/) |
+| **2027 USMLE Step 1 Embryology, Pharyngeal Arches & Heart/Gut Folding Pack** | USMLE Step 1, COMLEX Level 1, Medical Embryology | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-usmle-embryology-pharyngeal-arches-pack) | [Folder](packs/humanome-2027-usmle-embryology-pharyngeal-arches-pack/) |
+| **2027 USMLE Step 1 Head & Neck Triangles, Larynx & Lymph Drainage Pack** | USMLE Step 1, Dental INBDE, Spring 2027 Gross Anatomy | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-usmle-head-neck-triangles-lymphatics-pack) | [Folder](packs/humanome-2027-usmle-head-neck-triangles-lymphatics-pack/) |
+| **2027 USMLE Step 1 Brainstem Rule of 4 & Cranial Nerve Nuclei Pack** | USMLE Step 1, COMLEX Level 1, Clinical Neuroanatomy | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-usmle-neuro-brainstem-rule-of-4-pack) | [Folder](packs/humanome-2027-usmle-neuro-brainstem-rule-of-4-pack/) |
+| **2027 USMLE Step 1 Gross Anatomy & Nerve Lesion Correlations Pack** | USMLE Step 1, COMLEX Level 1 & Medical School Gross Anatomy | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-usmle-step1-gross-anatomy-clinical-correlations) | [Folder](packs/humanome-2027-usmle-step1-gross-anatomy-clinical-correlations/) |
+| **2027 Vertebral Column, Back Muscles & Lumbar Puncture Levels Pack** | Spring 2027 A&P I, DPT/PA, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-vertebral-column-back-muscles-pack) | [Folder](packs/humanome-2027-vertebral-column-back-muscles-pack/) |
+
+## Citation & License
+
+All structured study tables, JSON datasets, and Anki TSV decks in this repository are released under **CC BY-SA 4.0** for students, educators, OER syllabi, and open medical education tools. Cite as:
+
+```bibtex
+@dataset{humanome_2027_open_anatomy,
+  author       = {Humanome Editorial Team},
+  title        = {Humanome Open Anatomy and Physiology Study Packs (Spring 2027 Edition)},
+  year         = {2026},
+  publisher    = {Humanome},
+  url          = {https://humanome.co/study-packs}
+}
+```

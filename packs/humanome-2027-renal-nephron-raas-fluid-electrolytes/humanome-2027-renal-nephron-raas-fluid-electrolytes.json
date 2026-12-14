@@ -1,0 +1,396 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-renal-nephron-raas-fluid-electrolytes",
+  "title": "2027 Renal Anatomy, Nephron Physiology, RAAS & Electrolytes Pack",
+  "subtitle": "Segment-by-segment nephron transport, diuretic targets, RAAS cascade, GFR Starling forces, and urinary exam questions.",
+  "exam_focus": "A&P II, USMLE Step 1, MCAT & NCLEX-RN",
+  "subjects": [
+    "Renal Physiology",
+    "Nephron Anatomy",
+    "RAAS",
+    "Fluid and Electrolytes",
+    "Urinary System"
+  ],
+  "columns": [
+    "Nephron Segment / Concept",
+    "Domain",
+    "Primary Mechanism",
+    "Clinical & Diuretic Pearl"
+  ],
+  "records": [
+    {
+      "term": "Renal Corpuscle & Filtration Barrier",
+      "col2": "Glomerulus Anatomy",
+      "col3": "Fenestrated endo -> GBM -> Podocytes",
+      "col4": "Negatively charged heparan sulfate in GBM repels albumin; damage causes nephrotic proteinuria."
+    },
+    {
+      "term": "Proximal Convoluted Tubule (PCT)",
+      "col2": "Nephron Physiology",
+      "col3": "65-70% Na+/H2O, 100% Glucose/AA",
+      "col4": "Site of carbonic anhydrase (HCO3 reabsorption) and PTH inhibition of phosphate reabsorption."
+    },
+    {
+      "term": "Thick Ascending Limb (Loop of Henle)",
+      "col2": "Diluting Segment",
+      "col3": "Na+/K+/2Cl- cotransporter (NKCC2)",
+      "col4": "Impermeable to water; establishes medullary osmotic gradient. Blocked by Loop diuretics (furosemide)."
+    },
+    {
+      "term": "Distal Convoluted Tubule (DCT)",
+      "col2": "Calcium & Sodium",
+      "col3": "Na+/Cl- cotransporter (NCC)",
+      "col4": "Blocked by Thiazides; PTH increases Ca2+ reabsorption here."
+    },
+    {
+      "term": "Collecting Duct (Principal & Intercalated)",
+      "col2": "Hormonal Fine-Tuning",
+      "col3": "Aldosterone & ADH (V2 receptors)",
+      "col4": "Aldosterone upregulates ENaC (Na+ in, K+/H+ out); ADH inserts Aquaporin-2 channels for water reabsorption."
+    },
+    {
+      "term": "RAAS Cascade",
+      "col2": "BP & Volume Control",
+      "col3": "Renin -> Ang I -> Ang II -> Aldosterone",
+      "col4": "Ang II constricts efferent arteriole (preserves GFR), stimulates aldosterone, ADH, and thirst."
+    },
+    {
+      "term": "GFR & Starling Forces",
+      "col2": "NFP = PGC - PBS - piGC",
+      "col3": "Normal ~125 mL/min",
+      "col4": "Afferent dilation increases GFR; efferent constriction increases GFR and filtration fraction (FF = GFR/RPF)."
+    },
+    {
+      "term": "Hyperkalemia ECG Changes",
+      "col2": "Electrolyte Emergency",
+      "col3": "K+ >5.5 mEq/L",
+      "col4": "Peaked T waves -> widened QRS -> sine wave. Stabilize myocardium FIRST with IV Calcium Gluconate."
+    },
+    {
+      "term": "Hyponatremia & SIADH",
+      "col2": "Sodium Homeostasis",
+      "col3": "Na+ <135 mEq/L",
+      "col4": "Correct slowly (<=8 mEq/L per 24h) to avoid Osmotic Demyelination Syndrome (ODS)."
+    },
+    {
+      "term": "Renal Blood Supply & Left Renal Vein",
+      "col2": "Gross Anatomy",
+      "col3": "Nutcracker Anatomy",
+      "col4": "Left renal vein passes between SMA and abdominal aorta; receives left gonadal and left suprarenal veins."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "The kidneys",
+      "prompt": "Where are the kidneys?",
+      "options": [
+        "In the pelvis, below the bladder",
+        "In front of the stomach",
+        "High on the back wall of the abdomen, behind the peritoneum",
+        "Inside the rib cage beside the heart"
+      ],
+      "answerIndex": 2,
+      "answerText": "High on the back wall of the abdomen, behind the peritoneum",
+      "rationale": "The kidneys lie against the back wall of the abdomen, behind the peritoneum, at about the level of T12 to L3; the right one sits a little lower, below the liver."
+    },
+    {
+      "section": "The kidneys",
+      "prompt": "The outer region of the kidney, under its capsule, is the:",
+      "options": [
+        "Renal medulla",
+        "Renal cortex",
+        "Renal pelvis",
+        "Renal pyramid"
+      ],
+      "answerIndex": 1,
+      "answerText": "Renal cortex",
+      "rationale": "The cortex holds the glomeruli and the convoluted tubules; the medulla inside it is made of renal pyramids of loops and collecting ducts."
+    },
+    {
+      "section": "The kidneys",
+      "prompt": "The funnel inside the kidney that collects urine and leads into the ureter is the:",
+      "options": [
+        "Renal pelvis",
+        "Renal cortex",
+        "Renal column",
+        "Glomerulus"
+      ],
+      "answerIndex": 0,
+      "answerText": "Renal pelvis",
+      "rationale": "Urine drains from the pyramids into the calyces and then the renal pelvis, which narrows into the ureter."
+    },
+    {
+      "section": "The kidneys",
+      "prompt": "Which artery brings blood to each kidney?",
+      "options": [
+        "Superior mesenteric artery",
+        "Common iliac artery",
+        "Renal artery",
+        "Hepatic artery"
+      ],
+      "answerIndex": 2,
+      "answerText": "Renal artery",
+      "rationale": "Each renal artery leaves the abdominal aorta; together the kidneys receive about a fifth of the heart's output."
+    },
+    {
+      "section": "The kidneys",
+      "prompt": "Besides making urine, the kidneys:",
+      "options": [
+        "Make bile",
+        "Store glycogen for the body",
+        "Help control blood pressure and the making of red blood cells",
+        "Make insulin"
+      ],
+      "answerIndex": 2,
+      "answerText": "Help control blood pressure and the making of red blood cells",
+      "rationale": "The kidneys release renin (for blood pressure) and erythropoietin (for red cells), and they activate vitamin D."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "In what order does filtrate flow through a nephron?",
+      "options": [
+        "Glomerular capsule, proximal tubule, nephron loop, distal tubule, collecting duct",
+        "Collecting duct, distal tubule, nephron loop, proximal tubule, glomerular capsule",
+        "Proximal tubule, glomerular capsule, nephron loop, collecting duct, distal tubule",
+        "Nephron loop, glomerular capsule, proximal tubule, distal tubule, collecting duct"
+      ],
+      "answerIndex": 0,
+      "answerText": "Glomerular capsule, proximal tubule, nephron loop, distal tubule, collecting duct",
+      "rationale": "Filtrate forms in the glomerular (Bowman's) capsule and passes the proximal convoluted tubule, the nephron loop (of Henle), the distal convoluted tubule and the collecting duct."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "What normally stays in the blood instead of being filtered into the glomerular capsule?",
+      "options": [
+        "Water",
+        "Glucose",
+        "Blood cells and large proteins",
+        "Sodium"
+      ],
+      "answerIndex": 2,
+      "answerText": "Blood cells and large proteins",
+      "rationale": "The filtration membrane holds back blood cells and most proteins; water and small solutes such as glucose, urea and salts pass into the filtrate."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "In a healthy kidney, what happens to the glucose that is filtered?",
+      "options": [
+        "All of it is excreted in the urine",
+        "Almost all of it is reabsorbed in the proximal tubule",
+        "It is turned into urea",
+        "It is stored in the bladder"
+      ],
+      "answerIndex": 1,
+      "answerText": "Almost all of it is reabsorbed in the proximal tubule",
+      "rationale": "Carriers in the proximal tubule reabsorb nearly all filtered glucose; it spills into urine only when blood glucose is higher than they can handle, as in untreated diabetes."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "Which part of the nephron builds the salt gradient in the medulla that lets the kidney concentrate urine?",
+      "options": [
+        "The glomerulus",
+        "The nephron loop (of Henle)",
+        "The proximal tubule",
+        "The renal pelvis"
+      ],
+      "answerIndex": 1,
+      "answerText": "The nephron loop (of Henle)",
+      "rationale": "The descending and ascending limbs of the loop work as a countercurrent multiplier, making the medulla salty so that water can be drawn out of the collecting ducts."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "Where does ADH act to make the kidney keep more water?",
+      "options": [
+        "On the glomerulus",
+        "On the collecting ducts",
+        "On the proximal tubule",
+        "On the ureter"
+      ],
+      "answerIndex": 1,
+      "answerText": "On the collecting ducts",
+      "rationale": "ADH puts water channels (aquaporins) into the collecting ducts, so more water leaves the urine for the salty medulla."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "The glomerular filtration rate (GFR) is:",
+      "options": [
+        "The volume of urine made each day",
+        "The volume of filtrate both kidneys form each minute",
+        "The heart rate",
+        "The volume of blood inside the kidneys"
+      ],
+      "answerIndex": 1,
+      "answerText": "The volume of filtrate both kidneys form each minute",
+      "rationale": "GFR, about 125 mL a minute in a healthy adult, is the volume filtered by all the glomeruli each minute, the main measure of kidney function."
+    },
+    {
+      "section": "The nephron",
+      "prompt": "Which enzyme do the kidneys release when blood pressure falls?",
+      "options": [
+        "Pepsin",
+        "Amylase",
+        "Renin",
+        "Lipase"
+      ],
+      "answerIndex": 2,
+      "answerText": "Renin",
+      "rationale": "The juxtaglomerular cells release renin, which starts the renin-angiotensin-aldosterone system that raises blood pressure."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "Urine leaves the body from the bladder through the:",
+      "options": [
+        "Ureter",
+        "Renal pelvis",
+        "Urethra",
+        "Collecting duct"
+      ],
+      "answerIndex": 2,
+      "answerText": "Urethra",
+      "rationale": "The ureters carry urine from the kidneys to the bladder; the urethra carries it out of the body."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "Why do women get bladder infections more often than men?",
+      "options": [
+        "Women have more kidneys",
+        "The female bladder sits lower",
+        "The female urethra is much shorter",
+        "Women make less urine"
+      ],
+      "answerIndex": 2,
+      "answerText": "The female urethra is much shorter",
+      "rationale": "The female urethra is about 4 cm long against about 20 cm in men, so bacteria reach the bladder more easily."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "Which muscle of the bladder wall contracts to empty it?",
+      "options": [
+        "Levator ani",
+        "Detrusor muscle",
+        "Rectus abdominis",
+        "Diaphragm"
+      ],
+      "answerIndex": 1,
+      "answerText": "Detrusor muscle",
+      "rationale": "The detrusor, the smooth muscle of the bladder wall, contracts during urination while the urethral sphincters relax."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "Which of these is normally absent from urine?",
+      "options": [
+        "Urea",
+        "Glucose",
+        "Water",
+        "Sodium"
+      ],
+      "answerIndex": 1,
+      "answerText": "Glucose",
+      "rationale": "Healthy urine is water, urea, salts and creatinine; glucose, protein or blood cells in it point to disease."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "Urea, the main nitrogen waste in urine, is made in the:",
+      "options": [
+        "Liver",
+        "Kidneys",
+        "Bladder",
+        "Pancreas"
+      ],
+      "answerIndex": 0,
+      "answerText": "Liver",
+      "rationale": "The liver turns the ammonia from protein breakdown into urea, which the kidneys then excrete."
+    },
+    {
+      "section": "Urine and its path",
+      "prompt": "About how much urine does a healthy adult make in a day?",
+      "options": [
+        "10 to 15 liters",
+        "100 to 150 mL",
+        "180 liters",
+        "1 to 2 liters"
+      ],
+      "answerIndex": 3,
+      "answerText": "1 to 2 liters",
+      "rationale": "Of the roughly 180 liters filtered each day, all but about 1 to 2 liters is reabsorbed."
+    },
+    {
+      "section": "Fluids, electrolytes and acid-base balance",
+      "prompt": "Where is most of the body's water?",
+      "options": [
+        "In the blood plasma",
+        "Inside the cells (intracellular fluid)",
+        "In the lymph",
+        "In the cerebrospinal fluid"
+      ],
+      "answerIndex": 1,
+      "answerText": "Inside the cells (intracellular fluid)",
+      "rationale": "About two thirds of the body's water is inside cells; the rest is extracellular, mostly interstitial fluid and plasma."
+    },
+    {
+      "section": "Fluids, electrolytes and acid-base balance",
+      "prompt": "Which ion is the main cation inside cells?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Chloride"
+      ],
+      "answerIndex": 1,
+      "answerText": "Potassium",
+      "rationale": "Potassium is the main cation inside cells, sodium the main one outside them."
+    },
+    {
+      "section": "Fluids, electrolytes and acid-base balance",
+      "prompt": "How do the kidneys correct blood that is too acidic?",
+      "options": [
+        "They excrete hydrogen ions and reabsorb bicarbonate",
+        "They excrete bicarbonate",
+        "They stop filtering",
+        "They make more urea"
+      ],
+      "answerIndex": 0,
+      "answerText": "They excrete hydrogen ions and reabsorb bicarbonate",
+      "rationale": "The tubules secrete hydrogen ions into the urine and return bicarbonate to the blood, the slow but powerful renal control of pH."
+    },
+    {
+      "section": "Fluids, electrolytes and acid-base balance",
+      "prompt": "A blood pH below 7.35 is called:",
+      "options": [
+        "Acidosis",
+        "Alkalosis",
+        "Homeostasis",
+        "Hypoxia"
+      ],
+      "answerIndex": 0,
+      "answerText": "Acidosis",
+      "rationale": "Normal arterial pH runs from 7.35 to 7.45; below it is acidosis and above it alkalosis."
+    }
+  ],
+  "humanome_links": [
+    {
+      "label": "Urinary System & Nephron Interactive Study Guide",
+      "url": "https://humanome.co/kidney-and-nephron-diagram?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-renal"
+    },
+    {
+      "label": "Unlock Humanome Pro",
+      "url": "https://humanome.co/pro?utm_source=openweb_pack&utm_medium=pdf&utm_campaign=2027-renal"
+    }
+  ],
+  "companion_resources": [
+    {
+      "label": "Next-Gen NCLEX-RN Question Bank (NCLEXDeck)",
+      "url": "https://humanome.co/go/nclexdeck?surface=openweb_pack_renal"
+    },
+    {
+      "label": "AnKing Renal & Pharmacology Flashcards (AnkiHub)",
+      "url": "https://humanome.co/go/ankihub?surface=openweb_pack_renal"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}

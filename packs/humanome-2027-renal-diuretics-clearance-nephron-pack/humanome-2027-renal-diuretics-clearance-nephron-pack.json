@@ -1,0 +1,157 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-renal-diuretics-clearance-nephron-pack",
+  "quiz_url": "https://humanome.co/?quiz=anatomy-physiology-2-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-renal-diuretics-clearance-nephron-pack",
+  "title": "2027 Renal Clearance, GFR Starling Forces & Diuretic Nephron Sites Pack",
+  "subtitle": "Inulin/PAH clearance math, afferent vs efferent arteriolar tone, and exact nephron targets of all 5 diuretic classes.",
+  "exam_focus": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+  "subjects": [
+    "Renal Physiology",
+    "Diuretics",
+    "GFR & Clearance",
+    "USMLE Step 1",
+    "NCLEX-RN"
+  ],
+  "columns": [
+    "Nephron Segment / Drug",
+    "Transporter Targeted",
+    "Effect on Electrolytes & pH",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Glomerular Filtration (GFR)",
+      "col2": "GFR = Kf * [(PGC - PBS) - (piGC - piBS)]",
+      "col3": "Afferent dilation = GFR UP; Efferent constriction (Ang II) = GFR UP",
+      "col4": "NSAIDs block afferent PGE2 dilation -> GFR drops; ACEi dilate efferent -> GFR drops, lowers proteinuria."
+    },
+    {
+      "term": "Renal Clearance Formulas",
+      "col2": "C = (U * V) / P; FF = GFR / RPF (~20%)",
+      "col3": "Inulin = exact GFR; PAH = effective RPF",
+      "col4": "Glucose clearance = 0 normally (100% reabsorbed in PCT until Tm ~200 mg/dL)."
+    },
+    {
+      "term": "Carbonic Anhydrase Inhibitors (PCT)",
+      "col2": "Acetazolamide inhibits luminal/intracellular CA",
+      "col3": "Blocks NaHCO3 reabsorption -> Normal AG metabolic acidosis",
+      "col4": "Used for glaucoma, altitude sickness, pseudotumor cerebri; urine pH increases."
+    },
+    {
+      "term": "Loop Diuretics (Thick Ascending Limb)",
+      "col2": "Furosemide, Bumetanide, Torsemide block NKCC2",
+      "col3": "Excretes Na+, K+, Cl-, AND Ca2+/Mg2+ ('Loops Lose Calcium')",
+      "col4": "Ototoxicity, hypokalemia, metabolic alkalosis, hyperuricemia (gout)."
+    },
+    {
+      "term": "Thiazide Diuretics (Early DCT)",
+      "col2": "Hydrochlorothiazide, Chlorthalidone block NCC (Na+/Cl-)",
+      "col3": "Excretes Na+/K+, REABSORBS Ca2+ (prevents calcium kidney stones!)",
+      "col4": "HyperGLUC: HyperGlycemia, HyperLipidemia, HyperUricemia, HyperCalcemia."
+    },
+    {
+      "term": "K+-Sparing Diuretics (Collecting Duct)",
+      "col2": "Spironolactone/Eplerenone (aldosterone antagonists); Amiloride (ENaC)",
+      "col3": "Saves K+ and H+ -> risk of HYPERkalemia & metabolic acidosis",
+      "col4": "Spironolactone improves mortality in HFrEF and treats cirrhosis ascites; can cause gynecomastia."
+    },
+    {
+      "term": "Osmotic Diuretics (PCT & Descending)",
+      "col2": "Mannitol increases tubular fluid osmolarity",
+      "col3": "Draws water out of brain/eye into vasculature",
+      "col4": "Used for elevated ICP & acute glaucoma; contraindicated in pulmonary edema/anuria."
+    },
+    {
+      "term": "ADH (V2 Receptors, Collecting Duct)",
+      "col2": "Inserts Aquaporin-2 channels into apical principal cells",
+      "col3": "Reabsorbs free water -> concentrates urine",
+      "col4": "Triggered primarily by hyperosmolarity (>285 mOsm) and severe hypovolemia."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "How do NSAIDs reduce glomerular filtration rate (GFR) in volume-depleted patients?",
+      "options": [
+        "Dilate the efferent arteriole",
+        "Inhibit vasodilatory prostaglandins (PGE2), causing afferent arteriolar constriction",
+        "Block NKCC2 directly",
+        "Destroy podocytes"
+      ],
+      "answerIndex": 1,
+      "answerText": "Inhibit vasodilatory prostaglandins (PGE2), causing afferent arteriolar constriction",
+      "rationale": "Afferent arteriolar constriction lowers both renal plasma flow and glomerular capillary hydrostatic pressure (PGC)."
+    },
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Which diuretic class is uniquely useful for preventing recurrent calcium oxalate kidney stones because it DECREASES urinary calcium excretion?",
+      "options": [
+        "Loop diuretics",
+        "Thiazide diuretics",
+        "Acetazolamide",
+        "Mannitol"
+      ],
+      "answerIndex": 1,
+      "answerText": "Thiazide diuretics",
+      "rationale": "Thiazides enhance basolateral Na+/Ca2+ exchange in the DCT, lowering urine calcium ('Loops Lose Ca2+, Thiazides Retain it')."
+    },
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Why does PAH (para-aminohippuric acid) clearance estimate effective renal plasma flow (RPF)?",
+      "options": [
+        "It is neither filtered nor secreted",
+        "It is freely filtered AND ~90% actively secreted in the PCT",
+        "It is 100% reabsorbed like glucose",
+        "It binds albumin"
+      ],
+      "answerIndex": 1,
+      "answerText": "It is freely filtered AND ~90% actively secreted in the PCT",
+      "rationale": "Nearly all PAH entering the kidney is cleared in a single pass via filtration plus tubular secretion."
+    },
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Which nephron segment is the direct target of furosemide?",
+      "options": [
+        "Proximal convoluted tubule",
+        "Thick ascending limb of the loop of Henle (NKCC2)",
+        "Early distal convoluted tubule",
+        "Cortical collecting duct"
+      ],
+      "answerIndex": 1,
+      "answerText": "Thick ascending limb of the loop of Henle (NKCC2)",
+      "rationale": "Loop diuretics inhibit the Na+/K+/2Cl- cotransporter in the thick ascending limb, abolishing lumen-positive potential."
+    },
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "A patient starting lisinopril (ACE inhibitor) has a mild drop in GFR. Why?",
+      "options": [
+        "Afferent arteriole constricts",
+        "Loss of Angiotensin II preferentially dilates the EFFERENT arteriole",
+        "Aldosterone increases",
+        "Renal blood flow stops"
+      ],
+      "answerIndex": 1,
+      "answerText": "Loss of Angiotensin II preferentially dilates the EFFERENT arteriole",
+      "rationale": "Angiotensin II preferentially constricts the efferent arteriole; blocking it dilates the efferent vessel and lowers glomerular filtration pressure."
+    },
+    {
+      "section": "USMLE Step 1, MCAT B/B, Next-Gen NCLEX-RN, Spring 2027 A&P II",
+      "prompt": "Which electrolyte disturbance is the hallmark risk of spironolactone?",
+      "options": [
+        "Hypokalemia",
+        "Hyperkalemia",
+        "Metabolic alkalosis",
+        "Hypernatremia"
+      ],
+      "answerIndex": 1,
+      "answerText": "Hyperkalemia",
+      "rationale": "Blocking aldosterone receptors in principal and alpha-intercalated cells reduces K+ and H+ excretion."
+    }
+  ]
+}

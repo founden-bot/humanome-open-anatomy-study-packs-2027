@@ -1,0 +1,158 @@
+{
+  "schema": "https://humanome.co/schemas/2027-study-pack-v1.json",
+  "publisher": "Humanome",
+  "website": "https://humanome.co",
+  "guide_url": "https://humanome.co/study-packs/humanome-2027-respiratory-ventilation-perfusion-vq-pack",
+  "quiz_url": "https://humanome.co/?quiz=respiratory-digestive-lab-practical",
+  "license": "CC BY-SA 4.0",
+  "published_date": "2026-12-13",
+  "edition": "Spring 2027",
+  "slug": "humanome-2027-respiratory-ventilation-perfusion-vq-pack",
+  "title": "2027 Pulmonary Mechanics, Oxygen-Hemoglobin Curve & V/Q Matching Pack",
+  "subtitle": "Lung compliance, surfactant, West lung zones, A-a gradient, Bohr/Haldane effects, and obstructive vs restrictive PFTs.",
+  "exam_focus": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+  "subjects": [
+    "Pulmonary Physiology",
+    "Oxygen Dissociation",
+    "V/Q Ratio",
+    "PFTs",
+    "USMLE Step 1",
+    "MCAT B/B"
+  ],
+  "columns": [
+    "Pulmonary Concept",
+    "Physiologic Equation / Pattern",
+    "Mechanism",
+    "Clinical & Exam Pearl"
+  ],
+  "records": [
+    {
+      "term": "Bohr Effect (Right Shift -> Release O2)",
+      "col2": "CADET face Right: CO2, Acid (low pH), 2,3-BPG, Exercise, Temp UP",
+      "col3": "Decreased Hb affinity for O2 -> unloads O2 to active tissues",
+      "col4": "Left shift (fetal HbF, CO poisoning, alkalosis, low temp) binds O2 tighter."
+    },
+    {
+      "term": "Alveolar Gas Equation & A-a Gradient",
+      "col2": "PAO2 = 150 - (PaCO2 / 0.8); Normal A-a <15 mmHg",
+      "col3": "Normal A-a = hypoventilation or high altitude",
+      "col4": "Elevated A-a = V/Q mismatch (PE), R->L shunt (not fixed by 100% O2), or diffusion defect."
+    },
+    {
+      "term": "Surfactant (Type II Pneumocytes)",
+      "col2": "Dipalmitoylphosphatidylcholine (lecithin)",
+      "col3": "Lowers alveolar surface tension (Law of Laplace: P = 2T/r)",
+      "col4": "Prevents small alveoli from collapsing into larger ones; deficiency -> Neonatal RDS (<34 wks)."
+    },
+    {
+      "term": "West Lung Zones (Upright)",
+      "col2": "Apex: V/Q ~3 (high V, low Q) | Base: V/Q ~0.6 (high V, highest Q)",
+      "col3": "Gravity pulls more blood than air to lung bases",
+      "col4": "Mycobacterium tuberculosis thrives at well-oxygenated lung apices (high PAO2)."
+    },
+    {
+      "term": "Hypoxic Pulmonary Vasoconstriction",
+      "col2": "Alveolar hypoxia CONSTRICTS local pulmonary arterioles",
+      "col3": "Shunts blood away from poorly ventilated alveoli to healthy lung",
+      "col4": "Opposite of systemic circulation (where hypoxia vasodilates); chronic hypoxia -> cor pulmonale."
+    },
+    {
+      "term": "Obstructive Lung Disease (COPD/Asthma)",
+      "col2": "FEV1/FVC < 0.70; RV & TLC INCREASED (air trapping)",
+      "col3": "Loss of elastic recoil (emphysema) or airway narrowing",
+      "col4": "Asthma shows >=12% FEV1 reversibility after bronchodilator."
+    },
+    {
+      "term": "Restrictive Lung Disease (Fibrosis)",
+      "col2": "FEV1/FVC NORMAL or HIGH (>0.80); TLC, FVC, RV all DECREASED",
+      "col3": "Stiff lung parenchyma or chest wall restriction",
+      "col4": "Interstitial fibrosis also lowers DLCO (diffusion capacity)."
+    },
+    {
+      "term": "Physiologic Dead Space (VD)",
+      "col2": "VD = Anatomic (~150 mL conducting airways) + Alveolar dead space",
+      "col3": "Alveolar ventilation VA = (VT - VD) * RR",
+      "col4": "Deep slow breaths maximize alveolar ventilation far better than shallow rapid breaths."
+    }
+  ],
+  "practice_questions": [
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Which factor shifts the oxyhemoglobin dissociation curve to the RIGHT, promoting oxygen unloading to working muscles?",
+      "options": [
+        "Decreased temperature",
+        "Alkalosis (high pH)",
+        "Increased 2,3-BPG and increased CO2",
+        "Fetal hemoglobin (HbF)"
+      ],
+      "answerIndex": 2,
+      "answerText": "Increased 2,3-BPG and increased CO2",
+      "rationale": "CADET face Right: CO2, Acid, 2,3-BPG, Exercise, and Temperature shift the curve right (lower Hb-O2 affinity)."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Which spirometry pattern is diagnostic of an OBSTRUCTIVE lung disease such as COPD?",
+      "options": [
+        "FEV1/FVC > 0.85, low TLC",
+        "FEV1/FVC < 0.70, increased RV and TLC",
+        "Normal FEV1/FVC, low FVC",
+        "Increased FEV1, low RV"
+      ],
+      "answerIndex": 1,
+      "answerText": "FEV1/FVC < 0.70, increased RV and TLC",
+      "rationale": "Airway obstruction impairs expiratory flow (low FEV1/FVC) and causes air trapping (high RV and TLC)."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "In a standing healthy adult, where in the lung is the V/Q ratio highest, and where is absolute blood flow highest?",
+      "options": [
+        "V/Q highest at apex; blood flow highest at base",
+        "Both highest at apex",
+        "Both highest at base",
+        "V/Q highest at base; blood flow highest at apex"
+      ],
+      "answerIndex": 0,
+      "answerText": "V/Q highest at apex; blood flow highest at base",
+      "rationale": "Both ventilation and perfusion rise from apex to base, but perfusion rises much steeper -> V/Q ~3 at apex, ~0.6 at base."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "A patient with hypoxemia has a NORMAL A-a gradient (8 mmHg) and PaCO2 64 mmHg after opioid administration. What is the mechanism?",
+      "options": [
+        "Right-to-left anatomic shunt",
+        "Pure hypoventilation",
+        "Pulmonary fibrosis diffusion defect",
+        "Massive pulmonary embolism"
+      ],
+      "answerIndex": 1,
+      "answerText": "Pure hypoventilation",
+      "rationale": "Opioid respiratory depression causes hypoventilation with a normal A-a gradient; lungs themselves exchange gas normally."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "How does pulmonary surfactant prevent small alveoli from collapsing into adjacent larger alveoli?",
+      "options": [
+        "Increases surface tension in large alveoli",
+        "Decreases surface tension proportionally more in smaller alveoli (Law of Laplace)",
+        "Eliminates pleural fluid",
+        "Thickens capillary walls"
+      ],
+      "answerIndex": 1,
+      "answerText": "Decreases surface tension proportionally more in smaller alveoli (Law of Laplace)",
+      "rationale": "By P = 2T/r, lowering T in small-radius alveoli equalizes pressure across alveoli of varying sizes."
+    },
+    {
+      "section": "Spring 2027 A&P II, MCAT B/B, USMLE Step 1, NCLEX-RN",
+      "prompt": "Why does 100% inspired oxygen FAIL to normalize PaO2 in a true right-to-left anatomic shunt?",
+      "options": [
+        "Oxygen cannot diffuse across alveoli",
+        "Shunted venous blood completely bypasses ventilated alveoli",
+        "Hemoglobin stops binding oxygen",
+        "CO2 blocks alveoli"
+      ],
+      "answerIndex": 1,
+      "answerText": "Shunted venous blood completely bypasses ventilated alveoli",
+      "rationale": "Blood flowing through ventilated units is already ~100% saturated, so it cannot compensate for venous blood bypassing gas exchange."
+    }
+  ]
+}
