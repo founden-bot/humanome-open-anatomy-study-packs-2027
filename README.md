@@ -19,7 +19,13 @@ Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy e
 - [Online Skeleton Labeling Worksheet](https://humanome.co/worksheets/skeleton/online)
 - [A&P 1 Final Exam Study Guide](https://humanome.co/anatomy-physiology-1-final-exam-study-guide)
 - [A&P 2 Final Exam Study Guide](https://humanome.co/anatomy-physiology-2-final-exam-study-guide)
+- [Spring 2027 Pre-Med Anatomy & MCAT Organ Systems Hub](https://humanome.co/pre-med)
+- [Spring 2027 College & Human Biology 3D Lab Hub](https://humanome.co/biology)
+- [Spring 2027 A&P 1, A&P 2 & Nursing Week-1 Start Hub](https://humanome.co/spring-2027)
 - [Pre-Nursing, TEAS 7, HESI A2 & NCLEX Anatomy Hub](https://humanome.co/pre-nursing)
+- [3D Anatomy Apps & Atlas Comparison (Humanome vs Visible Body, Kenhub, Complete Anatomy)](https://humanome.co/alternatives)
+- [Connect Humanome to Claude, Gemini CLI, Cursor & VS Code (14 Free Read-Only MCP Tools)](https://humanome.co/connect)
+- [Spring 2027 Pre-Med, Biology & MCP Index (Markdown)](SPRING-2027-PREMED-BIOLOGY.md) | [JSON](premed-biology-spring-2027.json)
 - [Free Anatomy Anki Decks](https://humanome.co/anatomy-anki-deck)
 - [All 57 Free 2027 Open Study Packs](https://humanome.co/study-packs)
 
