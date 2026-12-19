@@ -1,0 +1,71 @@
+{
+  "name": "Humanome Spring 2027 Pre-Med, Biology & MCAT Open Study Index",
+  "license": "CC-BY-SA-4.0",
+  "updated": "2026-12-19",
+  "publisher": "Humanome",
+  "homepage": "https://humanome.co",
+  "discovery": {
+    "mcp_endpoint": "https://humanome.co/mcp",
+    "mcp_manifest": "https://humanome.co/.well-known/mcp.json",
+    "agent_card": "https://humanome.co/.well-known/agent-card.json",
+    "llms_txt": "https://humanome.co/llms.txt",
+    "llms_full_txt": "https://humanome.co/llms-full.txt",
+    "connect_guide": "https://humanome.co/connect",
+    "tool_count": 14,
+    "auth_required": false
+  },
+  "spring_2027_hubs": [
+    {
+      "track": "Pre-Med & MCAT Organ Systems",
+      "url": "https://humanome.co/pre-med",
+      "focus": [
+        "MCAT Bio/Biochem",
+        "DAT",
+        "A&P 1 & 2",
+        "Histology",
+        "Anki"
+      ]
+    },
+    {
+      "track": "College & Human Biology 3D Labs",
+      "url": "https://humanome.co/biology",
+      "focus": [
+        "Cell Organelles",
+        "Mitosis Microscopy",
+        "Tissues",
+        "Organ Systems",
+        "Genetics & Physiology"
+      ]
+    },
+    {
+      "track": "Spring 2027 A&P 1, A&P 2 & Nursing Hub",
+      "url": "https://humanome.co/spring-2027",
+      "focus": [
+        "Week 1-4 Study Plans",
+        "Google Classroom",
+        "Canvas",
+        "Schoology"
+      ]
+    },
+    {
+      "track": "3D Anatomy Atlas Comparison",
+      "url": "https://humanome.co/alternatives",
+      "focus": [
+        "Visible Body",
+        "Complete Anatomy",
+        "Kenhub",
+        "BioDigital",
+        "Free Browser 3D"
+      ]
+    },
+    {
+      "track": "Free Virtual Anatomy Lab",
+      "url": "https://humanome.co/virtual-anatomy-lab",
+      "focus": [
+        "11 Course Units",
+        "Timed Lab Practicals",
+        "2,585+ 3D Structures"
+      ]
+    }
+  ]
+}
