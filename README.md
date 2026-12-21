@@ -4,6 +4,10 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
+## Year-Round Certifications & International Spotter Exams (Active Dec-Feb)
+
+- **[Year-Round Certification & Global Spotter 3D Study Packs](./YEAR-ROUND-CERTIFICATIONS-AND-GLOBAL-SPOTTERS.md)**: NASM CPT / ACE / CSCS personal training, MBLEx massage therapy, NREMT EMT & Paramedic, Yoga YTT & Pilates, AAPC CPC medical coding, ARRT/ARDMS imaging, UK/Ireland/EU January anatomy spotters & Physikum (M1), and Australia/NZ February Semester 1 & GAMSAT.
+
 ## High-Yield Interactive 3D Practice Routes (Free to Start)
 
 - [Interactive 3D Human Body Explorer](https://humanome.co/) (2,585+ labeled anatomical structures)
