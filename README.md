@@ -103,6 +103,12 @@ Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy e
 | **2027 USMLE Step 1 Gross Anatomy & Nerve Lesion Correlations Pack** | USMLE Step 1, COMLEX Level 1 & Medical School Gross Anatomy | 10 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-usmle-step1-gross-anatomy-clinical-correlations) | [Folder](packs/humanome-2027-usmle-step1-gross-anatomy-clinical-correlations/) |
 | **2027 Vertebral Column, Back Muscles & Lumbar Puncture Levels Pack** | Spring 2027 A&P I, DPT/PA, USMLE Step 1 | 8 | [Open on Humanome](https://humanome.co/study-packs/humanome-2027-vertebral-column-back-muscles-pack) | [Folder](packs/humanome-2027-vertebral-column-back-muscles-pack/) |
 
+## January 2027 30-Day Artist Anatomy Challenge (3D Sculptors, Illustrators & Tattoo Apprentices)
+
+- **Interactive 3D Pose Studio & 30-Day Challenge:** [humanome.co/anatomy-for-artists/30-day-anatomy-challenge](https://humanome.co/anatomy-for-artists/30-day-anatomy-challenge) ([Guide](JANUARY-2027-ARTIST-ANATOMY-CHALLENGE.md))
+- **Importable Trackers:** [Notion / Sheets CSV](artist-anatomy-2027/30-day-anatomy-challenge-2027.csv) · [January 2027 .ics Calendar](artist-anatomy-2027/30-day-anatomy-challenge-2027.ics)
+- **Specialty 3D Workflows:** [Blender/ZBrush/Nomad Sculpt Ecorche](https://humanome.co/anatomy-for-artists/3d-sculpting-ecorche) ([Checklist](artist-anatomy-2027/ecorche-sculpting-checklist.md)) · [Tattoo Placement Anatomy](https://humanome.co/anatomy-for-artists/tattoo-anatomy-reference) ([Guide](artist-anatomy-2027/tattoo-placement-anatomy-guide.md)) · [Medical Illustrators](https://humanome.co/anatomy-for-artists/medical-illustration-reference) · [Free Rigged Blender Skeleton](https://humanome.co/anatomy-for-artists/rigged-skeleton)
+
 ## Citation & License
 
 All structured study tables, JSON datasets, and Anki TSV decks in this repository are released under **CC BY-SA 4.0** for students, educators, OER syllabi, and open medical education tools. Cite as:
