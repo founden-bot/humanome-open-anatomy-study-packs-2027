@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Humanome//January 2027 Artist Anatomy Challenge//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Humanome January 2027 30-Day Artist Anatomy Challenge
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-1@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Anatomy Day 1: Contrapposto weight and pelvic tilt
+DESCRIPTION:Draw ribcage and pelvis as tilted blocks\, then reveal muscles.\nCheckpoint: Standing-leg hip sits higher\; shoulder line tips opposite.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/contrapposto
+URL:https://humanome.co/anatomy-for-artists/poses/contrapposto
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-2@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Anatomy Day 2: Full skeleton proportions in motion
+DESCRIPTION:5 timed 2-minute skeleton gestures from front\, side\, and 3/4 views.\nCheckpoint: Thighbones slant inward toward knees\; shins stand nearly vertical.\nOpen in 3D: https://humanome.co/anatomy-for-artists/skeleton-poses
+URL:https://humanome.co/anatomy-for-artists/skeleton-poses
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-3@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Anatomy Day 3: Skull planes\, jaw angle and ear placement
+DESCRIPTION:Study the head straight ahead\, turned\, and tipped back in 3D.\nCheckpoint: Eyes sit halfway down the head\; ear aligns behind jaw corner.\nOpen in 3D: https://humanome.co/anatomy-for-artists/neck-and-head
+URL:https://humanome.co/anatomy-for-artists/neck-and-head
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-4@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Anatomy Day 4: Spine S-curve and seated balance
+DESCRIPTION:Rotate to side view and trace cervical\, thoracic\, and lumbar curves.\nCheckpoint: Ribcage stays stiff while neck and lower back carry the bend.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/sitting
+URL:https://humanome.co/anatomy-for-artists/poses/sitting
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-5@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Anatomy Day 5: Pelvis landmarks and sit bones
+DESCRIPTION:Locate front iliac points\, greater trochanter\, and sacral triangle.\nCheckpoint: Trochanter sits in a hollow when gluteal muscles tighten.\nOpen in 3D: https://humanome.co/anatomy-for-artists/hips
+URL:https://humanome.co/anatomy-for-artists/hips
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-6@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Anatomy Day 6: Bending forward: hip hinge vs spine curve
+DESCRIPTION:Compare pelvis tilt against hamstring tension in side profile.\nCheckpoint: Pelvis tips over femur heads before lower back rounds.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/bending
+URL:https://humanome.co/anatomy-for-artists/poses/bending
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-7@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Anatomy Day 7: Week 1 review: 15-minute gesture timer
+DESCRIPTION:Run 10 poses at 1 minute each with automatic muscle check.\nCheckpoint: Verify head-over-supporting-foot balance before adding detail.\nOpen in 3D: https://humanome.co/anatomy-for-artists/gesture-drawing-practice
+URL:https://humanome.co/anatomy-for-artists/gesture-drawing-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-8@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Anatomy Day 8: Torso lean\, twist and costal arch
+DESCRIPTION:Sketch the center line from pit of neck through navel in a twist.\nCheckpoint: Compressed flank folds while stretched side stays one long curve.\nOpen in 3D: https://humanome.co/anatomy-for-artists/torso
+URL:https://humanome.co/anatomy-for-artists/torso
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-9@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Anatomy Day 9: Clavicle S-curve and shoulder elevation
+DESCRIPTION:Compare arm hanging\, arm out to side\, and arm raised overhead.\nCheckpoint: One-third of arm elevation comes from scapula rotating on ribs.\nOpen in 3D: https://humanome.co/anatomy-for-artists/shoulders
+URL:https://humanome.co/anatomy-for-artists/shoulders
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-10@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Anatomy Day 10: Arms overhead: chest stretch and armpit walls
+DESCRIPTION:Separate pectoralis front wall from latissimus back wall.\nCheckpoint: Pectoralis flattens and twists cleanly into upper humerus.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/arms-overhead
+URL:https://humanome.co/anatomy-for-artists/poses/arms-overhead
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-11@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Anatomy Day 11: Back anatomy: scapula borders and trapezius
+DESCRIPTION:Inspect rear 3/4 view across arms down\, arms out\, and pulling.\nCheckpoint: Mark C7 at neck base and follow lower scapular angle outward.\nOpen in 3D: https://humanome.co/anatomy-for-artists/back
+URL:https://humanome.co/anatomy-for-artists/back
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-12@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Anatomy Day 12: Arms out: broad back sheet and rear deltoid
+DESCRIPTION:Map trapezius\, infraspinatus\, teres major\, and latissimus overlaps.\nCheckpoint: Lower trapezius overlaps upper border of latissimus dorsi.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/arms-out
+URL:https://humanome.co/anatomy-for-artists/poses/arms-out
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-13@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Anatomy Day 13: Arched back: erector spinae and rib prominence
+DESCRIPTION:Study anterior rib flare alongside posterior spinal groove.\nCheckpoint: Erector spinae form two distinct columns flanking lumbar groove.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/back-arch
+URL:https://humanome.co/anatomy-for-artists/poses/back-arch
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-14@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Anatomy Day 14: Week 2 review: torso and back muscle check
+DESCRIPTION:Pose torso in 3 custom twists and inspect with Lens tool.\nCheckpoint: Verify serratus anterior interlocking with external obliques.\nOpen in 3D: https://humanome.co/anatomy-for-artists/muscle-drawing-reference
+URL:https://humanome.co/anatomy-for-artists/muscle-drawing-reference
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-15@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Anatomy Day 15: Upper arm interlock: deltoid\, biceps\, triceps
+DESCRIPTION:Inspect hanging arm vs flexed arm vs posterior triceps horseshoe.\nCheckpoint: Deltoid inserts halfway down humerus between biceps and triceps.\nOpen in 3D: https://humanome.co/anatomy-for-artists/arms
+URL:https://humanome.co/anatomy-for-artists/arms
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-16@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Anatomy Day 16: Flexed arms and forearm ridge rhythm
+DESCRIPTION:Compare brachioradialis origin above elbow against medial flexors.\nCheckpoint: Outer forearm bulge sits higher than inner bulge.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/double-biceps
+URL:https://humanome.co/anatomy-for-artists/poses/double-biceps
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-17@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Anatomy Day 17: Forearm rotation: supination vs pronation
+DESCRIPTION:Inspect radius crossing ulna and sleeve flow twist.\nCheckpoint: Elbow points align straight when extended\, triangle when bent.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/arms-crossed
+URL:https://humanome.co/anatomy-for-artists/poses/arms-crossed
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-18@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Anatomy Day 18: Hands: palm box\, knuckle arcs and thumb plane
+DESCRIPTION:Draw open back of hand\, relaxed palm\, and closed fist in bone then skin.\nCheckpoint: Knuckles sit on curved arcs\; palm webbing shortens front fingers.\nOpen in 3D: https://humanome.co/anatomy-for-artists/hands
+URL:https://humanome.co/anatomy-for-artists/hands
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-19@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Anatomy Day 19: Legs: quadriceps\, hamstrings and knee box
+DESCRIPTION:Rotate around standing\, bent\, and tiptoe leg positions.\nCheckpoint: Inner vastus medialis teardrop hangs lower than outer vastus lateralis.\nOpen in 3D: https://humanome.co/anatomy-for-artists/legs
+URL:https://humanome.co/anatomy-for-artists/legs
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-20@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Anatomy Day 20: Lunge: weight-bearing thigh and hip stretch
+DESCRIPTION:Compare contracted front quadriceps against stretched rear hip flexors.\nCheckpoint: Kneecap stays tethered to tibia and seats against femur end.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/lunge
+URL:https://humanome.co/anatomy-for-artists/poses/lunge
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-21@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Anatomy Day 21: Feet: inner arch\, outer pad and ankle slant
+DESCRIPTION:Compare medial arch lift against flat lateral edge and Achilles tension.\nCheckpoint: Inner ankle bone sits higher and farther forward than outer ankle bone.\nOpen in 3D: https://humanome.co/anatomy-for-artists/feet
+URL:https://humanome.co/anatomy-for-artists/feet
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-22@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Anatomy Day 22: Walking stride and counter-rotation
+DESCRIPTION:Trace opposite arm-leg swing and engaged rear gastrocnemius.\nCheckpoint: Ribcage and pelvis rotate in opposite directions at mid-stride.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/walking
+URL:https://humanome.co/anatomy-for-artists/poses/walking
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-23@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Anatomy Day 23: Running: knee drive and hamstring fold
+DESCRIPTION:Draw from side and 3/4 front\, then verify with muscle layer.\nCheckpoint: Watch diagonal sartorius line and compressed gluteal fold.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/running
+URL:https://humanome.co/anatomy-for-artists/poses/running
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-24@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Anatomy Day 24: Straight punch: scapula protraction and serratus
+DESCRIPTION:Rotate to ribcage side view as punching shoulder reaches forward.\nCheckpoint: Scapula slides forward around ribs\, revealing serratus anterior.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/punch
+URL:https://humanome.co/anatomy-for-artists/poses/punch
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-25@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Anatomy Day 25: Drawing a bow: push vs pull asymmetry
+DESCRIPTION:Compare straight pushing triceps against retracted pulling scapula.\nCheckpoint: Sternocleidomastoid stands out on the side opposite head turn.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/archer
+URL:https://humanome.co/anatomy-for-artists/poses/archer
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-26@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Anatomy Day 26: Reaching toward camera: overlapping ovals
+DESCRIPTION:Adjust perspective slider from flat to strong to study foreshortening.\nCheckpoint: Hand\, forearm\, upper arm\, and shoulder stack as overlapping volumes.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/reaching-out
+URL:https://humanome.co/anatomy-for-artists/poses/reaching-out
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-27@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Anatomy Day 27: Looking over shoulder: neck twist and back line
+DESCRIPTION:Verify clavicle-to-mastoid strap tension and curved spinal groove.\nCheckpoint: Twist concentrates in cervical and thoracic spine\, not lumbar base.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/looking-back
+URL:https://humanome.co/anatomy-for-artists/poses/looking-back
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-28@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Anatomy Day 28: Crouch and compression folds
+DESCRIPTION:Observe gluteus flattening and widening under deep hip flexion.\nCheckpoint: Thigh and calf flatten against one another under compression.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/squat
+URL:https://humanome.co/anatomy-for-artists/poses/squat
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-29@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Anatomy Day 29: Hero landing: extreme shoulder push and twist
+DESCRIPTION:Match your own action photo or customize pose by dragging dots.\nCheckpoint: Supporting arm drives shoulder upward beside neck.\nOpen in 3D: https://humanome.co/anatomy-for-artists/poses/landing
+URL:https://humanome.co/anatomy-for-artists/poses/landing
+END:VEVENT
+BEGIN:VEVENT
+UID:humanome-artist-2027-day-30@humanome.co
+DTSTAMP:20261225T213000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Anatomy Day 30: Day 30 capstone: 30-minute full class and review
+DESCRIPTION:Complete 30-minute progressive class and compare Day 30 vs Day 1.\nCheckpoint: Check proportions\, overlapping limb curves\, and bony landmarks first.\nOpen in 3D: https://humanome.co/anatomy-for-artists/gesture-drawing-practice
+URL:https://humanome.co/anatomy-for-artists/gesture-drawing-practice
+END:VEVENT
+END:VCALENDAR
