@@ -4,6 +4,14 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
+## Spring 2027 Anatomy Study Stack (Anki, Notion, Quizlet & 25 MCP Tools)
+
+- **[Spring 2027 Anatomy Study Stack Guide (Medical, Nursing, PA & PT)](./SPRING-2027-ANATOMY-STUDY-STACK.md)** | Interactive web builder: **[humanome.co/anatomy-study-stack](https://humanome.co/anatomy-study-stack?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)**
+- **[Free 2027 Notion Anatomy CSV Databases & Live 3D Body Embeds](https://humanome.co/notion-anatomy-template?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)**: [Medical Gross CSV](./notion-templates/medical-gross-anatomy-spring-2027.csv), [Nursing CSV](./notion-templates/nursing-anatomy-spring-2027.csv), [PA-S1 CSV](./notion-templates/pa-s1-anatomy-spring-2027.csv), [DPT/PT CSV](./notion-templates/dpt-pt-anatomy-spring-2027.csv)
+- **[Quizlet-to-3D Anatomy Lab Practical Converter](https://humanome.co/quizlet-to-3d-anatomy?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)** & **[Lab Practical Maker (PDF/Word/Photo)](https://humanome.co/lab-practical-maker)**
+- **[Shared Study Group 3D Quizzes & Missed-Card Anki Export](https://humanome.co/study-group)** (and [3-to-10 person Group Pass](https://humanome.co/groups))
+- **[25 Free Read-Only MCP Tools for Claude, Gemini CLI, Perplexity, Cursor & VS Code](https://humanome.co/connect)** (`https://humanome.co/mcp`, Registry ID `co.humanome/humanome` v1.2.0)
+
 ## Year-Round Certifications & International Spotter Exams (Active Dec-Feb)
 
 - **[Year-Round Certification & Global Spotter 3D Study Packs](./YEAR-ROUND-CERTIFICATIONS-AND-GLOBAL-SPOTTERS.md)**: NASM CPT / ACE / CSCS personal training, MBLEx massage therapy, NREMT EMT & Paramedic, Yoga YTT & Pilates, AAPC CPC medical coding, ARRT/ARDMS imaging, UK/Ireland/EU January anatomy spotters & Physikum (M1), and Australia/NZ February Semester 1 & GAMSAT.
@@ -28,7 +36,7 @@ Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy e
 - [Spring 2027 A&P 1, A&P 2 & Nursing Week-1 Start Hub](https://humanome.co/spring-2027)
 - [Pre-Nursing, TEAS 7, HESI A2 & NCLEX Anatomy Hub](https://humanome.co/pre-nursing)
 - [3D Anatomy Apps & Atlas Comparison (Humanome vs Visible Body, Kenhub, Complete Anatomy)](https://humanome.co/alternatives)
-- [Connect Humanome to Claude, Gemini CLI, Cursor & VS Code (14 Free Read-Only MCP Tools)](https://humanome.co/connect)
+- [Connect Humanome to Claude, Gemini CLI, Cursor & VS Code (25 Free Read-Only MCP Tools)](https://humanome.co/connect)
 - [Spring 2027 Pre-Med, Biology & MCP Index (Markdown)](SPRING-2027-PREMED-BIOLOGY.md) | [JSON](premed-biology-spring-2027.json)
 - [Free Anatomy Anki Decks](https://humanome.co/anatomy-anki-deck)
 - [All 57 Free 2027 Open Study Packs](https://humanome.co/study-packs)
