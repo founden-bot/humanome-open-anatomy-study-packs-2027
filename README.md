@@ -167,3 +167,13 @@ Free interactive 3D anatomy system models with every structure named, derived fr
 ## Additional Zenodo OER Dataset DOI (ES/IT Exam Decks + Clinical CSV Flashcards)
 
 - **DOI `10.5281/zenodo.25663934`:** https://zenodo.org/records/25663934 (Spanish MIR/ENARM & Italian Esame Orale 3D decks + USMLE/UKMLA/MCCQE CSV flashcard datasets)
+## Clinical Licensing 3D Anatomy Flashcard Decks on Knowt (Live Public Sets)
+
+- **USMLE Step 1, PANCE, NCLEX-RN & NPTE Clinical Anatomy 2027 (18 cards):** https://knowt.com/flashcards/910d58ad-e4b9-4492-8b43-c730240f81ea
+- **UKMLA, PLAB & MRCS Part A 3D Anatomy Spotter 2027 (18 cards):** https://knowt.com/flashcards/efc3cc07-eb61-4e7d-92ef-92c4b094e4e7
+- **MCCQE Part I, AMC & Bell-Ringer Clinical Anatomy 2027 (18 cards):** https://knowt.com/flashcards/8d67060a-c693-4a64-9c31-f9a071176a6b
+
+## Spring 2027 Starter Pack + 8 CSV Flashcard Decks on Internet Archive (CC BY-SA 4.0)
+
+- **Spring 2027 Anatomy Lab Practical Pack + 8 CSV Decks:** https://archive.org/details/humanome-spring-2027-anatomy-flashcards-and-lab-practical-pack
+- **Sketchfab 3D Medical Anatomy Systems Collection (6 Systems):** https://sketchfab.com/humanome/collections/human-anatomy-3d-systems-de2a4f53bb6a4a6f9146b5cb0b2bd31e
