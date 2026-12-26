@@ -23,12 +23,11 @@ Every card set pairs with Humanome's browser-based 3D human body (zero install, 
 - **Students (Self-Serve Spring 2027 Semester Pass & Full-Year Pro):** 121 3D quizzes, timed practicals (1,379 structures), custom syllabus lists, and 3D AI tutor at [humanome.co/semester-pass](https://humanome.co/semester-pass) (.95 120-day Semester Pass with zero renewal, or .90/year Full-Year Pro; 3-to-10 student study group passes available at [humanome.co/groups](https://humanome.co/groups)).
 - **Instructors & Departments (Classroom Bundles & LMS Embeds):** 12 free zero-login Canvas/Blackboard/Moodle/Schoology 3D lab embeds at [humanome.co/syllabus-modules](https://humanome.co/syllabus-modules) and self-serve 25-, 60-, and 150-seat Spring 2027 licenses ( to ,794, .96/student, card or Net-30 PO invoice) at [humanome.co/for-instructors](https://humanome.co/for-instructors).
 
-
 ## Permanent OER Mirrors & Direct Anki (.apkg) Packages
 
-- **Zenodo Open Dataset (DOI ):** [zenodo.org/records/25647817](https://zenodo.org/records/25647817) (full ZIP with 8 TSV decks, 3 Anki  packages, and 5 clean 3D labeling plates + JSON answer key)
+- **Zenodo Open Dataset (DOI `10.5281/zenodo.25647817`):** [zenodo.org/records/25647817](https://zenodo.org/records/25647817) (full ZIP with 8 TSV decks, 3 Anki `.apkg` packages, and 5 clean 3D labeling plates + JSON answer key)
 - **Internet Archive Open Mirror:** [archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit](https://archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit)
-- **One-Click Anki  Downloads:**
+- **One-Click Anki `.apkg` Downloads:**
   - [Nursing NCLEX-RN & TEAS 7 Anatomy (30 cards)](./anki-apkg-2027/humanome-nclex-teas-anatomy-2027.apkg)
   - [DPT & NPTE Musculoskeletal, Dermatomes & Special Tests (30 cards)](./anki-apkg-2027/humanome-dpt-npte-msk-dermatomes-2027.apkg)
   - [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (45 cards)](./anki-apkg-2027/humanome-mcat-usmle-clinical-anatomy-2027.apkg)
