@@ -26,3 +26,17 @@
 - **3-to-10 Person Study Group Quizzes & Group Pass:** https://humanome.co/study-group
 - **Multi-Seat University Classroom License Packs (for instructors):** https://humanome.co/for-instructors ($299 for 25 seats, $717 for 60 seats, $1,799 for 150 seats, instant Stripe Invoice + Paid Receipt PDF + `/join` code)
 - **Zero-Login 3D LMS Embeds (12 Syllabus Modules):** https://humanome.co/syllabus-modules
+
+
+## 5-Language Native 3D Anatomy AnkiWeb Decks & Zenodo DataCite OER Packs (Published Dec 26, 2026)
+
+| Language / Market | 3D Exam Room | AnkiWeb Shared Deck | Zenodo DataCite DOI |
+|---|---|---|---|
+| German (DE/AT/CH: Physikum, M1, Testat) | https://humanome.co/de/anatomie-testat | https://ankiweb.net/shared/info/1584779850 | https://zenodo.org/records/25646084 |
+| French (FR/BE/CH: PASS, LAS, IFSI) | https://humanome.co/fr/examen-anatomie | https://ankiweb.net/shared/info/878453457 | https://zenodo.org/records/25646090 |
+| Spanish (ES/LATAM: MIR, EIR, Practicos) | https://humanome.co/es/examen-practico-anatomia | https://ankiweb.net/shared/info/640769012 | https://zenodo.org/records/25646092 |
+| Portuguese (PT/BR: Prova Pratica, ENARE) | https://humanome.co/pt/prova-pratica-anatomia | https://ankiweb.net/shared/info/271611645 | https://zenodo.org/records/25646096 |
+| Italian (IT: Esame Orale di Anatomia) | https://humanome.co/it/esame-orale-anatomia | https://ankiweb.net/shared/info/51705596 | https://zenodo.org/records/25646099 |
+
+- **Internet Archive Multilingual Pack (11 PDFs):** https://archive.org/details/humanome-2027-multilingual-3d-anatomy-practicals-de-fr-es-pt-it
+- **Official MCP Registry (v1.5.0, 28 tools):** https://registry.modelcontextprotocol.io/v0/servers?search=co.humanome
