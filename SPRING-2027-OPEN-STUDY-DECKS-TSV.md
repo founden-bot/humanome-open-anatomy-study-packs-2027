@@ -14,7 +14,14 @@ Open-licensed (**CC BY-SA 4.0**) Spring 2027 study-deck and 3D lab practical eco
 ## Permanent Open Archives & Download Kits
 - **GitHub Release v2027.4 (10 TSV decks = 295 cards, 6 Anki `.apkg` packages = 227 cards, 2 house-styled PDFs):** https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.4
 - **Zenodo Permanent DOI (`10.5281/zenodo.25647817`):** https://zenodo.org/records/25647817
-- **Internet Archive Flipbook & Open Download Mirror:** https://archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit
+- **Internet Archive Flipbook & Open Download Mirror (Starter Pack):** https://archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit
+- **Zenodo Clinical Board Exam DOI (`10.5281/zenodo.25649567`):** https://zenodo.org/record/25649567
+- **Internet Archive Clinical Board Exam Pack (NCLEX, TEAS 7, NPTE, MCAT, PANCE, USMLE):** https://archive.org/details/humanome-spring-2027-clinical-board-anatomy-pack
+- **Zero-Login Canvas, Blackboard & Moodle 3D Lab Embeds:** https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/blob/main/EDUCATOR-LMS-EMBEDS-SPRING-2027.md
+- **OpenStax A&P 2e Spring 2027 Syllabus Modules:** https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/blob/main/SPRING-2027-SYLLABUS-MODULES-OPENSTAX-2E.md
+- **Sketchfab Rigged 3D Human Skeleton (Every Bone Named):** https://sketchfab.com/3d-models/rigged-human-skeleton-every-bone-named-2f1967148a324d58a5b4c5fa2e0c65e8
+- **Free $0+ Starter Pack (PDFs + 5 CSV Decks):** https://humanome.gumroad.com/l/spring-2027-anatomy-starter-pack
+- **Scribd Open Study PDF (Spring 2027 Instructor Syllabus & Zero-Login Canvas, Blackboard & Moodle 3D Anatomy Lab Kit (Humanome)):** https://www.scribd.com/document/1110763883/Spring-2027-Instructor-Syllabus-Zero-Login-Canvas-Blackboard-Moodle-3D-Anatomy-Lab-Kit-Humanome
 
 ## Live AnkiWeb Shared Decks (One-Click Import)
 - [Nursing NCLEX-RN & TEAS 7 High-Yield Anatomy (2027)](https://ankiweb.net/shared/info/390887179) (30 cards)
@@ -29,12 +36,18 @@ Open-licensed (**CC BY-SA 4.0**) Spring 2027 study-deck and 3D lab practical eco
 - [Nursing NCLEX 2027](https://www.studystack.com/flashcard-4772148) (25 cards, 8 auto-generated study games)
 - [PT DPT NPTE 2027](https://www.studystack.com/flashcard-4772149) (25 cards, 8 auto-generated study games)
 - [Pre-Med MCAT 2027](https://www.studystack.com/flashcard-4772150) (25 cards, 8 auto-generated study games)
+- [Muscles OIA Spring27](https://www.studystack.com/flashcard-4772151) (25 cards, 8 auto-generated study games)
+- [A&P II Heart Brain27](https://www.studystack.com/flashcard-4772152) (25 cards, 8 auto-generated study games)
+- [Histology Slides27](https://www.studystack.com/flashcard-4772153) (24 cards, 8 auto-generated study games)
 
 ## Live Knowt Flashcard Sets (Free Quizlet Alternative)
 - [A&P I Lab Practical: Bones & Skull Foramina (2027)](https://knowt.com/flashcards/77befbd7-f868-46f2-9d33-fc01a7eb594f)
 - [Nursing NCLEX-RN & TEAS 7 High-Yield Anatomy (2027)](https://knowt.com/flashcards/ce54018f-63a6-4e21-af5f-e64c3a74e6df)
 - [PT DPT & NPTE Dermatomes, MSK & Special Tests (2027)](https://knowt.com/flashcards/c859c716-594a-4296-bd90-034e3d6cb5da)
 - [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (2027)](https://knowt.com/flashcards/15d30a9f-d433-4a80-af9a-652a1407eada)
+
+## Interactive 3D Map Quizzes (LMS-Embeddable on Educaplay)
+- [Label the Bones of the Skull (3D Lateral View)](https://www.educaplay.com/learning-resources/31909700-label_the_bones_of.html)
 
 ## Included TSV Study Decks (`study-decks-tsv/`, 295 Cards Total)
 - `study-decks-tsv/ap1-bones-landmarks-foramina-2027.tsv` (35 cards)
