@@ -1,42 +1,49 @@
-# Spring 2027 Open Study Decks (TSV for Anki, Quizlet, StudyStack, Knowt, RemNote, Gizmo & Notion)
+# Spring 2027 Human Anatomy & Physiology Open Study Decks (TSV, Anki, StudyStack, Knowt, 3D Plates & OER)
 
-Ten peer-checked, tab-separated (`.tsv`) anatomy, physiology, histology, nursing, physical therapy, and pre-med flashcard decks built for **Spring 2027 lab practicals and board exams**. Import any file directly into Anki, Quizlet, StudyStack, Knowt, RemNote, Gizmo, or Notion (two columns: Term/Prompt and Answer, tab-separated, UTF-8).
+Open-licensed (**CC BY-SA 4.0**) Spring 2027 study-deck and 3D lab practical ecosystem by **Humanome** (https://humanome.co) for college **A&P I & II**, **Nursing (BSN/ABSN, TEAS 7, NCLEX-RN)**, **Physical Therapy (DPT, NPTE)**, **Pre-Med (MCAT)**, **PA (PA-S1/PANCE)**, and **Medical (USMLE Step 1)** cohorts.
 
-| Study Deck | Track | Cards | Download / Raw TSV |
-|---|---|---:|---|
-| **A&P I Lab Practical: Bones, Landmarks & Skull Foramina (Spring 2027)** | Anatomy | 35 | [study-decks-tsv/ap1-bones-landmarks-foramina-2027.tsv](study-decks-tsv/ap1-bones-landmarks-foramina-2027.tsv) |
-| **A&P I & PT Lab Practical: 44 Major Muscles Origins, Insertions, Actions & Nerves** | Anatomy | 44 | [study-decks-tsv/ap1-muscles-oia-innervation-2027.tsv](study-decks-tsv/ap1-muscles-oia-innervation-2027.tsv) |
-| **A&P II Lab Practical: Heart Valves, Vessels, Brain & Cranial Nerves I-XII** | Anatomy | 32 | [study-decks-tsv/ap2-heart-brain-cranial-nerves-2027.tsv](study-decks-tsv/ap2-heart-brain-cranial-nerves-2027.tsv) |
-| **Histology Lab Practical: 4 Primary Tissues, Epithelium, Cartilage & Organ Slides** | Anatomy | 24 | [study-decks-tsv/histology-lab-practical-tissues-organs-2027.tsv](study-decks-tsv/histology-lab-practical-tissues-organs-2027.tsv) |
-| **Nursing NCLEX-RN & TEAS 7 High-Yield Anatomy, Landmarks & Pathophysiology** | Nursing | 30 | [study-decks-tsv/nursing-nclex-teas-anatomy-2027.tsv](study-decks-tsv/nursing-nclex-teas-anatomy-2027.tsv) |
-| **Pre-Med MCAT Organ Systems, Histology & Physiology Rapid Review (2027)** | Biology | 25 | [study-decks-tsv/premed-mcat-organ-systems-histology-2027.tsv](study-decks-tsv/premed-mcat-organ-systems-histology-2027.tsv) |
-| **Physical Therapy (DPT / NPTE) Dermatomes, Myotomes, Nerve Injuries & Special Tests** | Medical | 30 | [study-decks-tsv/pt-dpt-npte-msk-dermatomes-2027.tsv](study-decks-tsv/pt-dpt-npte-msk-dermatomes-2027.tsv) |
-| **USMLE Step 1 Clinical Anatomy: Brachial Plexus, Neurovascular Traps & Hernias** | Medical | 20 | [study-decks-tsv/usmle-step1-clinical-anatomy-2027.tsv](study-decks-tsv/usmle-step1-clinical-anatomy-2027.tsv) |
-| **Medical Terminology: Body Planes, Directional Terms, Prefixes, Roots & Suffixes (2027)** | Pre-Health / Nursing | 30 | [study-decks-tsv/medical-terminology-planes-roots-2027.tsv](study-decks-tsv/medical-terminology-planes-roots-2027.tsv) |
-| **PA-S1 & PANCE Clinical Anatomy: Quadrants, Referred Pain, Landmarks & Murmurs (2027)** | PA / Clinical | 25 | [study-decks-tsv/pa-pance-clinical-anatomy-landmarks-2027.tsv](study-decks-tsv/pa-pance-clinical-anatomy-landmarks-2027.tsv) |
+## Direct 3D Lab Practicals & Self-Serve Spring 2027 Access
+- **Free 3D Labeling Drills:** https://humanome.co/anatomy-diagrams-to-label
+- **Virtual Histology Microscope Lab:** https://humanome.co/virtual-histology-lab
+- **Board Prep Hubs:** [NCLEX & TEAS 7](https://humanome.co/nclex-anatomy) | [DPT & NPTE](https://humanome.co/npte-anatomy) | [MCAT](https://humanome.co/mcat-anatomy) | [USMLE Step 1](https://humanome.co/usmle-anatomy)
+- **Spring 2027 Semester Pass ($49.95 / 120 days, zero renewal) & Full-Year Pro ($59.90/yr):** https://humanome.co/semester-pass
+- **3-to-10 Student Study Group Pass:** https://humanome.co/groups
+- **Instructors & Departments (12 Free Zero-Login Canvas/Blackboard/Moodle 3D Lab Embeds & Classroom Packs $299-$1,794):** https://humanome.co/for-instructors | https://humanome.co/syllabus-modules
+- **MCP Server for Claude, Perplexity, Cursor & VS Code (28 read-only tools, no auth):** https://humanome.co/mcp (docs: https://humanome.co/connect)
 
-## Pair With Interactive 3D Models & Timed Lab Practicals
+## Permanent Open Archives & Download Kits
+- **GitHub Release v2027.4 (10 TSV decks = 295 cards, 6 Anki `.apkg` packages = 227 cards, 2 house-styled PDFs):** https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.4
+- **Zenodo Permanent DOI (`10.5281/zenodo.25647817`):** https://zenodo.org/records/25647817
+- **Internet Archive Flipbook & Open Download Mirror:** https://archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit
 
-Every card set pairs with Humanome's browser-based 3D human body (zero install, works on laptops, iPads, and Chromebooks):
+## Live AnkiWeb Shared Decks (One-Click Import)
+- [Nursing NCLEX-RN & TEAS 7 High-Yield Anatomy (2027)](https://ankiweb.net/shared/info/390887179) (30 cards)
+- [PT DPT & NPTE Dermatomes, MSK & Special Tests (2027)](https://ankiweb.net/shared/info/855117087) (30 cards)
+- [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (2027)](https://ankiweb.net/shared/info/458229830) (45 cards)
+- [A&P I & II Practical: Skull Foramina, Bones, Heart, Brain](https://ankiweb.net/shared/info/71080779) (67 cards)
+- [Medical Terminology, Body Planes & Roots (2027)](https://ankiweb.net/shared/info/1532881874) (30 cards)
+- [PA-S1 & PANCE Clinical Anatomy & Landmarks (2027)](https://ankiweb.net/shared/info/909807079) (25 cards)
 
-- **3D Labeling Drills (Free Starter):** [humanome.co/anatomy-diagrams-to-label](https://humanome.co/anatomy-diagrams-to-label)
-- **Virtual Histology Microscope Slides:** [humanome.co/virtual-histology-lab](https://humanome.co/virtual-histology-lab)
-- **Board Prep Hubs:** [NCLEX & TEAS Anatomy](https://humanome.co/nclex-anatomy) | [DPT & NPTE MSK](https://humanome.co/npte-anatomy) | [MCAT Organ Systems](https://humanome.co/mcat-anatomy) | [USMLE Step 1 Anatomy](https://humanome.co/usmle-anatomy)
-- **Students (Self-Serve Spring 2027 Semester Pass & Full-Year Pro):** 121 3D quizzes, timed practicals (1,379 structures), custom syllabus lists, and 3D AI tutor at [humanome.co/semester-pass](https://humanome.co/semester-pass) (.95 120-day Semester Pass with zero renewal, or .90/year Full-Year Pro; 3-to-10 student study group passes available at [humanome.co/groups](https://humanome.co/groups)).
-- **Instructors & Departments (Classroom Bundles & LMS Embeds):** 12 free zero-login Canvas/Blackboard/Moodle/Schoology 3D lab embeds at [humanome.co/syllabus-modules](https://humanome.co/syllabus-modules) and self-serve 25-, 60-, and 150-seat Spring 2027 licenses ( to ,794, .96/student, card or Net-30 PO invoice) at [humanome.co/for-instructors](https://humanome.co/for-instructors).
+## Live StudyStack Flashcard Decks & Auto-Generated Study Games
+- [A&P I Bones Spring27](https://www.studystack.com/flashcard-4772147) (25 cards, 8 auto-generated study games)
+- [Nursing NCLEX 2027](https://www.studystack.com/flashcard-4772148) (25 cards, 8 auto-generated study games)
+- [PT DPT NPTE 2027](https://www.studystack.com/flashcard-4772149) (25 cards, 8 auto-generated study games)
+- [Pre-Med MCAT 2027](https://www.studystack.com/flashcard-4772150) (25 cards, 8 auto-generated study games)
 
-## Permanent OER Mirrors & Direct Anki (.apkg) Packages
+## Live Knowt Flashcard Sets (Free Quizlet Alternative)
+- [A&P I Lab Practical: Bones & Skull Foramina (2027)](https://knowt.com/flashcards/77befbd7-f868-46f2-9d33-fc01a7eb594f)
+- [Nursing NCLEX-RN & TEAS 7 High-Yield Anatomy (2027)](https://knowt.com/flashcards/ce54018f-63a6-4e21-af5f-e64c3a74e6df)
+- [PT DPT & NPTE Dermatomes, MSK & Special Tests (2027)](https://knowt.com/flashcards/c859c716-594a-4296-bd90-034e3d6cb5da)
+- [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (2027)](https://knowt.com/flashcards/15d30a9f-d433-4a80-af9a-652a1407eada)
 
-- **Zenodo Open Dataset (DOI `10.5281/zenodo.25647817`):** [zenodo.org/records/25647817](https://zenodo.org/records/25647817) (full ZIP with 8 TSV decks, 3 Anki `.apkg` packages, and 5 clean 3D labeling plates + JSON answer key)
-- **Internet Archive Open Mirror:** [archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit](https://archive.org/details/humanome-spring-2027-study-decks-3d-labeling-kit)
-- **One-Click Anki `.apkg` Downloads:**
-  - [Nursing NCLEX-RN & TEAS 7 Anatomy (30 cards)](./anki-apkg-2027/humanome-nclex-teas-anatomy-2027.apkg)
-  - [DPT & NPTE Musculoskeletal, Dermatomes & Special Tests (30 cards)](./anki-apkg-2027/humanome-dpt-npte-msk-dermatomes-2027.apkg)
-  - [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (45 cards)](./anki-apkg-2027/humanome-mcat-usmle-clinical-anatomy-2027.apkg)
-  - [A&P I & II Lab Practical: Skull Foramina, Bone Landmarks, Heart & Brain (67 cards)](./anki-apkg-2027/humanome-ap-foramina-practical-2027.apkg)
-  - [Medical Terminology, Body Planes & Directional Terms (30 cards)](./anki-apkg-2027/humanome-medterm-planes-2027.apkg)
-  - [PA-S1 & PANCE Clinical Anatomy: Quadrants, Landmarks & Murmurs (25 cards)](./anki-apkg-2027/humanome-pa-pance-clinical-anatomy-2027.apkg)
-- **Printable 6-Page Starter Pack PDF (5 Clean 3D Labeling Plates + Answer Keys):** [Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf](./Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf)
-- **Printable 5-Page Clinical Board Quick-Reference PDF (NCLEX-RN/TEAS 7, DPT/NPTE, MCAT, USMLE Step 1):** [Humanome-Spring-2027-Clinical-Board-Anatomy-Quick-Reference.pdf](./Humanome-Spring-2027-Clinical-Board-Anatomy-Quick-Reference.pdf)
-
-Licensed CC BY-SA 4.0 (O-mega Enterprise, Inc. / Humanome). Free to share with classmates and import into courses with attribution to [humanome.co](https://humanome.co).
+## Included TSV Study Decks (`study-decks-tsv/`, 295 Cards Total)
+- `study-decks-tsv/ap1-bones-landmarks-foramina-2027.tsv` (35 cards)
+- `study-decks-tsv/ap1-muscles-oia-innervation-2027.tsv` (44 cards)
+- `study-decks-tsv/ap2-heart-brain-cranial-nerves-2027.tsv` (32 cards)
+- `study-decks-tsv/histology-lab-practical-tissues-organs-2027.tsv` (24 cards)
+- `study-decks-tsv/medical-terminology-planes-roots-2027.tsv` (30 cards)
+- `study-decks-tsv/nursing-nclex-teas-anatomy-2027.tsv` (30 cards)
+- `study-decks-tsv/pa-pance-clinical-anatomy-landmarks-2027.tsv` (25 cards)
+- `study-decks-tsv/premed-mcat-organ-systems-histology-2027.tsv` (25 cards)
+- `study-decks-tsv/pt-dpt-npte-msk-dermatomes-2027.tsv` (30 cards)
+- `study-decks-tsv/usmle-step1-clinical-anatomy-2027.tsv` (20 cards)
