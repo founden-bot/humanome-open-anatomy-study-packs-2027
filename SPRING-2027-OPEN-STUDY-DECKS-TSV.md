@@ -37,5 +37,6 @@ Every card set pairs with Humanome's browser-based 3D human body (zero install, 
   - [Medical Terminology, Body Planes & Directional Terms (30 cards)](./anki-apkg-2027/humanome-medterm-planes-2027.apkg)
   - [PA-S1 & PANCE Clinical Anatomy: Quadrants, Landmarks & Murmurs (25 cards)](./anki-apkg-2027/humanome-pa-pance-clinical-anatomy-2027.apkg)
 - **Printable 6-Page Starter Pack PDF (5 Clean 3D Labeling Plates + Answer Keys):** [Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf](./Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf)
+- **Printable 5-Page Clinical Board Quick-Reference PDF (NCLEX-RN/TEAS 7, DPT/NPTE, MCAT, USMLE Step 1):** [Humanome-Spring-2027-Clinical-Board-Anatomy-Quick-Reference.pdf](./Humanome-Spring-2027-Clinical-Board-Anatomy-Quick-Reference.pdf)
 
 Licensed CC BY-SA 4.0 (O-mega Enterprise, Inc. / Humanome). Free to share with classmates and import into courses with attribution to [humanome.co](https://humanome.co).
