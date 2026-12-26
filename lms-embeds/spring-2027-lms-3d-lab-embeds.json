@@ -1,0 +1,322 @@
+{
+  "schema": "https://humanome.co/schemas/educator-lms-embeds/v1",
+  "title": "Humanome Spring 2027 Zero-Login 3D LMS Lab Embeds & Multi-Seat Classroom License Packs",
+  "publisher": "O-mega Enterprise, Inc. (Humanome)",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "audience": [
+    "University & Community College A&P I / A&P II Instructors",
+    "Nursing (BSN, ABSN, ADN) Lab Coordinators",
+    "Pre-Med, Biology, Gross Anatomy, PA & DPT Faculty"
+  ],
+  "zeroApprovalLmsSupport": [
+    {
+      "id": "canvas",
+      "name": "Canvas",
+      "requiresItApproval": false,
+      "requiresStudentLogin": false,
+      "embedSteps": "Open a Canvas Page -> Edit -> Insert -> Embed (cloud icon), paste the HTML snippet, click Submit, and Save. Works immediately with zero IT or LTI setup.",
+      "linkSteps": "In Canvas Modules -> + -> External URL -> paste the zero-login 3D lab link and check Load in a new tab."
+    },
+    {
+      "id": "blackboard",
+      "name": "Blackboard",
+      "requiresItApproval": false,
+      "requiresStudentLogin": false,
+      "embedSteps": "Ultra: open a Document -> + -> Add HTML -> paste snippet and Save. Original: Build Content -> Item -> HTML (<>) view. Zero vendor approvals needed.",
+      "linkSteps": "In Course Content -> Build Content -> Web Link -> paste the zero-login 3D lab URL into your weekly lab folder."
+    },
+    {
+      "id": "moodle",
+      "name": "Moodle",
+      "requiresItApproval": false,
+      "requiresStudentLogin": false,
+      "embedSteps": "Add an activity or resource -> Page -> open Tools -> Source code (<>), paste the HTML snippet, and Save. If your Moodle strips iframes, use the Direct Zero-Login Link.",
+      "linkSteps": "Add an activity or resource -> URL -> paste the zero-login 3D lab link and set Appearance to New window."
+    },
+    {
+      "id": "schoology",
+      "name": "Schoology",
+      "requiresItApproval": false,
+      "requiresStudentLogin": false,
+      "embedSteps": "Add Materials -> Add Page -> switch editor to HTML (top-right dots) or Insert Content -> Embed -> paste snippet and Create.",
+      "linkSteps": "Add Materials -> Add File/Link/External Tool -> Link -> paste the zero-login 3D lab URL."
+    }
+  ],
+  "classroomLicensePacks": {
+    "checkoutUrl": "https://humanome.co/for-instructors",
+    "departmentsUrl": "https://humanome.co/for-departments",
+    "studentRedemptionUrl": "https://humanome.co/join",
+    "instructorDashboardUrl": "https://humanome.co/app/class",
+    "perStudentTermRate": "$11.96 a student for the Spring term",
+    "unitRateUsd": 11.96,
+    "termLengthDays": 150,
+    "autoRenewal": false,
+    "instructorSeatIncludedFree": true,
+    "instantDownloadableReceiptPdf": true,
+    "stripeInvoiceCreatedAutomatically": true,
+    "shareableStudentAccessCode": true,
+    "net30PoInvoiceSupported": true,
+    "wcagVpatUrl": "https://humanome.co/accessibility",
+    "ferpaRosterPrivacy": "Instructor rosters display student-entered names and quiz scores only, never student email addresses.",
+    "customSeatRange": {
+      "min": 10,
+      "max": 250
+    },
+    "featuredPacks": [
+      {
+        "id": "spring-25",
+        "name": "25-Seat Lab Section License",
+        "studentSeats": 25,
+        "priceUsd": 299,
+        "priceFormatted": "$299",
+        "span": "150 days (full Spring 2027 semester + finals)",
+        "quotePdfUrl": "https://humanome.co/api/department-quote-pdf?pack=spring-25"
+      },
+      {
+        "id": "spring-60",
+        "name": "60-Seat Multi-Section License",
+        "studentSeats": 60,
+        "priceUsd": 717.6,
+        "priceFormatted": "$717.60",
+        "span": "150 days (full Spring 2027 semester + finals)",
+        "quotePdfUrl": "https://humanome.co/api/department-quote-pdf?pack=spring-60"
+      },
+      {
+        "id": "spring-150",
+        "name": "150-Seat Department License",
+        "studentSeats": 150,
+        "priceUsd": 1794,
+        "priceFormatted": "$1,794",
+        "span": "150 days (full Spring 2027 semester + finals)",
+        "quotePdfUrl": "https://humanome.co/api/department-quote-pdf?pack=spring-150"
+      }
+    ]
+  },
+  "zeroLoginModules": [
+    {
+      "id": "directional-terms",
+      "slug": "directional-terms-body-cavities",
+      "label": "Directional Terms, Body Regions & Cavities",
+      "course": "A&P I / Nursing Week 1",
+      "weekRange": "Week 1",
+      "tracks": [
+        "ap1",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Anatomical position, surface regions, serous membranes, thoracic & abdominopelvic quadrants",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/directional-terms-body-cavities?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/directional-terms-body-cavities?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/directional-terms-body-cavities",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/directional-terms-body-cavities?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Directional Terms, Body Regions &amp; Cavities (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/directional-terms-body-cavities?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Directional Terms, Body Regions &amp; Cavities (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/directional-terms-body-cavities?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Directional Terms, Body Regions &amp; Cavities (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "histology-tissues",
+      "slug": "histology-four-tissues",
+      "label": "Microscope Histology: Four Primary Tissues",
+      "course": "A&P I / Pre-Med / Gross",
+      "weekRange": "Weeks 2 to 3",
+      "tracks": [
+        "ap1",
+        "premed"
+      ],
+      "structuresCovered": "Epithelial, connective, muscle, and nervous tissues on real light-microscopy slides",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/histology-four-tissues?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/histology-four-tissues?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/histology-four-tissues",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/histology-four-tissues?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Microscope Histology: Four Primary Tissues (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/histology-four-tissues?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Microscope Histology: Four Primary Tissues (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/histology-four-tissues?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Microscope Histology: Four Primary Tissues (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "axial-skeleton",
+      "slug": "axial-skeleton-skull-spine",
+      "label": "Axial Skeleton: Skull, Foramina, Vertebrae & Thorax",
+      "course": "A&P I / Dental / Pre-Med",
+      "weekRange": "Weeks 4 to 5",
+      "tracks": [
+        "ap1",
+        "premed"
+      ],
+      "structuresCovered": "Cranial & facial bones, skull foramina, C1/C2/thoracic/lumbar vertebrae, sacrum, ribs",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/axial-skeleton-skull-spine",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Axial Skeleton: Skull, Foramina, Vertebrae &amp; Thorax (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Axial Skeleton: Skull, Foramina, Vertebrae &amp; Thorax (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Axial Skeleton: Skull, Foramina, Vertebrae &amp; Thorax (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "appendicular-skeleton",
+      "slug": "appendicular-skeleton-bone-markings",
+      "label": "Appendicular Skeleton & Bone Markings",
+      "course": "A&P I / Nursing / PT",
+      "weekRange": "Weeks 6 to 7",
+      "tracks": [
+        "ap1",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Pectoral/pelvic girdles, humerus/femur/tibia markings, carpals, tarsals, joints",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/appendicular-skeleton-bone-markings",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Appendicular Skeleton &amp; Bone Markings (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Appendicular Skeleton &amp; Bone Markings (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Appendicular Skeleton &amp; Bone Markings (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "skeletal-muscles",
+      "slug": "skeletal-muscles-oia",
+      "label": "Skeletal Muscles: Identification & OIA",
+      "course": "A&P I / Pre-Med / PT",
+      "weekRange": "Weeks 8 to 11",
+      "tracks": [
+        "ap1",
+        "premed"
+      ],
+      "structuresCovered": "Axial & appendicular muscles, rotator cuff, forearm, quadriceps, hamstrings, origin/insertion/action",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/skeletal-muscles-oia",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Skeletal Muscles: Identification &amp; OIA (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Skeletal Muscles: Identification &amp; OIA (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Skeletal Muscles: Identification &amp; OIA (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "brain-cranial-nerves",
+      "slug": "brain-cranial-nerves-senses",
+      "label": "Brain Lobes, Brainstem & Cranial Nerves I to XII",
+      "course": "A&P I / Nursing / Neuro",
+      "weekRange": "Weeks 12 to 15",
+      "tracks": [
+        "ap1",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Cerebral cortex, diencephalon, cerebellum, brainstem, cranial nerves I to XII & foramina",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/brain-cranial-nerves-senses",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Brain Lobes, Brainstem &amp; Cranial Nerves I to XII (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Brain Lobes, Brainstem &amp; Cranial Nerves I to XII (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Brain Lobes, Brainstem &amp; Cranial Nerves I to XII (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "endocrine-blood",
+      "slug": "endocrine-glands-blood-smears",
+      "label": "Endocrine Glands & Blood Cell Identification",
+      "course": "A&P II / Nursing",
+      "weekRange": "Weeks 1 to 2",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Hypothalamus, pituitary, thyroid, parathyroid, adrenal glands, pancreas, RBC/WBC smear ID",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/endocrine-glands-blood-smears",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Endocrine Glands &amp; Blood Cell Identification (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Endocrine Glands &amp; Blood Cell Identification (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Endocrine Glands &amp; Blood Cell Identification (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "heart-cardio",
+      "slug": "heart-chambers-valves-coronary",
+      "label": "Heart Chambers, Valves & Coronary Circulation",
+      "course": "A&P II / Nursing / Pre-Med",
+      "weekRange": "Weeks 3 to 4",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Chambers, tricuspid/mitral/semilunar valves, LAD/LCX/RCA coronaries, great vessels",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/heart-chambers-valves-coronary",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Heart Chambers, Valves &amp; Coronary Circulation (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Heart Chambers, Valves &amp; Coronary Circulation (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Heart Chambers, Valves &amp; Coronary Circulation (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "vessels-lymphatic",
+      "slug": "systemic-arteries-veins",
+      "label": "Systemic Arteries, Veins & Lymphatic System",
+      "course": "A&P II / Nursing / Pre-Med",
+      "weekRange": "Weeks 5 to 6",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Aortic arch branches, Circle of Willis, hepatic portal system, iliac/femoral vessels, lymph nodes",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/systemic-arteries-veins",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Systemic Arteries, Veins &amp; Lymphatic System (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Systemic Arteries, Veins &amp; Lymphatic System (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Systemic Arteries, Veins &amp; Lymphatic System (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "respiratory",
+      "slug": "respiratory-system-airway-lungs",
+      "label": "Respiratory System, Larynx & Bronchial Tree",
+      "course": "A&P II / Nursing / Resp Care",
+      "weekRange": "Weeks 7 to 9",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Nasal cavity, laryngeal cartilages, trachea, primary/lobar bronchi, lung lobes & fissures",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/respiratory-system-airway-lungs",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Respiratory System, Larynx &amp; Bronchial Tree (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Respiratory System, Larynx &amp; Bronchial Tree (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Respiratory System, Larynx &amp; Bronchial Tree (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "digestive",
+      "slug": "digestive-tract-liver-biliary",
+      "label": "Digestive Tract, Liver, Gallbladder & Pancreas",
+      "course": "A&P II / Nursing / Pre-Med",
+      "weekRange": "Weeks 10 to 11",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Stomach regions, GI tract segments, liver lobes, biliary tree, pancreas",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/digestive-tract-liver-biliary?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/digestive-tract-liver-biliary?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/digestive-tract-liver-biliary",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/digestive-tract-liver-biliary?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Digestive Tract, Liver, Gallbladder &amp; Pancreas (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/digestive-tract-liver-biliary?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Digestive Tract, Liver, Gallbladder &amp; Pancreas (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/digestive-tract-liver-biliary?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Digestive Tract, Liver, Gallbladder &amp; Pancreas (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "urinary-reproductive",
+      "slug": "urinary-nephron-reproductive",
+      "label": "Urinary System, Nephron & Reproductive Anatomy",
+      "course": "A&P II / Nursing / Pre-Med",
+      "weekRange": "Weeks 12 to 15",
+      "tracks": [
+        "ap2",
+        "nursing",
+        "premed"
+      ],
+      "structuresCovered": "Renal cortex, pyramids, calyces, pelvis, ureters, bladder trigone, nephron & pelvic organs",
+      "direct3dLabStudyUrl": "https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027",
+      "direct3dLabQuizUrl": "https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=canvas&utm_medium=syllabus&utm_campaign=spring2027&mode=quiz",
+      "printableChecklistUrl": "https://humanome.co/syllabus-modules/urinary-nephron-reproductive",
+      "canvasIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=canvas&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Urinary System, Nephron &amp; Reproductive Anatomy (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "blackboardIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=blackboard&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Urinary System, Nephron &amp; Reproductive Anatomy (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>",
+      "moodleIframeHtml": "<iframe src=\"https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=moodle&utm_medium=embed&utm_campaign=spring2027\" title=\"Humanome Urinary System, Nephron &amp; Reproductive Anatomy (zero-login interactive 3D lab &amp; quiz)\" width=\"100%\" height=\"760\" style=\"border:0;max-width:1100px\" loading=\"lazy\" allowfullscreen></iframe>"
+    }
+  ]
+}
