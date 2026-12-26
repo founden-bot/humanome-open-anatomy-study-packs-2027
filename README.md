@@ -181,6 +181,7 @@ Free interactive 3D anatomy system models with every structure named, derived fr
 
 - **USMLE Step 1, PANCE, NCLEX-RN & NPTE Clinical Anatomy 2027 (18 cards + auto-generated matching/crossword/hangman games):** https://www.studystack.com/flashcard-4772183
 - **UKMLA, PLAB & MRCS Part A 3D Anatomy Spotter 2027 (18 cards + auto-generated study games):** https://www.studystack.com/flashcard-4772184
+- **MCCQE Part I, AMC & Bell-Ringer Clinical Anatomy 2027 (18 cards + auto-generated study games):** https://www.studystack.com/flashcard-4772185
 - **All Humanome StudyStack Decks:** https://www.studystack.com/users/Humanome
 ## 1-Click Installable Anki Decks (.apkg, 709 Cards Across 12 Subdecks, CC BY-SA 4.0)
 
