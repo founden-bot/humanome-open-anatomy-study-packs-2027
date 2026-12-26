@@ -1,6 +1,6 @@
 # Spring 2027 Open Study Decks (TSV for Anki, Quizlet, StudyStack, Knowt, RemNote, Gizmo & Notion)
 
-Eight peer-checked, tab-separated (`.tsv`) anatomy, physiology, histology, nursing, physical therapy, and pre-med flashcard decks built for **Spring 2027 lab practicals and board exams**. Import any file directly into Anki, Quizlet, StudyStack, Knowt, RemNote, Gizmo, or Notion (two columns: Term/Prompt and Answer, tab-separated, UTF-8).
+Ten peer-checked, tab-separated (`.tsv`) anatomy, physiology, histology, nursing, physical therapy, and pre-med flashcard decks built for **Spring 2027 lab practicals and board exams**. Import any file directly into Anki, Quizlet, StudyStack, Knowt, RemNote, Gizmo, or Notion (two columns: Term/Prompt and Answer, tab-separated, UTF-8).
 
 | Study Deck | Track | Cards | Download / Raw TSV |
 |---|---|---:|---|
@@ -12,6 +12,8 @@ Eight peer-checked, tab-separated (`.tsv`) anatomy, physiology, histology, nursi
 | **Pre-Med MCAT Organ Systems, Histology & Physiology Rapid Review (2027)** | Biology | 25 | [study-decks-tsv/premed-mcat-organ-systems-histology-2027.tsv](study-decks-tsv/premed-mcat-organ-systems-histology-2027.tsv) |
 | **Physical Therapy (DPT / NPTE) Dermatomes, Myotomes, Nerve Injuries & Special Tests** | Medical | 30 | [study-decks-tsv/pt-dpt-npte-msk-dermatomes-2027.tsv](study-decks-tsv/pt-dpt-npte-msk-dermatomes-2027.tsv) |
 | **USMLE Step 1 Clinical Anatomy: Brachial Plexus, Neurovascular Traps & Hernias** | Medical | 20 | [study-decks-tsv/usmle-step1-clinical-anatomy-2027.tsv](study-decks-tsv/usmle-step1-clinical-anatomy-2027.tsv) |
+| **Medical Terminology: Body Planes, Directional Terms, Prefixes, Roots & Suffixes (2027)** | Pre-Health / Nursing | 30 | [study-decks-tsv/medical-terminology-planes-roots-2027.tsv](study-decks-tsv/medical-terminology-planes-roots-2027.tsv) |
+| **PA-S1 & PANCE Clinical Anatomy: Quadrants, Referred Pain, Landmarks & Murmurs (2027)** | PA / Clinical | 25 | [study-decks-tsv/pa-pance-clinical-anatomy-landmarks-2027.tsv](study-decks-tsv/pa-pance-clinical-anatomy-landmarks-2027.tsv) |
 
 ## Pair With Interactive 3D Models & Timed Lab Practicals
 
