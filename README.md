@@ -153,3 +153,17 @@ All structured study tables, JSON datasets, and Anki TSV decks in this repositor
   url          = {https://humanome.co/study-packs}
 }
 ```
+## 3D Medical Anatomy System Models on Sketchfab (CC BY-SA 4.0)
+
+Free interactive 3D anatomy system models with every structure named, derived from Z-Anatomy / BodyParts3D (CC BY-SA 4.0) and linked directly to Humanome's browser 3D lab practical quizzes:
+
+- **Human Internal Organs 3D (Heart, Lungs, GI):** https://sketchfab.com/3d-models/human-internal-organs-3d-heart-lungs-gi-894ac637b38f4f60a660d2b87fbd8e7a
+- **Human Cardiovascular System 3D (Heart & Vessels):** https://sketchfab.com/3d-models/human-cardiovascular-system-3d-heart-vessels-26f65b531c4445ecb17c988f0b500c43
+- **Human Nervous System 3D (Brain & Nerves):** https://sketchfab.com/3d-models/human-nervous-system-3d-brain-nerves-d3722949418344eabc2b89ec1097b661
+- **Human Muscular System 3D (Named Muscles):** https://sketchfab.com/3d-models/human-muscular-system-3d-named-muscles-96e9d6e82b4940f0a1ba316e5d99d16b
+- **Human Skeleton 3D Anatomy (All 206 Bones):** https://sketchfab.com/3d-models/human-skeleton-3d-anatomy-all-206-bones-89666643336a4d27bf27ec66f6cd55fb
+- **Human Joints & Ligaments 3D Anatomy:** https://sketchfab.com/3d-models/human-joints-ligaments-3d-anatomy-0bc1c09cde5b4df5b0739410e36f8a86
+
+## Additional Zenodo OER Dataset DOI (ES/IT Exam Decks + Clinical CSV Flashcards)
+
+- **DOI `10.5281/zenodo.25663934`:** https://zenodo.org/records/25663934 (Spanish MIR/ENARM & Italian Esame Orale 3D decks + USMLE/UKMLA/MCCQE CSV flashcard datasets)
