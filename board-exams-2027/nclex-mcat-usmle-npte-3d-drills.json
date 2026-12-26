@@ -1,0 +1,162 @@
+{
+  "title": "2027 Clinical Board Exam 3D Anatomy Study Pack (NCLEX-RN, MCAT, USMLE Step 1, NPTE)",
+  "publisher": "O-mega Enterprise, Inc. (Humanome)",
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://humanome.co",
+  "hubs": {
+    "nclex": "https://humanome.co/nclex-anatomy",
+    "mcat": "https://humanome.co/mcat-anatomy",
+    "usmle": "https://humanome.co/usmle-anatomy",
+    "npte": "https://humanome.co/npte-anatomy",
+    "semester_pass": "https://humanome.co/semester-pass",
+    "study_groups": "https://humanome.co/groups",
+    "classroom_licenses": "https://humanome.co/for-departments#spring-licenses",
+    "open_feeds": "https://humanome.co/anatomy-reference-feeds"
+  },
+  "drills": [
+    {
+      "exam": "NCLEX-RN / NCLEX-PN",
+      "hub_url": "https://humanome.co/nclex-anatomy",
+      "topic": "Heart Valves, Coronary Arteries & Conduction",
+      "blueprint": "Cardiovascular cues & ECG leads",
+      "quiz_3d_url": "https://humanome.co/?quiz=heart-lab-practical&exam=nclex",
+      "practical_pdf_url": "https://humanome.co/practicals/heart-valves-coronaries",
+      "diagnostic_url": "https://humanome.co/cram/nclex-nursing-ap"
+    },
+    {
+      "exam": "NCLEX-RN / NCLEX-PN",
+      "hub_url": "https://humanome.co/nclex-anatomy",
+      "topic": "Cranial Nerves I to XII Bedside Checks",
+      "blueprint": "Neurological & stroke assessment",
+      "quiz_3d_url": "https://humanome.co/?quiz=cranial-nerves&exam=nclex",
+      "practical_pdf_url": "https://humanome.co/practicals/cranial-nerves",
+      "diagnostic_url": "https://humanome.co/cram/nclex-nursing-ap"
+    },
+    {
+      "exam": "NCLEX-RN / NCLEX-PN",
+      "hub_url": "https://humanome.co/nclex-anatomy",
+      "topic": "Lungs, Pleura, Airway & Gas Exchange",
+      "blueprint": "Respiratory distress & thoracentesis",
+      "quiz_3d_url": "https://humanome.co/?quiz=respiratory-system-lab-practical&exam=nclex",
+      "practical_pdf_url": "https://humanome.co/practicals/respiratory-thoracic-wall",
+      "diagnostic_url": "https://humanome.co/cram/nclex-nursing-ap"
+    },
+    {
+      "exam": "NCLEX-RN / NCLEX-PN",
+      "hub_url": "https://humanome.co/nclex-anatomy",
+      "topic": "Nephron, Renal Vessels & Endocrine Feedback",
+      "blueprint": "Fluids, electrolytes & acid-base",
+      "quiz_3d_url": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical&exam=nclex",
+      "practical_pdf_url": "https://humanome.co/practicals/kidney-nephron",
+      "diagnostic_url": "https://humanome.co/cram/nclex-nursing-ap"
+    },
+    {
+      "exam": "MCAT B/B",
+      "hub_url": "https://humanome.co/mcat-anatomy",
+      "topic": "Major Organ Systems & Cavities Overview",
+      "blueprint": "AAMC Category 3B organ integration",
+      "quiz_3d_url": "https://humanome.co/?quiz=major-organs&exam=mcat",
+      "practical_pdf_url": "https://humanome.co/practicals/gi-peritoneum",
+      "diagnostic_url": "https://humanome.co/cram/mcat-organ-systems"
+    },
+    {
+      "exam": "MCAT B/B",
+      "hub_url": "https://humanome.co/mcat-anatomy",
+      "topic": "Kidney, Nephron & Endocrine Feedback Axes",
+      "blueprint": "Excretory & endocrine homeostasis",
+      "quiz_3d_url": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical&exam=mcat",
+      "practical_pdf_url": "https://humanome.co/practicals/kidney-nephron",
+      "diagnostic_url": "https://humanome.co/cram/mcat-organ-systems"
+    },
+    {
+      "exam": "MCAT B/B",
+      "hub_url": "https://humanome.co/mcat-anatomy",
+      "topic": "GI Tract, Liver, Biliary Tree & Pancreas",
+      "blueprint": "Digestive enzymes & hormone cascade",
+      "quiz_3d_url": "https://humanome.co/?quiz=digestive-system-lab-practical&exam=mcat",
+      "practical_pdf_url": "https://humanome.co/practicals/gi-peritoneum",
+      "diagnostic_url": "https://humanome.co/cram/mcat-organ-systems"
+    },
+    {
+      "exam": "MCAT B/B",
+      "hub_url": "https://humanome.co/mcat-anatomy",
+      "topic": "CNS, Brainstem & Autonomic Nervous System",
+      "blueprint": "AAMC Category 3A neurobiology",
+      "quiz_3d_url": "https://humanome.co/?quiz=nervous-system-lab-practical&exam=mcat",
+      "practical_pdf_url": "https://humanome.co/practicals/cranial-nerves",
+      "diagnostic_url": "https://humanome.co/cram/mcat-organ-systems"
+    },
+    {
+      "exam": "USMLE Step 1",
+      "hub_url": "https://humanome.co/usmle-anatomy",
+      "topic": "Brainstem Tracts, Cranial Nerves & Vascular Syndromes",
+      "blueprint": "High-yield neuroanatomy vignettes",
+      "quiz_3d_url": "https://humanome.co/?quiz=nervous-system-lab-practical&exam=usmle",
+      "practical_pdf_url": "https://humanome.co/practicals/cranial-nerves",
+      "diagnostic_url": "https://humanome.co/cram/usmle-step-1-anatomy"
+    },
+    {
+      "exam": "USMLE Step 1",
+      "hub_url": "https://humanome.co/usmle-anatomy",
+      "topic": "Skull Base Foramina & Head/Neck Spaces",
+      "blueprint": "Foramen exits & trauma imaging",
+      "quiz_3d_url": "https://humanome.co/?quiz=skull-markings&exam=usmle",
+      "practical_pdf_url": "https://humanome.co/practicals/bone-markings",
+      "diagnostic_url": "https://humanome.co/cram/usmle-step-1-anatomy"
+    },
+    {
+      "exam": "USMLE Step 1",
+      "hub_url": "https://humanome.co/usmle-anatomy",
+      "topic": "Brachial Plexus & Upper Limb Nerve Lesions",
+      "blueprint": "Musculoskeletal & orthopedic trauma",
+      "quiz_3d_url": "https://humanome.co/?quiz=upper-limb-lab-practical&exam=usmle",
+      "practical_pdf_url": "https://humanome.co/practicals/brachial-plexus",
+      "diagnostic_url": "https://humanome.co/cram/usmle-step-1-anatomy"
+    },
+    {
+      "exam": "USMLE Step 1",
+      "hub_url": "https://humanome.co/usmle-anatomy",
+      "topic": "Mediastinum, Great Vessels & Coronary Circulation",
+      "blueprint": "Thoracic imaging & surgical relations",
+      "quiz_3d_url": "https://humanome.co/?quiz=cardiovascular-system-lab-practical&exam=usmle",
+      "practical_pdf_url": "https://humanome.co/practicals/heart-valves-coronaries",
+      "diagnostic_url": "https://humanome.co/cram/usmle-step-1-anatomy"
+    },
+    {
+      "exam": "NPTE / Physical Therapy",
+      "hub_url": "https://humanome.co/npte-anatomy",
+      "topic": "Full-Body Skeletal Muscles (O/I/A/N)",
+      "blueprint": "Musculoskeletal examination & MMT",
+      "quiz_3d_url": "https://humanome.co/?quiz=muscles-lab-practical&exam=npte",
+      "practical_pdf_url": "https://humanome.co/practicals/upper-limb-muscles",
+      "diagnostic_url": "https://humanome.co/cram/pt-npte-musculoskeletal"
+    },
+    {
+      "exam": "NPTE / Physical Therapy",
+      "hub_url": "https://humanome.co/npte-anatomy",
+      "topic": "Brachial Plexus & Upper Limb Entrapments",
+      "blueprint": "Upper-quarter neuro screen",
+      "quiz_3d_url": "https://humanome.co/?quiz=upper-limb-lab-practical&exam=npte",
+      "practical_pdf_url": "https://humanome.co/practicals/brachial-plexus",
+      "diagnostic_url": "https://humanome.co/cram/pt-npte-musculoskeletal"
+    },
+    {
+      "exam": "NPTE / Physical Therapy",
+      "hub_url": "https://humanome.co/npte-anatomy",
+      "topic": "Lower Limb, Pelvis & Gait Cycle Stabilizers",
+      "blueprint": "Gait analysis & lumbosacral plexus",
+      "quiz_3d_url": "https://humanome.co/?quiz=lower-limb-lab-practical&exam=npte",
+      "practical_pdf_url": "https://humanome.co/practicals/lower-limb-muscles",
+      "diagnostic_url": "https://humanome.co/cram/pt-npte-musculoskeletal"
+    },
+    {
+      "exam": "NPTE / Physical Therapy",
+      "hub_url": "https://humanome.co/npte-anatomy",
+      "topic": "Spinal Cord Tracts, Myotomes & Nerve Roots",
+      "blueprint": "Cervical & lumbar radiculopathy",
+      "quiz_3d_url": "https://humanome.co/?quiz=spinal-cord-lab-practical&exam=npte",
+      "practical_pdf_url": "https://humanome.co/practicals/neuroanatomy-pathways",
+      "diagnostic_url": "https://humanome.co/cram/pt-npte-musculoskeletal"
+    }
+  ]
+}
