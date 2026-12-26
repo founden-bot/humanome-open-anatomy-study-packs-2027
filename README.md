@@ -180,4 +180,17 @@ Free interactive 3D anatomy system models with every structure named, derived fr
 ## Clinical Licensing 3D Anatomy Games & Flashcards on StudyStack
 
 - **USMLE Step 1, PANCE, NCLEX-RN & NPTE Clinical Anatomy 2027 (18 cards + auto-generated matching/crossword/hangman games):** https://www.studystack.com/flashcard-4772183
+- **UKMLA, PLAB & MRCS Part A 3D Anatomy Spotter 2027 (18 cards + auto-generated study games):** https://www.studystack.com/flashcard-4772184
 - **All Humanome StudyStack Decks:** https://www.studystack.com/users/Humanome
+## 1-Click Installable Anki Decks (.apkg, 709 Cards Across 12 Subdecks, CC BY-SA 4.0)
+
+Import directly into Anki Desktop, AnkiMobile, or AnkiDroid with one click (every card links directly to Humanome's interactive 3D browser quizzes):
+
+- **English Clinical Licensing & Spring 2027 Anki Deck (349 cards, 8 subdecks: USMLE/PANCE/NCLEX/NPTE, UKMLA/PLAB/MRCS, MCCQE/AMC, A&P 1/2, Nursing TEAS/NCLEX, DPT/NPTE, Pre-Med MCAT, MedTerm/PA):**
+  - GitHub direct download: [Humanome-2027-Clinical-and-Spring-Anatomy-3D-Deck.apkg](decks/Humanome-2027-Clinical-and-Spring-Anatomy-3D-Deck.apkg)
+  - Zenodo DOI `10.5281/zenodo.25664883`: https://zenodo.org/records/25664883
+  - Internet Archive mirror: https://archive.org/details/humanome-spring-2027-anatomy-flashcards-and-lab-practical-pack
+- **European & Latin American 4-Language 3D Anatomy Anki Deck (360 cards: 90 DE Physikum M1, 90 FR PASS/L.AS/IFSI, 90 ES MIR/ENARM, 90 PT/BR Prova Pratica with Terminologia Anatomica Latin):**
+  - GitHub direct download: [Humanome-2027-Europe-LatAm-3D-Anatomy-Anki-Deck.apkg](decks/Humanome-2027-Europe-LatAm-3D-Anatomy-Anki-Deck.apkg)
+  - Zenodo DOI `10.5281/zenodo.25664946`: https://zenodo.org/records/25664946
+  - Internet Archive mirror: https://archive.org/details/humanome-2027-europe-latam-native-3d-anatomy-exam-decks
