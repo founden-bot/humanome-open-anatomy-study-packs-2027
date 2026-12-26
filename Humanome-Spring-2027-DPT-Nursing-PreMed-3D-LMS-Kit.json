@@ -1,0 +1,89 @@
+{
+  "title": "Humanome Spring 2027 Physical Therapy (DPT), Nursing, Pre-Med and A&P 3D LMS Kit",
+  "license": "CC BY-SA 4.0",
+  "publisher": "Humanome (https://humanome.co)",
+  "classroom_packs_url": "https://humanome.co/for-instructors#spring-licenses",
+  "departments_url": "https://humanome.co/for-departments",
+  "semester_pass_url": "https://humanome.co/semester-pass",
+  "sample_cohorts": {
+    "pt_dpt": "https://humanome.co/course/dpt-oia-spring-2027",
+    "nursing": "https://humanome.co/course/nursing-ap-spring-2027",
+    "pre_med": "https://humanome.co/course/premed-mcat-spring-2027",
+    "ap1": "https://humanome.co/course/ap1-spring-2027",
+    "ap2": "https://humanome.co/course/ap2-spring-2027"
+  },
+  "modules": [
+    {
+      "title": "Axial Skeleton: Skull, Foramina & Spine",
+      "tracks": "A&P I, PT/DPT, Pre-Med",
+      "weeks": "Weeks 4 to 5",
+      "embed_study_url": "https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/axial-skeleton-skull-spine?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/axial-skeleton-skull-spine"
+    },
+    {
+      "title": "Appendicular Skeleton & Bone Markings",
+      "tracks": "A&P I, Nursing, PT/DPT, Pre-Med",
+      "weeks": "Weeks 6 to 7",
+      "embed_study_url": "https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/appendicular-skeleton-bone-markings?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/appendicular-skeleton-bone-markings"
+    },
+    {
+      "title": "Skeletal Muscles: Identification & OIA",
+      "tracks": "A&P I, PT/DPT, Pre-Med",
+      "weeks": "Weeks 8 to 11",
+      "embed_study_url": "https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/skeletal-muscles-oia?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/skeletal-muscles-oia"
+    },
+    {
+      "title": "Brain Lobes, Brainstem & Cranial Nerves I to XII",
+      "tracks": "A&P I, Nursing, PT/DPT, Pre-Med",
+      "weeks": "Weeks 12 to 15",
+      "embed_study_url": "https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/brain-cranial-nerves-senses?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/brain-cranial-nerves-senses"
+    },
+    {
+      "title": "Heart Chambers, Valves & Coronary Vessels",
+      "tracks": "A&P II, Nursing, PT/DPT, Pre-Med",
+      "weeks": "Weeks 3 to 4",
+      "embed_study_url": "https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/heart-chambers-valves-coronary?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/heart-chambers-valves-coronary"
+    },
+    {
+      "title": "Systemic Arteries, Veins & Lymphatic",
+      "tracks": "A&P II, Nursing, PT/DPT, Pre-Med",
+      "weeks": "Weeks 5 to 6",
+      "embed_study_url": "https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/systemic-arteries-veins?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/systemic-arteries-veins"
+    },
+    {
+      "title": "Respiratory System, Larynx & Bronchial Tree",
+      "tracks": "A&P II, Nursing, PT/DPT, Pre-Med",
+      "weeks": "Weeks 7 to 9",
+      "embed_study_url": "https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/respiratory-system-airway-lungs?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/respiratory-system-airway-lungs"
+    },
+    {
+      "title": "Endocrine Glands & Blood Cell Smears",
+      "tracks": "A&P II, Nursing, Pre-Med",
+      "weeks": "Weeks 1 to 2",
+      "embed_study_url": "https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/endocrine-glands-blood-smears?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/endocrine-glands-blood-smears"
+    },
+    {
+      "title": "Urinary System, Nephron & Reproductive",
+      "tracks": "A&P II, Nursing, Pre-Med",
+      "weeks": "Weeks 12 to 15",
+      "embed_study_url": "https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=canvas&utm_medium=syllabus",
+      "embed_quiz_url": "https://humanome.co/embed/lab/urinary-nephron-reproductive?utm_source=canvas&utm_medium=syllabus&mode=quiz",
+      "syllabus_module_url": "https://humanome.co/syllabus-modules/urinary-nephron-reproductive"
+    }
+  ]
+}
