@@ -4,7 +4,7 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
-- **[Spring 2027 Zero-Login 3D LMS Lab Embeds & Multi-Seat Classroom Licenses (Canvas, Blackboard, Moodle)](./SPRING-2027-INSTRUCTOR-LMS-3D-LABS.md)** — 12 zero-login `/embed/lab/*` 3D study & quiz links requiring zero IT/LTI approval plus self-serve Stripe multi-seat classroom packs ($11.96/student for 150 days, instant Paid Receipt PDF, `/join` student access codes).
+- **[Spring 2027 Zero-Login 3D LMS Lab Embeds & Multi-Seat Classroom Licenses (Canvas, Blackboard, Moodle)](./SPRING-2027-INSTRUCTOR-LMS-3D-LABS.md):** 12 zero-login `/embed/lab/*` 3D study & quiz links requiring zero IT/LTI approval plus self-serve Stripe multi-seat classroom packs ($11.96/student for 150 days, instant Paid Receipt PDF, `/join` student access codes).
 
 ## Spring 2027 Anatomy Study Stack (Anki, Notion, Quizlet & 25 MCP Tools)
 
