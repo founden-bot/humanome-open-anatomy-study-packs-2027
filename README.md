@@ -177,3 +177,7 @@ Free interactive 3D anatomy system models with every structure named, derived fr
 
 - **Spring 2027 Anatomy Lab Practical Pack + 8 CSV Decks:** https://archive.org/details/humanome-spring-2027-anatomy-flashcards-and-lab-practical-pack
 - **Sketchfab 3D Medical Anatomy Systems Collection (6 Systems):** https://sketchfab.com/humanome/collections/human-anatomy-3d-systems-de2a4f53bb6a4a6f9146b5cb0b2bd31e
+## Clinical Licensing 3D Anatomy Games & Flashcards on StudyStack
+
+- **USMLE Step 1, PANCE, NCLEX-RN & NPTE Clinical Anatomy 2027 (18 cards + auto-generated matching/crossword/hangman games):** https://www.studystack.com/flashcard-4772183
+- **All Humanome StudyStack Decks:** https://www.studystack.com/users/Humanome
