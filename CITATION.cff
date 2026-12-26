@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use these open 3D human anatomy study packs, flashcards, or lab practical decks in a course syllabus, study guide, or curriculum, please cite them as below."
+type: dataset
+title: "Humanome 2027 Open 3D Human Anatomy Study Packs, Clinical Licensing Spotter Decks, and Anki Flashcards"
+authors:
+  - name: "Humanome Atlas Team"
+    website: "https://humanome.co"
+version: "2027.9"
+date-released: "2026-12-26"
+license: "CC-BY-SA-4.0"
+url: "https://humanome.co/spring-2027"
+repository-code: "https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027"
+doi: "10.5281/zenodo.25662592"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25662592"
+    description: "English Clinical Licensing 3D Anatomy Spotter Decks (USMLE, PANCE, NCLEX, NPTE, UKMLA, PLAB, MRCS, MCCQE, AMC)"
+  - type: doi
+    value: "10.5281/zenodo.25662625"
+    description: "European & Brazilian Native-Language 3D Anatomy Exam Decks (DE Physikum, FR PASS/L.AS/IFSI, PT/BR Prova Pratica)"
+  - type: doi
+    value: "10.5281/zenodo.25663934"
+    description: "Spanish MIR/ENARM & Italian Esame Orale 3D Decks plus Clinical Licensing CSV Dataset"
+  - type: doi
+    value: "10.5281/zenodo.25664883"
+    description: "One-Click 349-Card English Clinical Licensing & Spring 2027 Anki Deck (.apkg)"
+  - type: doi
+    value: "10.5281/zenodo.25664946"
+    description: "One-Click 360-Card 4-Language European & LatAm 3D Anatomy Anki Deck (.apkg)"
+keywords:
+  - human anatomy
+  - 3D anatomy
+  - anatomy lab practical
+  - USMLE
+  - UKMLA
+  - PLAB
+  - MRCS
+  - MCCQE
+  - NCLEX
+  - PANCE
+  - NPTE
+  - Physikum
+  - Anki
+  - open educational resources
