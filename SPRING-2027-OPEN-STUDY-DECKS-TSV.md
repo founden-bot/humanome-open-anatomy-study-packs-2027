@@ -31,5 +31,7 @@ Every card set pairs with Humanome's browser-based 3D human body (zero install, 
   - [Nursing NCLEX-RN & TEAS 7 Anatomy (30 cards)](./anki-apkg-2027/humanome-nclex-teas-anatomy-2027.apkg)
   - [DPT & NPTE Musculoskeletal, Dermatomes & Special Tests (30 cards)](./anki-apkg-2027/humanome-dpt-npte-msk-dermatomes-2027.apkg)
   - [Pre-Med MCAT & USMLE Step 1 Clinical Anatomy (45 cards)](./anki-apkg-2027/humanome-mcat-usmle-clinical-anatomy-2027.apkg)
+  - [A&P I & II Lab Practical: Skull Foramina, Bone Landmarks, Heart & Brain (67 cards)](./anki-apkg-2027/humanome-ap-foramina-practical-2027.apkg)
+- **Printable 6-Page Starter Pack PDF (5 Clean 3D Labeling Plates + Answer Keys):** [Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf](./Humanome-Spring-2027-Anatomy-Study-Decks-and-3D-Plates-Starter-Pack.pdf)
 
 Licensed CC BY-SA 4.0 (O-mega Enterprise, Inc. / Humanome). Free to share with classmates and import into courses with attribution to [humanome.co](https://humanome.co).
