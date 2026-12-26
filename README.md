@@ -4,6 +4,7 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
+- **[Spring 2027 Importable Study Decks (8 TSV Decks, 240 Cards + 3 One-Click Anki .apkg Files)](./SPRING-2027-OPEN-STUDY-DECKS-TSV.md):** Ready-to-import decks for Anki, Quizlet, StudyStack, Knowt, RemNote, and Gizmo covering A&P I Bones & Foramina, 44 Major Muscles O/I/A, A&P II Heart/Brain/Cranial Nerves, Histology, plus direct Anki `.apkg` downloads for [Nursing NCLEX & TEAS 7](./anki-apkg-2027/humanome-nclex-teas-anatomy-2027.apkg), [DPT / NPTE Dermatomes & MSK](./anki-apkg-2027/humanome-dpt-npte-msk-dermatomes-2027.apkg), and [Pre-Med MCAT & USMLE Step 1](./anki-apkg-2027/humanome-mcat-usmle-clinical-anatomy-2027.apkg).
 - **[Spring 2027 Zero-Login 3D LMS Lab Embeds & Multi-Seat Classroom Licenses (Canvas, Blackboard, Moodle)](./SPRING-2027-INSTRUCTOR-LMS-3D-LABS.md):** 12 zero-login `/embed/lab/*` 3D study & quiz links requiring zero IT/LTI approval plus self-serve Stripe multi-seat classroom packs ($11.96/student for 150 days, instant Paid Receipt PDF, `/join` student access codes).
 
 ## Spring 2027 Zero-Login 3D LMS Lab Embeds, Classroom Packs & January Clinical Board Prep
