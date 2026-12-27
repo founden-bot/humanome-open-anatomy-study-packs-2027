@@ -196,10 +196,13 @@ Free interactive 3D anatomy system models with every structure named, derived fr
 - **UKMLA, PLAB & MRCS Part A 3D Anatomy Spotter 2027 (18 cards + auto-generated study games):** https://www.studystack.com/flashcard-4772184
 - **MCCQE Part I, AMC & Bell-Ringer Clinical Anatomy 2027 (18 cards + auto-generated study games):** https://www.studystack.com/flashcard-4772185
 - **All Humanome StudyStack Decks:** https://www.studystack.com/users/Humanome
-## 1-Click Installable Anki Decks (.apkg, 709 Cards Across 12 Subdecks, CC BY-SA 4.0)
+## 1-Click Installable Anki Decks (.apkg, 891 Cards Across 20 Subdecks, CC BY-SA 4.0)
 
 Import directly into Anki Desktop, AnkiMobile, or AnkiDroid with one click (every card links directly to Humanome's interactive 3D browser quizzes):
 
+- **Clinical Anatomy Cases (182 cases, 8 regions, for USMLE, COMLEX, PANCE, NPTE, NCLEX, UKMLA, MRCS Part A and MCCQE):** a patient, a sign or a needle to place, four options, the answer with its reason, and on 175 cards the structure lit on a 3D body. No exam board made or checked this deck.
+  - GitHub direct download: [Humanome-Clinical-Anatomy-Cases-3D-Anki-Deck.apkg](decks/Humanome-Clinical-Anatomy-Cases-3D-Anki-Deck.apkg)
+  - AnkiWeb: https://ankiweb.net/shared/info/1972675841 (public from 28 December 2026)
 - **English Clinical Licensing & Spring 2027 Anki Deck (349 cards, 8 subdecks: USMLE/PANCE/NCLEX/NPTE, UKMLA/PLAB/MRCS, MCCQE/AMC, A&P 1/2, Nursing TEAS/NCLEX, DPT/NPTE, Pre-Med MCAT, MedTerm/PA):**
   - GitHub direct download: [Humanome-2027-Clinical-and-Spring-Anatomy-3D-Deck.apkg](decks/Humanome-2027-Clinical-and-Spring-Anatomy-3D-Deck.apkg)
   - Zenodo DOI `10.5281/zenodo.25664883`: https://zenodo.org/records/25664883
