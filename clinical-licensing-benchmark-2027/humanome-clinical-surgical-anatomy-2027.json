@@ -1,0 +1,988 @@
+{
+  "schema": "https://humanome.co/schemas/clinical-licensing-anatomy/v1",
+  "name": "Humanome Winter & Q1 2027 Clinical Licensing Anatomy Reference Dataset",
+  "publisher": "O-mega Enterprise, Inc. (Humanome)",
+  "website": "https://humanome.co",
+  "hubUrl": "https://humanome.co/clinical-licensing-anatomy",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseName": "CC BY-SA 4.0",
+  "mcpEndpoint": "https://humanome.co/mcp",
+  "mcpTool": "get_clinical_licensing_pathway",
+  "counts": {
+    "cohorts": 9,
+    "localizationAnswers": 36,
+    "viscerosomaticRows": 10,
+    "surgicalLandmarkRows": 8,
+    "internationalWinterRooms": 7
+  },
+  "cohorts": [
+    {
+      "id": "usmle-comlex",
+      "badge": "USMLE Step 1 / COMLEX",
+      "name": "Medical Licensing: USMLE Step 1 & COMLEX Level 1",
+      "regionNote": "US & International MDs/DOs",
+      "windowLabel": "Year-round & Winter/Q1 dedicated blocks",
+      "summary": "Master clinical anatomy vignettes that decide pass/fail margins: brachial plexus nerve injuries, skull base foramina, brainstem vascular syndromes, and retroperitoneal structures.",
+      "hubUrl": "https://humanome.co/usmle-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=nervous-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy",
+      "highYieldSystems": [
+        "Brachial & lumbosacral plexus lesions",
+        "Skull base foramina & cavernous sinus",
+        "Brainstem Rule of 4s vascular territories",
+        "Mediastinum, retroperitoneum & pelvic ligaments"
+      ]
+    },
+    {
+      "id": "pance-panre",
+      "badge": "PA / PANCE & PANRE",
+      "name": "Physician Assistant Licensing: PANCE & PANRE",
+      "regionNote": "US & International PAs",
+      "windowLabel": "Dec/Jan graduating cohorts & Q1 exam dates",
+      "summary": "Connect organ-system PANCE blueprint items (Cardiology 11%, Pulmonary 9%, MSK 8%, GI 8%, Neuro 7%) directly to rotatable 3D anatomy, coronary perfusion, joint exams, and cranial nerves.",
+      "hubUrl": "https://humanome.co/pance-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/cardiovascular",
+      "highYieldSystems": [
+        "Coronary territories, AV node & heart murmurs",
+        "Thoracic outlet, chest tube & airway landmarks",
+        "Orthopedic joint tests (rotator cuff, ACL/meniscus, carpal tunnel)",
+        "Abdominal quadrants, biliary tree & cranial nerve checks"
+      ]
+    },
+    {
+      "id": "nclex-rn",
+      "badge": "NCLEX-RN / Nursing",
+      "name": "Nursing Licensure: Next Gen NCLEX-RN, TEAS 7 & HESI A2",
+      "regionNote": "US, Canada & International RNs",
+      "windowLabel": "Year-round & January licensure testing",
+      "summary": "Tie bedside nursing assessment directly to 3D organ anatomy: valve auscultation spots, aspiration airway geometry, cranial nerve swallow safety, and renal/endocrine fluid balance.",
+      "hubUrl": "https://humanome.co/nclex-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=heart-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax",
+      "highYieldSystems": [
+        "APE To Man heart valve auscultation landmarks",
+        "Right main bronchus aspiration & lung lobes",
+        "CN IX/X swallow safety & CN XII tongue deviation",
+        "Nephron diuretic sites & RAAS blood pressure anatomy"
+      ]
+    },
+    {
+      "id": "npte-pt",
+      "badge": "PT / NPTE",
+      "name": "Physical Therapy Licensing: NPTE Musculoskeletal & Neuro",
+      "regionNote": "US, Canada & International PTs",
+      "windowLabel": "January 2027 NPTE sitting & Q1 prep",
+      "summary": "Lock in musculoskeletal O/I/A/I, peripheral nerve entrapments, myotomes, dermatomes, gait deviations, and joint arthrokinematics on the 3D body before January NPTE exam day.",
+      "hubUrl": "https://humanome.co/npte-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=muscles-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/muscular-system",
+      "highYieldSystems": [
+        "171 skeletal muscles: origin, insertion, action, innervation",
+        "Trendelenburg, foot drop, scapular winging & nerve palsies",
+        "Upper & lower limb myotomes, dermatomes & reflexes",
+        "Rotator cuff, hip deep-six & knee ligament anatomy"
+      ]
+    },
+    {
+      "id": "inbde-nbdhe",
+      "badge": "Dental / INBDE & NBDHE",
+      "name": "Dental & Hygiene Boards: INBDE, NBDHE & Local Anesthesia",
+      "regionNote": "US, Canada & International Dental",
+      "windowLabel": "Year-round & Winter/Q1 board windows",
+      "summary": "Inspect 148 isolated head-and-neck 3D cadaver structures with see-through skull and mandible layers: trigeminal nerve blocks (IAN, PSA, mental), TMJ/mastication, foramina, and fascial spaces.",
+      "hubUrl": "https://humanome.co/dental-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=head-neck-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck",
+      "highYieldSystems": [
+        "Trigeminal V2/V3 branches & local anesthesia target foramina",
+        "Mandibular lingula, pterygomandibular space & IAN block",
+        "Muscles of mastication & TMJ articular disc mechanics",
+        "Skull foramina, cavernous sinus & deep neck infection spaces"
+      ]
+    },
+    {
+      "id": "ukmla-plab-mrcs",
+      "badge": "UKMLA / PLAB / MRCS",
+      "name": "UK & Ireland Licensing: UKMLA, PLAB 1/2, MRCS Part A & Jan Spotters",
+      "regionNote": "United Kingdom & Ireland (GBP / EUR)",
+      "windowLabel": "January 2027 MRCS Part A, UKMLA & MBBS Spotters",
+      "summary": "Built for UK and Irish medical graduates and IMG doctors sitting January MBBS spotters, UKMLA Applied Knowledge Test, PLAB 1/2, and MRCS Part A surgical anatomy (with GBP/EUR Stripe checkout).",
+      "hubUrl": "https://humanome.co/ukmla-plab-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test",
+      "highYieldSystems": [
+        "Surgical triangles, inguinal/femoral canal & hernias (MRCS)",
+        "Upper & lower limb nerve palsies, anatomical snuffbox & scaphoid",
+        "Thoracic mediastinum, recurrent laryngeal nerve & root of neck",
+        "Timed 60-second MBBS anatomy spotter stations across 9 regions"
+      ]
+    },
+    {
+      "id": "mccqe-amc-gamsat",
+      "badge": "MCCQE / AMC / GAMSAT",
+      "name": "Canada & Australia/NZ: MCCQE Part I, AMC MCQ & GAMSAT",
+      "regionNote": "Canada, Australia & New Zealand (CAD / AUD)",
+      "windowLabel": "Q1 2027 MCCQE, monthly AMC MCQ & March GAMSAT",
+      "summary": "High-yield clinical anatomy localization and bell-ringer/spotter drills for Canadian MCCQE Part I candidates, Australian AMC CAT MCQ doctors, and February/March GAMSAT & Southern Hemisphere intakes.",
+      "hubUrl": "https://humanome.co/mccqe-amc-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=lower-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-bell-ringer",
+      "highYieldSystems": [
+        "Acute abdomen localization, retroperitoneal organs & portal hypertension",
+        "Lower limb vascular/nerve traps & compartment syndrome anatomy",
+        "Neurovascular cranial nerve & stroke localizations (MCCQE / AMC)",
+        "GAMSAT organ-system physiology & timed Canadian bell-ringers"
+      ]
+    },
+    {
+      "id": "mrcs-part-a",
+      "badge": "MRCS Part A Surgical",
+      "name": "Surgical Anatomy: Royal College of Surgeons MRCS Part A",
+      "regionNote": "UK, Ireland & Commonwealth (GBP / EUR / AUD)",
+      "windowLabel": "January, April & September 2027 sittings",
+      "summary": "Targeted for surgical trainees sitting MRCS Part A Paper 1 (Applied Basic Sciences), where clinical and operative anatomy decides the pass mark: neck triangles, inguinal and femoral canals, Calot triangle, thyroid nerves, and limb neurovascular bundles.",
+      "hubUrl": "https://humanome.co/ukmla-plab-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck",
+      "highYieldSystems": [
+        "Posterior triangle of the neck & spinal accessory nerve (CN XI)",
+        "Hesselbach triangle, inguinal canal & femoral ring hernias",
+        "Calot cystohepatic triangle, cystic artery & portal triad",
+        "Recurrent vs external laryngeal nerves in thyroidectomy"
+      ]
+    },
+    {
+      "id": "comlex-omm",
+      "badge": "COMLEX Level 1 / OMM",
+      "name": "Osteopathic Boards: COMLEX Level 1 Viscerosomatic & Autonomic Anatomy",
+      "regionNote": "US Osteopathic Medical Students (Year-Round)",
+      "windowLabel": "Year-round NBOME testing windows",
+      "summary": "Master the exact sympathetic viscerosomatic spinal levels (T1-L2), cranial and sacral parasympathetic pathways, splanchnic ganglia, and peripheral entrapment anatomy tested on COMLEX Level 1.",
+      "hubUrl": "https://humanome.co/usmle-anatomy",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=nervous-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy",
+      "highYieldSystems": [
+        "Sympathetic viscerosomatic levels (Heart T1-T5, Foregut T5-T9, Midgut T10-T11, Hindgut T12-L2)",
+        "Parasympathetic cranial ganglia (CN III, VII, IX, X) & pelvic splanchnics (S2-S4)",
+        "Splanchnic nerves & prevertebral ganglia (celiac, SMA, IMA)",
+        "Thoracic outlet, carpal/cubital tunnel & fibular neck entrapments"
+      ]
+    }
+  ],
+  "viscerosomaticAutonomicMap": [
+    {
+      "organ": "Head & Neck",
+      "sympatheticLevels": "T1-T4",
+      "splanchnicGanglion": "Superior cervical ganglion",
+      "parasympathetic": "CN III, VII, IX, X",
+      "clinicalLandmark": "Horner triad (ptosis, miosis, anhidrosis)",
+      "quizSetId": "cranial-nerves",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves"
+    },
+    {
+      "organ": "Heart",
+      "sympatheticLevels": "T1-T5",
+      "splanchnicGanglion": "Cervical & upper thoracic ganglia",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Left T1-T4 paraspinal findings & medial arm pain",
+      "quizSetId": "heart-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=heart-lab-practical"
+    },
+    {
+      "organ": "Lungs & Bronchi",
+      "sympatheticLevels": "T2-T7",
+      "splanchnicGanglion": "Pulmonary plexus",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Sympathetic bronchodilation vs vagal constriction",
+      "quizSetId": "respiratory-system-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=respiratory-system-lab-practical"
+    },
+    {
+      "organ": "Esophagus (lower)",
+      "sympatheticLevels": "T2-T8",
+      "splanchnicGanglion": "Thoracic / celiac plexus",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Mid-thoracic substernal visceral referral",
+      "quizSetId": "digestive-system-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical"
+    },
+    {
+      "organ": "Foregut (Stomach, Liver, Gallbladder, Pancreas, Spleen)",
+      "sympatheticLevels": "T5-T9",
+      "splanchnicGanglion": "Greater splanchnic -> Celiac ganglion",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Right T5-T9 (liver/GB); Left T5-T9 (stomach/spleen)",
+      "quizSetId": "digestive-system-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical"
+    },
+    {
+      "organ": "Midgut (Distal Duodenum to Proximal 2/3 Transverse Colon)",
+      "sympatheticLevels": "T10-T11",
+      "splanchnicGanglion": "Lesser splanchnic -> Superior mesenteric ganglion",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Periumbilical T10 early appendicitis pain",
+      "quizSetId": "digestive-system-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical"
+    },
+    {
+      "organ": "Appendix & Cecum",
+      "sympatheticLevels": "T10-T12 (Right)",
+      "splanchnicGanglion": "Lesser / least splanchnic -> SMA ganglion",
+      "parasympathetic": "Vagus nerve (CN X)",
+      "clinicalLandmark": "Right T12 somatic dysfunction & McBurney point",
+      "quizSetId": "digestive-system-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical"
+    },
+    {
+      "organ": "Kidneys & Upper Ureters",
+      "sympatheticLevels": "T10-T11",
+      "splanchnicGanglion": "Least splanchnic -> Aorticorenal ganglion",
+      "parasympathetic": "Vagus (kidney) / S2-S4 (lower ureter)",
+      "clinicalLandmark": "CVA tenderness & T10-L2 loin-to-groin referral",
+      "quizSetId": "endocrine-urinary-reproductive-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
+    },
+    {
+      "organ": "Adrenal Medulla",
+      "sympatheticLevels": "T8-T10 (Direct)",
+      "splanchnicGanglion": "Direct preganglionic (no postganglionic synapse)",
+      "parasympathetic": "None",
+      "clinicalLandmark": "Chromaffin cells act as modified postganglionic neurons",
+      "quizSetId": "endocrine-urinary-reproductive-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
+    },
+    {
+      "organ": "Hindgut (Splenic Flexure to Rectum) & Pelvic Organs",
+      "sympatheticLevels": "T12-L2",
+      "splanchnicGanglion": "Lumbar splanchnics -> IMA & hypogastric plexuses",
+      "parasympathetic": "Pelvic splanchnics (S2-S4)",
+      "clinicalLandmark": "Splenic flexure marks CN X to S2-S4 handoff",
+      "quizSetId": "endocrine-urinary-reproductive-lab-practical",
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
+    }
+  ],
+  "surgicalLandmarksTable": [
+    {
+      "region": "Posterior Triangle of Neck",
+      "boundaries": "Anterior: SCM; Posterior: Trapezius; Inferior: Middle third of clavicle",
+      "keyStructures": "Spinal accessory nerve (CN XI), brachial plexus trunks, subclavian artery (3rd part)",
+      "surgicalTrap": "Superficial CN XI injury during lymph node biopsy paralyzes trapezius",
+      "spotTestHref": "/anatomy-spot-test/head-and-neck",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "region": "Carotid Triangle",
+      "boundaries": "Superior: Posterior belly digastric; Anterior: Superior belly omohyoid; Posterior: SCM",
+      "keyStructures": "Carotid bifurcation, internal jugular vein, CN X, CN XII, ansa cervicalis",
+      "surgicalTrap": "Carotid sinus baroreceptor reflex (CN IX afferent) triggered during dissection",
+      "spotTestHref": "/anatomy-spot-test/head-and-neck",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "region": "Hesselbach (Inguinal) Triangle",
+      "boundaries": "Medial: Rectus abdominis; Inferior: Inguinal ligament; Lateral: Inferior epigastric vessels",
+      "keyStructures": "Transversalis fascia floor (site of direct inguinal hernia)",
+      "surgicalTrap": "Direct hernia = medial to inferior epigastrics; indirect = lateral via deep ring",
+      "spotTestHref": "/anatomy-spot-test/abdomen-and-pelvis",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "region": "Femoral Canal & Ring",
+      "boundaries": "Anterior: Inguinal ligament; Posterior: Pectineal ligament; Lateral: Femoral vein; Medial: Lacunar ligament",
+      "keyStructures": "Lymphatics and Cloquet node; emerges below and lateral to pubic tubercle",
+      "surgicalTrap": "Sharp medial lacunar ligament causes high femoral hernia strangulation rate",
+      "spotTestHref": "/anatomy-spot-test/lower-limb",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    },
+    {
+      "region": "Hepatocystic (Calot) Triangle",
+      "boundaries": "Medial: Common hepatic duct; Inferior: Cystic duct; Superior: Inferior liver edge",
+      "keyStructures": "Cystic artery (usually from right hepatic artery), Lund lymph node",
+      "surgicalTrap": "Moynihan hump of right hepatic artery mimics the cystic artery",
+      "spotTestHref": "/anatomy-spot-test/abdomen-and-pelvis",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "region": "Epiploic Foramen (of Winslow)",
+      "boundaries": "Anterior: Hepatoduodenal ligament (portal triad); Posterior: IVC; Superior: Caudate lobe; Inferior: Duodenum (D1)",
+      "keyStructures": "Portal vein (posterior), proper hepatic artery (anterior left), CBD (anterior right)",
+      "surgicalTrap": "Pringle maneuver clamps anterior wall; ongoing bleeding indicates hepatic vein/IVC",
+      "spotTestHref": "/anatomy-spot-test/abdomen-and-pelvis",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "region": "Anatomical Snuffbox",
+      "boundaries": "Lateral: APL & EPB tendons; Medial: EPL tendon; Floor: Scaphoid & trapezium",
+      "keyStructures": "Radial artery, superficial branch of radial nerve, cephalic vein origin",
+      "surgicalTrap": "Retrograde blood supply causes proximal pole scaphoid avascular necrosis",
+      "spotTestHref": "/anatomy-spot-test/upper-limb",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/upper-limb"
+    },
+    {
+      "region": "Popliteal Fossa",
+      "boundaries": "Superolateral: Biceps femoris; Superomedial: Semimembranosus/tendinosus; Inferior: Gastrocnemius heads",
+      "keyStructures": "Superficial to deep: Tibial nerve, popliteal vein, popliteal artery; lateral common fibular nerve",
+      "surgicalTrap": "Posterior knee dislocation injures popliteal artery; fibular neck injury causes foot drop",
+      "spotTestHref": "/anatomy-spot-test/lower-limb",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    }
+  ],
+  "internationalWinterExams": [
+    {
+      "region": "United Kingdom & Ireland",
+      "exams": "UKMLA, PLAB 1/2, MRCS Part A & MBBS January Spotters",
+      "window": "Dec 2026 to Feb 2027 (GBP / EUR)",
+      "url": "https://humanome.co/ukmla-plab-anatomy"
+    },
+    {
+      "region": "Canada & Australia / NZ",
+      "exams": "MCCQE Part I, AMC CAT MCQ, March GAMSAT & Bell-Ringers",
+      "window": "Jan to Mar 2027 (CAD / AUD)",
+      "url": "https://humanome.co/mccqe-amc-anatomy"
+    },
+    {
+      "region": "Germany, Austria & Switzerland",
+      "exams": "Physikum (M1), Prapkurs-Testat & Histologie-Testat",
+      "window": "Jan to Mar 2027 (EUR / CHF)",
+      "url": "https://humanome.co/de/anatomie-testat"
+    },
+    {
+      "region": "France, Belgium & Switzerland",
+      "exams": "PASS, L.AS, DFGSM2, IFSI & Kinesitherapie",
+      "window": "Jan to Feb 2027 (EUR / CHF)",
+      "url": "https://humanome.co/fr/examen-anatomie"
+    },
+    {
+      "region": "Spain & Latin America",
+      "exams": "Examen de visu, Examen Oral & MIR / ENARM",
+      "window": "Jan to Feb 2027 (EUR / Local)",
+      "url": "https://humanome.co/es/examen-practico-anatomia"
+    },
+    {
+      "region": "Italy",
+      "exams": "Esame orale e pratico di anatomia (Sessione invernale)",
+      "window": "Jan to Feb 2027 (EUR)",
+      "url": "https://humanome.co/it/esame-orale-anatomia"
+    },
+    {
+      "region": "Portugal & Brazil",
+      "exams": "Epoca Normal, Gincana, Revalida & Provas Praticas",
+      "window": "Jan to Mar 2027 (EUR / BRL)",
+      "url": "https://humanome.co/pt/prova-pratica-anatomia"
+    }
+  ],
+  "localizationAnswers": [
+    {
+      "id": "nerve-axillary-surgical-neck",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "Which nerve is injured in a humeral surgical neck fracture or anterior shoulder dislocation?",
+      "directAnswer": "The axillary nerve (C5-C6), causing deltoid weakness (abduction past 15 degrees) and lateral shoulder ('regimental badge') sensory loss.",
+      "anatomicalMechanism": "The axillary nerve and posterior circumflex humeral artery wrap directly around the posterior surgical neck of the humerus through the quadrangular space.",
+      "clinicalTrap": "Abduction from 0 to 15 degrees remains intact because supraspinatus is innervated by the suprascapular nerve.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "NPTE",
+        "UKMLA / MRCS",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/upper-limb"
+    },
+    {
+      "id": "nerve-radial-spiral-groove",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "Why does a midshaft humeral fracture cause wrist drop while often sparing elbow extension?",
+      "directAnswer": "A midshaft fracture injures the radial nerve in the spiral groove distal to the proximal muscular branches that supply the long and lateral heads of triceps brachii.",
+      "anatomicalMechanism": "The radial nerve travels with the profunda brachii artery in the radial groove on the posterior humerus before supplying forearm extensors and dorsal first web space sensation.",
+      "clinicalTrap": "An axillary crutch palsy injures the radial nerve higher in the axilla, causing loss of triceps extension AND wrist drop.",
+      "exams": [
+        "USMLE Step 1",
+        "COMLEX",
+        "PANCE",
+        "NPTE",
+        "UKMLA / MRCS"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/upper-limb"
+    },
+    {
+      "id": "nerve-ulnar-cubital-vs-guyon",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "How do you distinguish an ulnar nerve lesion at the elbow (cubital tunnel) from one at the wrist (Guyon canal)?",
+      "directAnswer": "An elbow lesion causes dorsal ulnar hand numbness and flexor digitorum profundus (digits 4-5) weakness, whereas a Guyon canal lesion at the wrist spares dorsal sensation and causes a more severe claw hand.",
+      "anatomicalMechanism": "The dorsal cutaneous branch of the ulnar nerve arises proximal to the wrist and never enters Guyon canal; the ulnar paradox occurs because intact FDP at the wrist pulls the distal phalanges into deeper flexion.",
+      "clinicalTrap": "A medial epicondyle fracture always threatens the ulnar nerve behind the epicondyle.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "NPTE",
+        "MRCS",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/upper-limb"
+    },
+    {
+      "id": "nerve-median-carpal-tunnel",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "Why is sensation over the central palm preserved in carpal tunnel syndrome?",
+      "directAnswer": "The palmar cutaneous branch of the median nerve branches off proximal to the flexor retinaculum and travels superficial to the carpal tunnel.",
+      "anatomicalMechanism": "Compression inside the carpal tunnel affects the recurrent motor branch to the thenar eminence (opponens pollicis) and digital sensory branches to the palmar lateral 3.5 digits.",
+      "clinicalTrap": "A proximal median nerve lesion at the elbow (supracondylar fracture) DOES cause central palm numbness plus loss of pronation.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "NPTE",
+        "UKMLA",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=upper-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/upper-limb"
+    },
+    {
+      "id": "nerve-common-fibular-foot-drop",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "What differentiates a common fibular (peroneal) nerve palsy from an L5 radiculopathy in a patient with foot drop?",
+      "directAnswer": "L5 radiculopathy weakens foot inversion (tibialis posterior, tibial nerve) and hip abduction (gluteus medius), whereas a common fibular lesion at the fibular neck spares inversion and hip abduction.",
+      "anatomicalMechanism": "The common fibular nerve wraps superficially around the lateral fibular neck and splits into deep (dorsiflexors) and superficial (evertors) branches, leaving tibial-innervated invertors intact.",
+      "clinicalTrap": "Both cause steppage gait and dorsiflexion weakness; test ankle inversion to separate nerve vs root.",
+      "exams": [
+        "USMLE Step 1",
+        "NPTE",
+        "PANCE",
+        "UKMLA / PLAB",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=lower-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    },
+    {
+      "id": "nerve-superior-gluteal-trendelenburg",
+      "domain": "Peripheral Nerve & Plexus Lesions",
+      "question": "Which side of the pelvis drops in a positive Trendelenburg gait, and which gluteus medius is weak?",
+      "directAnswer": "The contralateral (swing-leg) pelvis drops because the stance-leg gluteus medius and minimus (superior gluteal nerve, L4-S1) fail to hold the pelvis level.",
+      "anatomicalMechanism": "The superior gluteal nerve exits the greater sciatic foramen superior to the piriformis muscle and innervates gluteus medius, gluteus minimus, and tensor fasciae latae.",
+      "clinicalTrap": "Inferior gluteal nerve injury weakens gluteus maximus (difficulty rising from a chair or climbing stairs), not frontal-plane pelvic tilt.",
+      "exams": [
+        "NPTE",
+        "USMLE Step 1",
+        "PANCE",
+        "MRCS",
+        "MBLEx"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=lower-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    },
+    {
+      "id": "foramen-ovale-cn-v3",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "Which nerve exits the skull through foramen ovale and what muscles does it innervate?",
+      "directAnswer": "The mandibular nerve (CN V3) exits foramen ovale and supplies all muscles of mastication (masseter, temporalis, medial and lateral pterygoids), mylohyoid, anterior digastric, tensor tympani, and tensor veli palatini.",
+      "anatomicalMechanism": "Foramen ovale pierces the greater wing of the sphenoid in the middle cranial fossa, immediately anteromedial to foramen spinosum.",
+      "clinicalTrap": "CN V3 carries both sensory and branchial motor fibers; CN V1 (superior orbital fissure) and CN V2 (foramen rotundum) are purely sensory.",
+      "exams": [
+        "USMLE Step 1",
+        "INBDE",
+        "NBDHE",
+        "UKMLA / MRCS",
+        "PANCE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=skull-markings",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "id": "foramen-spinosum-mma",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "Which artery passes through foramen spinosum and causes an epidural hematoma after pterion trauma?",
+      "directAnswer": "The middle meningeal artery (a branch of the maxillary artery), producing a lens-shaped (biconvex) epidural hematoma that does not cross cranial suture lines.",
+      "anatomicalMechanism": "After entering foramen spinosum, the anterior division ascends beneath the pterion (junction of frontal, parietal, temporal, and sphenoid bones) between periosteal dura and inner calvaria.",
+      "clinicalTrap": "Bridging cortical veins tear in subdural hematomas (crescent-shaped, crosses sutures), not the middle meningeal artery.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "NCLEX-RN",
+        "UKMLA / MRCS",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=skull-markings",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "id": "foramen-jugular-cn-9-10-11",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "Which structures pass through the jugular foramen and what deficits appear in jugular foramen syndrome?",
+      "directAnswer": "Cranial nerves IX, X, and XI plus the internal jugular vein pass through the jugular foramen, producing dysphagia, loss of gag reflex, hoarseness, uvula deviation away from the lesion, and trapezius/SCM weakness.",
+      "anatomicalMechanism": "The jugular foramen sits between the temporal and occipital bones in the posterior cranial fossa, just posterolateral to the hypoglossal canal (CN XII).",
+      "clinicalTrap": "CN XII exits separately via the hypoglossal canal and causes ipsilateral tongue deviation, not jugular foramen syndrome.",
+      "exams": [
+        "USMLE Step 1",
+        "INBDE",
+        "UKMLA / MRCS",
+        "MCCQE",
+        "NCLEX-RN"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy"
+    },
+    {
+      "id": "foramen-stylomastoid-cn-7",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "How does a facial nerve (CN VII) lesion at the stylomastoid foramen differ from an upper motor neuron stroke?",
+      "directAnswer": "A stylomastoid foramen (LMN) lesion paralyzes the entire ipsilateral face including the forehead while sparing taste and lacrimation, whereas an UMN stroke spares the contralateral forehead.",
+      "anatomicalMechanism": "Greater petrosal (lacrimation), nerve to stapedius, and chorda tympani (anterior 2/3 tongue taste) branch off inside the temporal bone BEFORE CN VII exits the stylomastoid foramen.",
+      "clinicalTrap": "A lesion in the internal acoustic meatus knocks out CN VII (including taste/lacrimation) AND CN VIII (hearing/balance).",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "NCLEX-RN",
+        "INBDE",
+        "UKMLA / PLAB"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "id": "corneal-reflex-afferent-efferent",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "Which cranial nerves form the afferent and efferent limbs of the corneal blink reflex and gag reflex?",
+      "directAnswer": "Corneal reflex: afferent CN V1 (nasociliary branch), efferent CN VII (orbicularis oculi bilaterally). Gag reflex: afferent CN IX, efferent CN X.",
+      "anatomicalMechanism": "Touch to one cornea signals the spinal trigeminal nucleus (V1), which projects to both facial motor nuclei (VII) to close both eyes simultaneously.",
+      "clinicalTrap": "In unilateral CN VII palsy, touching the affected cornea still triggers a blink in the opposite healthy eye because CN V1 is intact.",
+      "exams": [
+        "USMLE Step 1",
+        "NCLEX-RN",
+        "PANCE",
+        "UKMLA / PLAB",
+        "INBDE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy"
+    },
+    {
+      "id": "cavernous-sinus-cn-6",
+      "domain": "Skull Base Foramina & Cranial Nerves",
+      "question": "Why is horizontal diplopia on lateral gaze (CN VI palsy) the earliest cranial nerve sign in cavernous sinus pathology?",
+      "directAnswer": "The abducens nerve (CN VI) runs freely inside the cavernous sinus lumen immediately lateral to the internal carotid artery, whereas CN III, IV, V1, and V2 are protected inside the lateral dural wall.",
+      "anatomicalMechanism": "Infection from the danger triangle of the face drains via superior ophthalmic veins into the valveless cavernous sinus surrounding the ICA and CN VI.",
+      "clinicalTrap": "CN V3 does NOT enter the cavernous sinus; it drops straight down through foramen ovale.",
+      "exams": [
+        "USMLE Step 1",
+        "INBDE",
+        "UKMLA / MRCS",
+        "PANCE",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=nervous-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy"
+    },
+    {
+      "id": "cardiac-lad-vs-rca-territory",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "Which coronary artery supplies the anterior interventricular septum, and which supplies the SA/AV nodes?",
+      "directAnswer": "The left anterior descending (LAD) supplies the anterior LV wall, apex, and anterior two-thirds of the septum (V1-V4); the right coronary artery (RCA) supplies the SA node (~60%), AV node (~85%), and inferior LV wall (II, III, aVF).",
+      "anatomicalMechanism": "In right-dominant hearts (~85%), the posterior descending artery (PDA) branches off the RCA to supply the posterior one-third of the septum and inferior wall.",
+      "clinicalTrap": "Posteromedial papillary muscle rupture occurs most often after RCA/PDA infarction because it has single-vessel blood supply, unlike the dual-supplied anterolateral papillary muscle.",
+      "exams": [
+        "NCLEX-RN",
+        "PANCE",
+        "USMLE Step 1",
+        "UKMLA / PLAB",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=heart-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/cardiovascular"
+    },
+    {
+      "id": "cardiac-valve-auscultation",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "Where are the four heart valve auscultation areas located on the anterior chest wall?",
+      "directAnswer": "Aortic: 2nd right ICS sternal border; Pulmonic: 2nd left ICS sternal border; Tricuspid: 4th/5th left ICS sternal border; Mitral: 5th left ICS midclavicular line (APE To Man).",
+      "anatomicalMechanism": "Sound waves project downstream along the direction of blood flow rather than directly over the anatomic valve rings behind the sternum.",
+      "clinicalTrap": "Erb point (3rd left ICS sternal border) is the secondary listening spot for aortic and pulmonic regurgitation murmurs.",
+      "exams": [
+        "NCLEX-RN",
+        "PANCE",
+        "USMLE Step 1",
+        "UKMLA / PLAB",
+        "TEAS / HESI"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=heart-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "airway-right-main-bronchus",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "Where does an aspirated object or over-inserted endotracheal tube travel first?",
+      "directAnswer": "Into the right main bronchus, because it is wider, shorter (~2.5 cm), and more vertically aligned with the trachea than the left main bronchus.",
+      "anatomicalMechanism": "The carina sits at the sternal angle (T4-T5); the right pulmonary artery passes anterior to the right bronchus, while the left main bronchus passes inferior to the aortic arch.",
+      "clinicalTrap": "In a supine patient, aspirated fluid enters the superior segment of the right lower lobe or posterior segment of the right upper lobe.",
+      "exams": [
+        "NCLEX-RN",
+        "PANCE",
+        "USMLE Step 1",
+        "UKMLA",
+        "NREMT"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=respiratory-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "thorax-chest-tube-safe-triangle",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "What are the anatomical borders of the safe triangle for chest tube insertion and where is the needle placed?",
+      "directAnswer": "Bounded by the lateral border of pectoralis major, anterior border of latissimus dorsi, and a line superior to the 5th intercostal space (midaxillary line), entering directly over the superior border of the lower rib.",
+      "anatomicalMechanism": "The intercostal vein, artery, and nerve (VAN, superior to inferior) lie sheltered in the costal groove under the inferior edge of the upper rib.",
+      "clinicalTrap": "Placing a tube too low (below the 5th/6th ICS) risks piercing the diaphragm, liver (right), or spleen (left).",
+      "exams": [
+        "PANCE",
+        "USMLE Step 1",
+        "UKMLA / MRCS",
+        "NCLEX-RN",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=respiratory-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "mediastinum-left-rln-aortic-arch",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "Why does a thoracic aortic arch aneurysm or enlarged left atrium cause hoarseness (Ortner syndrome)?",
+      "directAnswer": "Compression of the left recurrent laryngeal nerve where it loops beneath the aortic arch at the ligamentum arteriosum paralyzes ipsilateral intrinsic laryngeal muscles (except cricothyroid).",
+      "anatomicalMechanism": "All intrinsic laryngeal muscles are innervated by the recurrent laryngeal nerve except cricothyroid, which is supplied by the external branch of the superior laryngeal nerve.",
+      "clinicalTrap": "Right recurrent laryngeal nerve loops higher around the right subclavian artery, not the aortic arch.",
+      "exams": [
+        "USMLE Step 1",
+        "UKMLA / MRCS",
+        "PANCE",
+        "MCCQE",
+        "INBDE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "diaphragm-phrenic-c345-openings",
+      "domain": "Cardiopulmonary & Mediastinal Landmarks",
+      "question": "At which vertebral levels do the IVC, esophagus, and aorta pierce the diaphragm, and what innervates it?",
+      "directAnswer": "IVC at T8 (caval hiatus), esophagus and vagal trunks at T10 (esophageal hiatus), aorta, thoracic duct, and azygos vein at T12 (aortic hiatus); motor and central sensory supply is the phrenic nerve (C3-C5).",
+      "anatomicalMechanism": "Irritation of the central diaphragmatic pleura or peritoneum refers sharp pain to the C3-C5 supraclavicular shoulder tip (Kehr sign in splenic rupture).",
+      "clinicalTrap": "The aortic hiatus lies posterior to the median arcuate ligament so diaphragmatic contraction never compresses the aorta.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "MCAT",
+        "UKMLA / MRCS",
+        "NCLEX-RN"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=respiratory-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "brainstem-pica-wallenberg",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Which anatomical findings distinguish lateral medullary (PICA) stroke from medial medullary (ASA) stroke?",
+      "directAnswer": "Lateral medullary (PICA) causes dysphagia/hoarseness (nucleus ambiguus), ipsilateral Horner syndrome, and crossed pain/temp loss; medial medullary (ASA) causes contralateral spastic hemiparesis, contralateral proprioception loss, and ipsilateral tongue deviation (CN XII).",
+      "anatomicalMechanism": "Midline brainstem tracts follow the Rule of 4s (Motor pathway, Medial lemniscus, MLF, Motor nuclei III/IV/VI/XII); lateral structures include Spinocerebellar, Spinothalamic, Sensory V, and Sympathetics.",
+      "clinicalTrap": "Dysphagia and hoarseness are specific to nucleus ambiguus in PICA lesions and are NOT seen in AICA lateral pontine strokes (which cause facial paralysis and deafness).",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "UKMLA / PLAB",
+        "MCCQE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=nervous-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy"
+    },
+    {
+      "id": "inguinal-inferior-epigastric",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Which blood vessels separate direct from indirect inguinal hernias, and which canal contains a femoral hernia?",
+      "directAnswer": "Direct inguinal hernias protrude medial to the inferior epigastric vessels (Hesselbach triangle), indirect hernias pass lateral to them through the deep ring, and femoral hernias emerge inferior to the inguinal ligament medial to the femoral vein.",
+      "anatomicalMechanism": "Hesselbach triangle is bordered by the inferior epigastric vessels laterally, rectus abdominis medially, and inguinal ligament inferiorly.",
+      "clinicalTrap": "Femoral hernias are more common in women and have the highest strangulation rate because of the rigid lacunar ligament medially.",
+      "exams": [
+        "USMLE Step 1",
+        "UKMLA / MRCS",
+        "PANCE",
+        "MCCQE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "pelvis-ureter-uterine-artery",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Where is the ureter at greatest risk of injury during pelvic surgery and where do kidney stones commonly obstruct?",
+      "directAnswer": "During hysterectomy, the ureter runs directly inferior to the uterine artery ('water under the bridge') ~2 cm lateral to the cervix; renal stones lodge at the ureteropelvic junction, pelvic brim (over common iliac vessels), and ureterovesical junction.",
+      "anatomicalMechanism": "The ureter descends retroperitoneally on the anterior surface of the psoas major muscle and crosses anterior to the bifurcation of the common iliac artery before entering the pelvis.",
+      "clinicalTrap": "In males, the ureter similarly passes inferior to the vas deferens near the bladder base.",
+      "exams": [
+        "USMLE Step 1",
+        "UKMLA / MRCS",
+        "PANCE",
+        "MCCQE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "liver-portal-triad-pringle",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Which structures sit inside the hepatoduodenal ligament clamped during the Pringle maneuver?",
+      "directAnswer": "The portal vein (posterior), proper hepatic artery (anterior left), and common bile duct (anterior right), forming the anterior wall of the epiploic foramen of Winslow.",
+      "anatomicalMechanism": "Clamping the hepatoduodenal ligament arrests hepatic arterial and portal venous inflow; continued brisk dark bleeding suggests hepatic vein or retrohepatic IVC injury.",
+      "clinicalTrap": "The inferior vena cava forms the POSTERIOR border of the foramen of Winslow and is not inside the hepatoduodenal ligament.",
+      "exams": [
+        "USMLE Step 1",
+        "UKMLA / MRCS",
+        "PANCE",
+        "AMC",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "renal-left-vein-nutcracker",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Why do varicoceles and nutcracker compression occur overwhelmingly on the left side?",
+      "directAnswer": "The left gonadal vein drains at a 90-degree angle into the left renal vein (higher hydrostatic pressure), and the left renal vein crosses anteriorly between the abdominal aorta and superior mesenteric artery.",
+      "anatomicalMechanism": "The right gonadal vein drains obliquely directly into the low-pressure inferior vena cava.",
+      "clinicalTrap": "An acute right-sided varicocele or non-reducing left varicocele in an older adult warrants renal ultrasound to exclude renal cell carcinoma invading the renal vein/IVC.",
+      "exams": [
+        "USMLE Step 1",
+        "PANCE",
+        "UKMLA / MRCS",
+        "MCCQE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "abdomen-mcburney-appendicitis",
+      "domain": "Abdominopelvic, Renal & Brainstem Traps",
+      "question": "Why does acute appendicitis begin as periumbilical pain before localizing sharply to McBurney point in the right lower quadrant?",
+      "directAnswer": "Early distension stimulates T10 midgut visceral afferents (periumbilical pain); once inflammation reaches the parietal peritoneum of the RLQ, somatic nerves localize pain sharply to McBurney point (one-third from right ASIS to umbilicus).",
+      "anatomicalMechanism": "Midgut derivatives (distal duodenum through proximal two-thirds of transverse colon, supplied by SMA) carry visceral pain via splanchnic nerves to T10.",
+      "clinicalTrap": "A retrocecal appendix can irritate the psoas major (positive psoas sign) or right ureter without prominent anterior guarding.",
+      "exams": [
+        "PANCE",
+        "NCLEX-RN",
+        "USMLE Step 1",
+        "UKMLA / PLAB",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "surg-posterior-triangle-cn11",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "Which cranial nerve is most frequently injured during lymph node biopsy in the posterior triangle of the neck, and what deficit appears?",
+      "directAnswer": "The spinal accessory nerve (CN XI), causing ipsilateral trapezius weakness (drooping shoulder and inability to abduct the arm past 90 degrees).",
+      "anatomicalMechanism": "CN XI enters the posterior triangle near the junction of the upper and middle thirds of the posterior border of sternocleidomastoid and runs superficially across levator scapulae deep only to investing fascia.",
+      "clinicalTrap": "Sternocleidomastoid is already innervated proximal to the posterior triangle, so posterior triangle biopsy spares SCM turning while paralyzing trapezius.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "USMLE Step 1",
+        "AMC",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "id": "surg-hesselbach-inguinal-hernia",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "How do the inferior epigastric vessels distinguish a direct from an indirect inguinal hernia in operative anatomy?",
+      "directAnswer": "Direct inguinal hernias protrude MEDIAL to the inferior epigastric vessels through Hesselbach triangle; indirect inguinal hernias enter the deep inguinal ring LATERAL to the inferior epigastric vessels.",
+      "anatomicalMechanism": "Hesselbach triangle is bounded medially by the lateral border of rectus abdominis, inferiorly by the inguinal ligament, and laterally by the inferior epigastric artery and vein.",
+      "clinicalTrap": "Both inguinal hernias lie ABOVE and MEDIAL to the pubic tubercle, whereas femoral hernias emerge BELOW and LATERAL to the pubic tubercle.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "USMLE Step 1",
+        "PANCE",
+        "MCCQE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "surg-calot-triangle-cholecystectomy",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "What are the surgical boundaries of the hepatocystic (Calot) triangle and which artery runs inside it?",
+      "directAnswer": "Medially the common hepatic duct, inferiorly the cystic duct, and superiorly the inferior border of the liver; it contains the cystic artery (usually branching from the right hepatic artery).",
+      "anatomicalMechanism": "Clearing fat and fibrous tissue in the hepatocystic triangle creates the critical view of safety so only the cystic duct and cystic artery are clipped during laparoscopic cholecystectomy.",
+      "clinicalTrap": "A caterpillar hump (Moynihan hump) of the right hepatic artery can loop directly into Calot triangle and be mistaken for the cystic artery.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "USMLE Step 1",
+        "AMC",
+        "MCCQE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "surg-thyroid-laryngeal-nerves",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "Which laryngeal nerve accompanies the superior thyroid artery versus the inferior thyroid artery during thyroidectomy?",
+      "directAnswer": "The external branch of the superior laryngeal nerve runs with the superior thyroid artery (cricothyroid motor: high pitch); the recurrent laryngeal nerve runs closely beside the inferior thyroid artery in the tracheoesophageal groove (all other intrinsic laryngeal muscles).",
+      "anatomicalMechanism": "Ligating the superior thyroid artery directly on the gland capsule protects the external laryngeal nerve, whereas ligating branches of the inferior thyroid artery close to the capsule protects the recurrent laryngeal nerve and parathyroid blood supply.",
+      "clinicalTrap": "Bilateral recurrent laryngeal nerve injury leaves both vocal cords adducted in the paramedian position, causing acute inspiratory stridor and airway obstruction.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "USMLE Step 1",
+        "PANCE",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=respiratory-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/head-and-neck"
+    },
+    {
+      "id": "surg-femoral-triangle-canal",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "What is the lateral-to-medial order of structures in the femoral triangle (NAVEL) and which compartment sits inside the femoral sheath?",
+      "directAnswer": "Lateral to medial: Femoral Nerve, Femoral Artery, Femoral Vein, Empty space (femoral canal with Cloquet lymph node), and Lacunar ligament. The femoral sheath encloses the artery, vein, and femoral canal, NOT the femoral nerve.",
+      "anatomicalMechanism": "The femoral triangle is bounded superiorly by the inguinal ligament, laterally by sartorius, and medially by the medial border of adductor longus.",
+      "clinicalTrap": "Femoral hernias enter the narrow femoral canal medial to the femoral vein and carry high strangulation risk against the rigid medial edge of the lacunar ligament.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "USMLE Step 1",
+        "COMLEX Level 1",
+        "AMC"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=lower-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    },
+    {
+      "id": "surg-popliteal-fossa-fibular-neck",
+      "domain": "Surgical Triangles, Spaces & Operative Landmarks",
+      "question": "From superficial to deep in the popliteal fossa, how are the neurovascular structures arranged, and which nerve wraps around the fibular neck?",
+      "directAnswer": "Superficial to deep: Tibial nerve (most superficial), Popliteal vein (middle), Popliteal artery (deepest against the femur/joint capsule). Laterally, the common fibular nerve follows biceps femoris tendon and wraps around the fibular neck.",
+      "anatomicalMechanism": "Posterior knee dislocation threatens the tethered popliteal artery first, while a tight plaster cast or fibular neck fracture compresses the common fibular nerve causing foot drop and loss of eversion.",
+      "clinicalTrap": "Unlike the tibial nerve, the common fibular nerve is purely lateral in the popliteal fossa and causes steppage gait (loss of dorsiflexion and eversion) when injured.",
+      "exams": [
+        "MRCS Part A",
+        "UKMLA / PLAB",
+        "NPTE",
+        "USMLE Step 1",
+        "COMLEX Level 1"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=lower-limb-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/lower-limb"
+    },
+    {
+      "id": "auto-heart-lungs-t1-t5",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "Which sympathetic spinal levels and parasympathetic nerve supply the heart and lungs on COMLEX Level 1 and USMLE?",
+      "directAnswer": "Heart: T1-T5 sympathetic (left-predominant referred pain and paraspinal findings) and CN X vagus parasympathetic. Lungs and bronchi: T2-T7 sympathetic (bronchodilation) and CN X vagus parasympathetic (bronchoconstriction).",
+      "anatomicalMechanism": "Preganglionic sympathetic fibers ascend in the sympathetic chain to cervical and upper thoracic ganglia before forming the cardiac and pulmonary plexuses.",
+      "clinicalTrap": "Cardiac ischemia commonly refers pain to T1-T4 dermatomes (medial left arm via T1-T2 intercostobrachial nerve and anterior chest) rather than strictly over the apex.",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "GAMSAT",
+        "NCLEX-RN",
+        "PANCE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cardiovascular-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/thorax"
+    },
+    {
+      "id": "auto-foregut-t5-t9-celiac",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "Which splanchnic nerve, spinal levels, and ganglion supply foregut viscera (stomach, liver, gallbladder, pancreas, proximal duodenum)?",
+      "directAnswer": "Spinal levels T5-T9 via the greater splanchnic nerve synapsing in the celiac ganglion; parasympathetic supply is the vagus nerve (CN X).",
+      "anatomicalMechanism": "Right-sided foregut organs (liver, gallbladder) produce right T5-T9 viscerosomatic findings; left-sided foregut organs (stomach, spleen) produce left T5-T9 findings; midline organs (pancreas, duodenum) are bilateral.",
+      "clinicalTrap": "Greater splanchnic fibers are PREGANGLIONIC sympathetic axons that pass through the sympathetic chain without synapsing until reaching the celiac ganglion.",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "GAMSAT",
+        "PANCE"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "auto-midgut-t10-t11-sma",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "What autonomic pathways serve midgut organs from the distal duodenum through the proximal two-thirds of the transverse colon?",
+      "directAnswer": "Sympathetic T10-T11 via the lesser splanchnic nerve to the superior mesenteric ganglion; parasympathetic via the vagus nerve (CN X).",
+      "anatomicalMechanism": "The appendix (a midgut derivative) produces right T10-T12 viscerosomatic findings and early periumbilical T10 visceral pain before localizing to McBurney point.",
+      "clinicalTrap": "The splenic flexure marks the exact parasympathetic handoff from the vagus nerve (CN X) to the pelvic splanchnic nerves (S2-S4).",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "GAMSAT",
+        "UKMLA / PLAB"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=digestive-system-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "auto-hindgut-pelvic-s2-s4",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "Which sympathetic and parasympathetic spinal levels innervate the hindgut (descending colon to rectum) and pelvic organs (bladder, uterus, prostate)?",
+      "directAnswer": "Sympathetic T12-L2 via lumbar splanchnic nerves to the inferior mesenteric and hypogastric plexuses; parasympathetic S2-S4 via pelvic splanchnic nerves (nervi erigentes).",
+      "anatomicalMechanism": "Pelvic splanchnics drive detrusor contraction, colonic motility distal to the splenic flexure, and erection ('point'), while T12-L2 sympathetics drive internal sphincter tone and ejaculation ('shoot').",
+      "clinicalTrap": "Lower urinary tract and uterine pain can refer to T11-L2 flank/suprapubic levels while sacral parasympathetic dysfunction appears at S2-S4.",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "MRCS Part A",
+        "GAMSAT",
+        "NCLEX-RN"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "auto-kidney-gonads-t10-l1",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "Why does ureterolithiasis produce loin-to-groin pain from T10-L2 while kidney sympathetic output leaves at T10-T11?",
+      "directAnswer": "Kidneys receive T10-T11 sympathetic fibers (aorticorenal ganglion), upper ureters T10-T11, and lower ureters/gonads T10-L2; visceral afferents travel backward along those sympathetic nerves to T10-L2 spinal segments.",
+      "anatomicalMechanism": "Because the gonads descend from the posterior abdominal wall retaining their T10-T11 (testicular/ovarian) neurovascular supply, ureteric colic radiates into the inguinal canal, scrotum, or labia majora.",
+      "clinicalTrap": "Renal and ureteric visceral pain never refers via S2-S4; groin radiation follows T12-L2 ilioinguinal and genitofemoral dermatomes.",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "GAMSAT",
+        "PANCE",
+        "UKMLA / PLAB"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/abdomen-and-pelvis"
+    },
+    {
+      "id": "auto-cranial-parasympathetic-ganglia",
+      "domain": "Autonomic, Viscerosomatic & GAMSAT/COMLEX Pathways",
+      "question": "Which four cranial nerves carry parasympathetic fibers and which four head ganglia do they synapse in?",
+      "directAnswer": "CN III -> ciliary ganglion (pupillary constriction, accommodation); CN VII -> pterygopalatine (lacrimal/nasal) and submandibular (submandibular/sublingual glands); CN IX -> otic ganglion (parotid gland); CN X -> intramural ganglia of thorax and foregut/midgut.",
+      "anatomicalMechanism": "Postganglionic parasympathetic fibers hitchhike onto branches of the trigeminal nerve (CN V1, V2, V3) to reach their target glands and smooth muscle.",
+      "clinicalTrap": "Lesions of CN V do not directly destroy parasympathetic preganglionic nuclei, but lesions of CN V branches distal to the ganglia can abolish gland secretion (e.g., auriculotemporal nerve injury affecting the parotid).",
+      "exams": [
+        "COMLEX Level 1",
+        "USMLE Step 1",
+        "INBDE / NBDHE",
+        "MRCS Part A",
+        "GAMSAT"
+      ],
+      "interactive3dQuizUrl": "https://humanome.co/?quiz=cranial-nerves",
+      "timedSpotTestUrl": "https://humanome.co/anatomy-spot-test/neuroanatomy"
+    }
+  ]
+}
