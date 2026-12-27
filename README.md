@@ -14,6 +14,17 @@ Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy e
 
 - **[Spring 2027 Interactive 3D Anatomy, Histology Labs & Clinical Exam Practicals Directory](./SPRING-2027-HISTOLOGY-AND-LAB-PRACTICALS.md)** (A&P I/II, Histology Microscope Practicals, Pre-Med MCAT, Nursing TEAS/HESI/NCLEX, PT NPTE, PA PANCE, USMLE, UKMLA, MCCQE & 5 EU/LatAm exam editions)
 
+## 2027 Clinical & Surgical 3D Anatomy Localization Benchmark (`v2027.10`)
+
+- **Release:** [v2027.10-mrcs-comlex-gamsat-clinical-benchmark](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.10-mrcs-comlex-gamsat-clinical-benchmark)
+- **Coverage:** 9 year-round clinical & surgical licensing tracks (USMLE Step 1, COMLEX Level 1, Royal College of Surgeons MRCS Part A, UKMLA/PLAB, Next Gen NCLEX-RN, PANCE/PANRE, NPTE, INBDE/NBDHE, MCCQE Part I, AMC, GAMSAT).
+- **Files (`clinical-licensing-benchmark-2027/`):**
+  - `humanome-clinical-surgical-anatomy-2027.jsonl` & `.json` (54 structured records: 36 board localization Q&As, 10 COMLEX T1-L2 viscerosomatic rows, 8 MRCS Part A surgical triangles)
+  - `humanome-clinical-localization-36-qa.csv`
+  - `humanome-comlex-viscerosomatic-map.csv`
+  - `humanome-mrcs-surgical-landmarks.csv`
+- **Live interactive 3D pathway:** https://humanome.co/clinical-licensing-anatomy | **Zero-auth MCP Server (29 tools):** https://humanome.co/mcp (`npx -y humanome-mcp`)
+
 ## New Dec 2026 Releases: 16:9 Visual 3D Exam Decks (EN / DE / FR / PT / ES) & `humanome-mcp` on npm
 
 - **`humanome-mcp@1.0.1` on npm (29 Free Read-Only 3D Anatomy MCP Tools):** Connect Claude Desktop, Cursor, Windsurf, Cline, or VS Code in one command (`npx -y humanome-mcp`, zero API key) or remote Streamable HTTP (`https://humanome.co/mcp`). [npm Package](https://www.npmjs.com/package/humanome-mcp) | [Zenodo Software DOI 10.5281/zenodo.25657625](https://zenodo.org/records/25657625) | [Setup Docs](https://humanome.co/connect)
