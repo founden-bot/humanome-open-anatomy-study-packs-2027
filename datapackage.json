@@ -1,0 +1,54 @@
+{
+  "profile": "tabular-data-package",
+  "name": "humanome-clinical-surgical-anatomy-benchmark-2027",
+  "title": "Humanome 2027 Clinical & Surgical Anatomy Localization Benchmark",
+  "version": "2027.10",
+  "homepage": "https://humanome.co/clinical-licensing-anatomy",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution Share Alike 4.0 International",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Humanome Clinical Licensing & Surgical Anatomy JSON Feed",
+      "path": "https://humanome.co/feeds/clinical-licensing-anatomy.json"
+    },
+    {
+      "title": "Humanome Clinical Licensing & Surgical Anatomy Markdown Feed",
+      "path": "https://humanome.co/feeds/clinical-licensing-anatomy.md"
+    },
+    {
+      "title": "Humanome 29-Tool Remote MCP Server",
+      "path": "https://humanome.co/mcp"
+    }
+  ],
+  "resources": [
+    {
+      "name": "clinical-localization-36-qa",
+      "path": "https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.10-mrcs-comlex-gamsat-clinical-benchmark/humanome-clinical-localization-36-qa.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "comlex-viscerosomatic-map",
+      "path": "https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.10-mrcs-comlex-gamsat-clinical-benchmark/humanome-comlex-viscerosomatic-map.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "mrcs-surgical-landmarks",
+      "path": "https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.10-mrcs-comlex-gamsat-clinical-benchmark/humanome-mrcs-surgical-landmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "clinical-surgical-anatomy-2027-jsonl",
+      "path": "https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.10-mrcs-comlex-gamsat-clinical-benchmark/humanome-clinical-surgical-anatomy-2027.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson"
+    }
+  ]
+}
