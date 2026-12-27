@@ -1,0 +1,11 @@
+organ,sympathetic_levels,splanchnic_ganglion,parasympathetic,clinical_landmark,interactive_3d_quiz_url
+"Head & Neck","T1-T4","Superior cervical ganglion","CN III, VII, IX, X","Horner triad (ptosis, miosis, anhidrosis)","https://humanome.co/?quiz=cranial-nerves"
+"Heart","T1-T5","Cervical & upper thoracic ganglia","Vagus nerve (CN X)","Left T1-T4 paraspinal findings & medial arm pain","https://humanome.co/?quiz=heart-lab-practical"
+"Lungs & Bronchi","T2-T7","Pulmonary plexus","Vagus nerve (CN X)","Sympathetic bronchodilation vs vagal constriction","https://humanome.co/?quiz=respiratory-system-lab-practical"
+"Esophagus (lower)","T2-T8","Thoracic / celiac plexus","Vagus nerve (CN X)","Mid-thoracic substernal visceral referral","https://humanome.co/?quiz=digestive-system-lab-practical"
+"Foregut (Stomach, Liver, Gallbladder, Pancreas, Spleen)","T5-T9","Greater splanchnic -> Celiac ganglion","Vagus nerve (CN X)","Right T5-T9 (liver/GB); Left T5-T9 (stomach/spleen)","https://humanome.co/?quiz=digestive-system-lab-practical"
+"Midgut (Distal Duodenum to Proximal 2/3 Transverse Colon)","T10-T11","Lesser splanchnic -> Superior mesenteric ganglion","Vagus nerve (CN X)","Periumbilical T10 early appendicitis pain","https://humanome.co/?quiz=digestive-system-lab-practical"
+"Appendix & Cecum","T10-T12 (Right)","Lesser / least splanchnic -> SMA ganglion","Vagus nerve (CN X)","Right T12 somatic dysfunction & McBurney point","https://humanome.co/?quiz=digestive-system-lab-practical"
+"Kidneys & Upper Ureters","T10-T11","Least splanchnic -> Aorticorenal ganglion","Vagus (kidney) / S2-S4 (lower ureter)","CVA tenderness & T10-L2 loin-to-groin referral","https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
+"Adrenal Medulla","T8-T10 (Direct)","Direct preganglionic (no postganglionic synapse)","None","Chromaffin cells act as modified postganglionic neurons","https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
+"Hindgut (Splenic Flexure to Rectum) & Pelvic Organs","T12-L2","Lumbar splanchnics -> IMA & hypogastric plexuses","Pelvic splanchnics (S2-S4)","Splenic flexure marks CN X to S2-S4 handoff","https://humanome.co/?quiz=endocrine-urinary-reproductive-lab-practical"
