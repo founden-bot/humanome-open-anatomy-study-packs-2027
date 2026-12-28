@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/Humanome Spring 2027 Muscles OIA (3D Companion)</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Supraspinatus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Supraspinatus?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Supraspinatus: Origin = Supraspinous fossa of scapula; Insertion = Superior facet of greater tubercle of humerus; Action = Abduction of arm and stabilizes humerus; Innervation = Suprascapular nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Suprascapular nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lateral plantar nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep branch of ulnar nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Medial plantar nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Infraspinatus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Infraspinatus insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Infraspinatus: Origin = Infraspinous fossa of the scapula; Insertion = Middle facet of greater tubercle of the humerus; Action = External rotation of arm and stabilization of glenohumeral joint; Innervation = Suprascapular nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lateral side of base of first phalanx of the 1st toe; sesamoid apparatus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Middle third of linea aspera</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Upper part of the linea aspera of the femur</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Middle facet of greater tubercle of the humerus</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Subscapularis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Subscapularis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Subscapularis: Origin = Subscapular fossa; Insertion = Lesser tubercle of humerus; Action = Internally rotates and adducts humerus; stabilizes shoulder; Innervation = Upper subscapular nerve, lower subscapular nerve (C5, C6). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Musculocutaneous nerve (C5–C7)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Radial nerve (C5, C6)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Upper subscapular nerve, lower subscapular nerve (C5, C6)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep branch of the ulnar nerve (C8, T1)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Teres Minor</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Teres Minor insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Teres Minor: Origin = Lateral border of the scapula; Insertion = Inferior facet of greater tubercle of the humerus; Action = Laterally rotates the arm, stabilizes humerus; Innervation = Axillary nerve (C5-C6). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Long extensor tendons of toes 2, 3 and 4</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Inferior facet of greater tubercle of the humerus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior base of the 2nd metacarpal</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Medial side of the base of the 5th metacarpal</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Deltoid</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Deltoid?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Deltoid: Origin = The anterior border and upper surface of the lateral third of the clavicle, acromion, spine of the scapula; Insertion = Deltoid tuberosity of humerus; Action = Shoulder abduction, flexion and extension; Innervation = Axillary nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Axillary nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep branch of the radial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Radial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior interosseous nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Biceps Brachii</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Biceps Brachii insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Biceps Brachii: Origin = Short head: coracoid process of the scapula; Long head: supraglenoid tubercle; Insertion = Radial tuberosity and bicipital aponeurosis into deep fascia on medial part of forearm; Action = Flexes elbow; flexes and abducts shoulder; supinates radioulnar joint in the forearm; Innervation = Musculocutaneous nerve (C5–C7). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tuberosity at the base of the fifth metatarsal</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dorsal surface of metatarsal 5</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Bases of second and third metacarpal bones</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Radial tuberosity and bicipital aponeurosis into deep fascia on medial part of forearm</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Brachialis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Brachialis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Brachialis: Origin = Anterior surface of the humerus, particularly the distal half of this bone; Insertion = Coronoid process and the tuberosity of the ulna; Action = Flexion at elbow joint; Innervation = Musculocutaneous nerve (C5-C7) and radial nerve (C5, C6). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Intercostal nerves</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superficial fibular nerve</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Musculocutaneous nerve (C5-C7) and radial nerve (C5, C6)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep fibular nerve, L5 (L4-S1)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Pronator Teres</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Pronator Teres insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Pronator Teres: Origin = Humeral head: medial supracondylar ridge of humerus slightly above the medial epicondyle of humerus (common flexor tendon); Ulnar head: coronoid process of ulna; Insertion = Middle of the lateral surface of the body of the radius; Action = Pronation of forearm, flexes elbow; Innervation = Median nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anteromedial surface of the proximal tibia in the pes anserinus</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Middle of the lateral surface of the body of the radius</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Body of the hyoid bone</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior surface of the greater trochanter of the femur</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Flexor Carpi Radialis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Flexor Carpi Radialis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Flexor Carpi Radialis: Origin = Medial epicondyle of humerus (common flexor tendon); Insertion = Bases of second and third metacarpal bones; Action = Flexion and abduction at wrist; Innervation = Median nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Median nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Temporal branches of the facial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>C1 via the hypoglossal nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior gluteal nerve (L4, L5, S1 nerve roots)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Extensor Carpi Radialis Longus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Extensor Carpi Radialis Longus insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Extensor Carpi Radialis Longus: Origin = Lateral supracondylar ridge of the humerus; Insertion = Posterior base of the 2nd metacarpal; Action = Extends and abducts the hand at the wrist joint; Innervation = Radial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Skin and muscle of the upper lip</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior tarsal plate and skin of upper eyelid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior part of medial border of scapula</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Posterior base of the 2nd metacarpal</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Piriformis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Piriformis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Piriformis: Origin = Anterior surface of the sacrum (S2-S4); Insertion = Superior border of the greater trochanter of the femur; Action = Laterally rotates the extended thigh and abducts the flexed thigh; Innervation = Nerve to the piriformis (L5, S1, and S2). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Oculomotor nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Inferior branch of oculomotor nerve</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Nerve to the piriformis (L5, S1, and S2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nerve to quadratus femoris (L4-S1)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Psoas Major</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Psoas Major insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Psoas Major: Origin = Bodies and intervertebral discs of T12-L5, transverse processes of the lumbar vertebrae; Insertion = Lesser trochanter of the femur; Action = Flexes the thigh at the hip; Innervation = Lumbar plexus via anterior branches of L1–L3 nerves. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Galea aponeurotica</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Lesser trochanter of the femur</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Body of hyoid bone and median raphe</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Trochanteric fossa of femur</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Rectus Femoris</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Rectus Femoris?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Rectus Femoris: Origin = Anterior inferior iliac spine and the ilium just above the acetabulum; Insertion = Patella by the quadriceps tendon and tibial tuberosity by the patellar ligament; Action = Knee extension; hip flexion; Innervation = Femoral nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Femoral nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Buccal branch of the facial nerve (C.N. VII)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior division of oculomotor nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Cervical nerve (C3, C4) and dorsal scapular nerve (C5)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Vastus Lateralis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Vastus Lateralis insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Vastus Lateralis: Origin = Greater trochanter, intertrochanteric line, and linea aspera of the femur; Insertion = Patella by the quadriceps tendon and tibial tuberosity by the patellar ligament; Action = Extends and stabilizes knee; Innervation = Femoral nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tendo calcaneus (medial side, deep to gastrocnemius tendon)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Into the skin of the lower part of the forehead between the eyebrows</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Distal quarter of the anterior surface of the radius</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Patella by the quadriceps tendon and tibial tuberosity by the patellar ligament</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Semitendinosus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Semitendinosus?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Semitendinosus: Origin = Ischial tuberosity, by a common tendon with the long head of the biceps femoris; Insertion = Anteromedial surface of the proximal tibia in the pes anserinus; Action = Extension of hip, flexion of knee, medial rotation of the flexed knee; Innervation = Tibial part of sciatic nerve (L5, S1, S2). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mandibular nerve (V3)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mandibular nerve via nerve to medial pterygoid</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tibial part of sciatic nerve (L5, S1, S2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior rami of spinal nerves C2-C6</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Gracilis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Gracilis insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Gracilis: Origin = Body and inferior ramus of the pubis, ramus of the ischium; Insertion = Anteromedial surface of the proximal tibia in the pes anserinus; Action = Adducts the hip, flexes the knee and medially rotates the flexed leg; Innervation = Anterior branch of obturator nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Occipital bone between the superior and inferior nuchal lines</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Anteromedial surface of the proximal tibia in the pes anserinus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The inferior borders of the 9th through 12th ribs</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The upper borders of the 2nd through 5th ribs</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Adductor Longus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Adductor Longus?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Adductor Longus: Origin = Pubic body just below the pubic crest; Insertion = Middle third of linea aspera; Action = Adduction of hip, flexion of hip joint; Innervation = Anterior branch of obturator nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Anterior branch of obturator nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior branch of obturator nerve (L3, L4)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nerve to obturator internus (L5, S1, S2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ansa cervicalis (C1-C3)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Tibialis Anterior</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Tibialis Anterior insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Tibialis Anterior: Origin = From the upper 1/2 or 2/3 of the lateral surface of the tibia and the adjacent interosseous membrane; Insertion = Medial side of the medial cuneiform and base of the first metatarsal; Action = Dorsiflexion and inversion of the foot; Innervation = Deep fibular (peroneal) nerve (L4, L5). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior facet of greater tubercle of humerus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Iliotibial tract, which attaches to the lateral condyle of the tibia</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Inferior facet of greater tubercle of the humerus</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Medial side of the medial cuneiform and base of the first metatarsal</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Gastrocnemius</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Gastrocnemius?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Gastrocnemius: Origin = Proximal to articular surfaces of lateral condyle of femur and medial condyle of femur; Insertion = Tendo calcaneus (Achilles tendon) into mid-posterior calcaneus; Action = Plantar flexes foot, flexes knee; Innervation = Tibial nerve from the sciatic, specifically, nerve roots S1–S2. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nerve to the piriformis (L5, S1, and S2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tibial nerve from anterior rami of S1-S2</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tibial nerve from the sciatic, specifically, nerve roots S1–S2</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Femoral nerve, sometimes obturator nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Soleus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Soleus insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Soleus: Origin = Head and upper posterior surface of the fibula, soleal line and medial border of the tibia; Insertion = Tendo calcaneus (Achilles tendon) into mid-posterior calcaneus; Action = Plantar flexion; Innervation = Tibial nerve, specifically, nerve roots L5–S2. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Distal radius (radial styloid process)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Tendo calcaneus (Achilles tendon) into mid-posterior calcaneus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Upper part of the linea aspera of the femur</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Coronoid process and the tuberosity of the ulna</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Fibularis Longus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Fibularis Longus?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Fibularis Longus: Origin = Proximal part of lateral surface of shaft of fibula and head of fibula; Insertion = Lateral side of the base of the first metatarsal and medial cuneiform (plantar surface); Action = Plantarflexion, eversion, support arches; Innervation = Superficial fibular nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Superficial fibular nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lateral plantar nerve (S1, 2)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior rami of cervical nerves (C4-C6)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior rami of cervical nerves (C3-C8)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Tibialis Posterior</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Tibialis Posterior insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Tibialis Posterior: Origin = Interosseous membrane and adjacent posterior surfaces of the tibia and fibula; Insertion = Navicular tuberosity and medial cuneiform, with slips to the other tarsal bones and metatarsals 2-4; Action = Inversion of the foot and plantar flexion of the foot at the ankle; Innervation = Tibial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Long extensor tendons of toes 2, 3 and 4</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dorsal surface; middle and distal phalanges of lateral four digits</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Proximal phalanx of digit 1 (hallux, or the great toe)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Navicular tuberosity and medial cuneiform, with slips to the other tarsal bones and metatarsals 2-4</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Masseter</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Masseter?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Masseter: Origin = Zygomatic arch and maxillary process of zygomatic bone; Insertion = Angle and lateral surface of the ramus of the mandible, coronoid process; Action = Elevation (as in closing of the mouth) and protrusion of mandible; Innervation = Mandibular nerve (V3). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tibial nerve, specifically, nerve roots L5–S2</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior ramus of spinal nerves C3 and C4</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mandibular nerve (V3)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2nd through 5th intercostal nerves</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Orbicularis Oris</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Orbicularis Oris insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Orbicularis Oris: Origin = Maxilla and mandible; Insertion = Skin around the lips; Action = Closes and protrudes the lips, as in kissing; Innervation = Buccal branches of the facial nerve (CN VII). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Plantar surface; base of the distal phalanges of the four lesser toes</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Skin around the lips</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Bases of second and third metacarpal bones</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Middle phalanges of toes 2-5</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Levator Scapulae</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Levator Scapulae?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Levator Scapulae: Origin = Posterior tubercles of transverse processes of C1 - C4 vertebrae; Insertion = Superior part of medial border of scapula; Action = Elevates scapula and tilts its glenoid cavity inferiorly by downwardly rotating the scapula; Innervation = Cervical nerve (C3, C4) and dorsal scapular nerve (C5). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Cervical nerve (C3, C4) and dorsal scapular nerve (C5)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Glossopharyngeal nerve (CN IX)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Subclavian nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior gluteal nerve (L4, L5, S1)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Coracobrachialis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Coracobrachialis insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Coracobrachialis: Origin = Coracoid process of scapula; Insertion = Anteromedial surface of humerus distal to crest of lesser tubercle; Action = Adducts humerus, flexes the arm at glenohumeral joint; Innervation = Musculocutaneous nerve (C5, C6, and C7). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Side of the tongue</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lesser trochanter of the femur</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Medial surface of the greater trochanter of the femur</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Anteromedial surface of humerus distal to crest of lesser tubercle</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Supinator</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Supinator?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Supinator: Origin = Lateral epicondyle of humerus, supinator crest of ulna, radial collateral ligament, annular ligament; Insertion = Lateral proximal radial shaft; Action = Supinates forearm; Innervation = Deep branch of the radial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior branch of obturator nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior branch of obturator nerve</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Deep branch of the radial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Obturator nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Tensor Fasciae Latae</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Tensor Fasciae Latae insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Tensor Fasciae Latae: Origin = Anterior part of the iliac crest and anterior superior iliac spine; Insertion = Iliotibial tract, which attaches to the lateral condyle of the tibia; Action = Flexes, medially rotates and abducts the hip; stabilizes the knee and trunk; Innervation = Superior gluteal nerve (L4, L5, S1). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mastoid process of the temporal bone</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Iliotibial tract, which attaches to the lateral condyle of the tibia</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior tarsal plate and skin of upper eyelid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Superior part of medial border of scapula</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Abductor Digiti Minimi Of Foot</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Abductor Digiti Minimi Of Foot?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Abductor Digiti Minimi Of Foot: Origin = Medial and lateral processes of the calcaneal tuberosity, plantar aponeurosis; Insertion = Lateral side of the base of the proximal phalanx of the fifth toe; Action = Flexion and abduction of the fifth toe; Innervation = Lateral plantar nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Lateral plantar nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Facial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Axillary nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Marginal mandibular branch of the facial nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Abductor Digiti Minimi Of Hand</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Abductor Digiti Minimi Of Hand insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Abductor Digiti Minimi Of Hand: Origin = Pisiform bone, the pisohamate ligament, and the flexor retinaculum; Insertion = Base of the proximal phalanx of the 5th digit on the ulnar or medial side; Action = Abducts little finger; Innervation = Deep branch of ulnar nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Galea aponeurotica</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Intermediate tendon (inferior belly), hyoid bone (superior belly)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Skin around the lips</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Base of the proximal phalanx of the 5th digit on the ulnar or medial side</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Abductor Hallucis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Abductor Hallucis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Abductor Hallucis: Origin = Medial process of calcaneal tuberosity, Plantar aponeurosis, Flexor retinaculum; Insertion = Medial aspect of base of 1st phalanx of hallux; Action = Abducts hallux; Innervation = Medial plantar nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep fibular nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deep fibular nerve, L5 (L4-S1)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Medial plantar nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior interosseous nerve (C7, 8)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Abductor Pollicis Longus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Abductor Pollicis Longus insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Abductor Pollicis Longus: Origin = Posterior surfaces of the ulna and radius, interosseous membrane; Insertion = Base of 1st metacarpal; Action = Abduction, extension of thumb; Innervation = Posterior interosseous nerve (C7, C8), from the radial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Intertrochanteric crest</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Base of 1st metacarpal</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Middle of the lateral surface of the body of the radius</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Linea alba</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Adductor Brevis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Adductor Brevis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Adductor Brevis: Origin = Anterior surface of the inferior ramus and body of the pubis; Insertion = Pectineal line and proximal part of the linea aspera of the femur; Action = Adduction of hip; Innervation = Obturator nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Obturator nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Muscular branches of ulnar nerve (from C8 and T1)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tibial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tibial nerve, S2 and S3</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Adductor Hallucis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Adductor Hallucis insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Adductor Hallucis: Origin = Oblique head: proximal ends of middle 3 metatarsal bones; Transverse head: MTP ligaments of lateral 3 toes; Insertion = Lateral side of base of first phalanx of the 1st toe; sesamoid apparatus; Action = Adducts hallux; Innervation = Lateral plantar nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Occipital bone between the superior and inferior nuchal lines</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Oblique line of the thyroid cartilage</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Hyoid bone, where its body meets the greater horn</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Lateral side of base of first phalanx of the 1st toe; sesamoid apparatus</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Adductor Minimus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Adductor Minimus?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Adductor Minimus: Origin = Inferior ramus of the pubis; Insertion = Upper part of the linea aspera of the femur; Action = Adduction and lateral rotation of thigh; Innervation = Posterior branch of obturator nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Femoral nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Nerve to quadratus femoris (L4-S1)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Posterior branch of obturator nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Hypoglossal nerve (CN XII)</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Adductor Pollicis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Adductor Pollicis insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Adductor Pollicis: Origin = Transverse head: anterior body of the third metacarpal; Oblique head: bases of the second and the third metacarpals and the adjacent trapezoid and capitate bones; Insertion = Medial side of the base of the proximal phalanx of the thumb and the ulnar sesamoid; Action = Adducts the thumb at the carpometacarpal joint; Innervation = Deep branch of the ulnar nerve (C8, T1). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Greater horn and lower border of the body of the hyoid bone</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Medial side of the base of the proximal phalanx of the thumb and the ulnar sesamoid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Inferior facet of greater tubercle of the humerus</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior surface of arytenoid cartilage</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Brachioradialis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Brachioradialis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Brachioradialis: Origin = Lateral supracondylar ridge of the humerus and lateral intermuscular septum; Insertion = Distal radius (radial styloid process); Action = Flexion of elbow; returns the forearm to mid-position from pronation or supination; Innervation = Radial nerve (C5, C6). Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Radial nerve (C5, C6)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Lateral pterygoid nerve from mandibular nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Abducens nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Buccal branches of the facial nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Corrugator Supercilii</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Corrugator Supercilii insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Corrugator Supercilii: Origin = Medial end of the superciliary arch of the frontal bone; Insertion = Forehead skin, near eyebrow; Action = Draws the eyebrows downward and medially, making the vertical wrinkles between them; Innervation = Facial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Distal radius (radial styloid process)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anteromedial surface of humerus distal to crest of lesser tubercle</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Deltoid tuberosity of humerus</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Forehead skin, near eyebrow</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Innervation: Depressor Anguli Oris</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which nerve innervates the Depressor Anguli Oris?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Depressor Anguli Oris: Origin = Mental tubercle and oblique line of the mandible; Insertion = Modiolus of the mouth; Action = Depresses angle of mouth; Innervation = Marginal mandibular branch of the facial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior rami of spinal nerves C1-C3</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Anterior rami of spinal nerves C2-C6</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Marginal mandibular branch of the facial nerve</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Posterior branch of spinal nerve</p>]]></text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Insertion: Depressor Labii Inferioris</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Where does the Depressor Labii Inferioris insert?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Depressor Labii Inferioris: Origin = Oblique line of the mandible, between the symphysis and the mental foramen; Insertion = Integument of the lower lip, orbicularis oris fibers, its fellow of the opposite side; Action = Depression of the lower lip; Innervation = Marginal mandibular branch of the facial nerve. Practice in 3D with bone pins at https://humanome.co/quiz/muscle-attachments?utm_source=lms-bank</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Index finger (extensor hood)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Integument of the lower lip, orbicularis oris fibers, its fellow of the opposite side</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Proximal phalanx of digit 1 (hallux, or the great toe)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dorsal side of the base of the distal phalanx of the big toe</p>]]></text>
+    </answer>
+  </question>
+</quiz>
