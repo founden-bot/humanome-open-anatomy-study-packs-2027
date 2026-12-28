@@ -3,7 +3,7 @@
   "license": "CC BY-SA 4.0",
   "count": 172,
   "interactive_3d_quiz": "https://humanome.co/quiz/muscle-attachments",
-  "atlas_reference": "https://humanome.co/muscle-origins-and-insertions",
+  "atlas_reference": "https://humanome.co/muscles",
   "muscles": [
     {
       "muscle": "Abductor Digiti Minimi Of Foot",
@@ -14,7 +14,7 @@
       "innervation": "Lateral plantar nerve",
       "blood_supply": "Lateral plantar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_foot"
     },
     {
@@ -26,7 +26,7 @@
       "innervation": "Deep branch of ulnar nerve",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand"
     },
     {
@@ -38,7 +38,7 @@
       "innervation": "Medial plantar nerve",
       "blood_supply": "Medial plantar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
     },
     {
@@ -50,7 +50,7 @@
       "innervation": "Recurrent branch of the median nerve",
       "blood_supply": "Superficial palmar arch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle"
     },
     {
@@ -62,7 +62,7 @@
       "innervation": "Posterior interosseous nerve (C7, C8), from the radial nerve",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle"
     },
     {
@@ -74,7 +74,7 @@
       "innervation": "Obturator nerve",
       "blood_supply": "Deep femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_brevis_muscle"
     },
     {
@@ -86,7 +86,7 @@
       "innervation": "Lateral plantar nerve",
       "blood_supply": "Lateral plantar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
     },
     {
@@ -98,7 +98,7 @@
       "innervation": "Anterior branch of obturator nerve",
       "blood_supply": "Deep femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_longus_muscle"
     },
     {
@@ -110,7 +110,7 @@
       "innervation": "Posterior branch of obturator nerve (adductor) and sciatic nerve (hamstring)",
       "blood_supply": "Deep femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_magnus_muscle"
     },
     {
@@ -122,7 +122,7 @@
       "innervation": "Posterior branch of obturator nerve",
       "blood_supply": "Obturator artery and the medial circumflex femoral artery of the femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_minimus_muscle"
     },
     {
@@ -134,7 +134,7 @@
       "innervation": "Deep branch of the ulnar nerve (C8, T1)",
       "blood_supply": "Deep palmar arch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
     },
     {
@@ -146,7 +146,7 @@
       "innervation": "Radial nerve (C7, C8)",
       "blood_supply": "Deep brachial artery, recurrent interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Anconeus_muscle"
     },
     {
@@ -158,7 +158,7 @@
       "innervation": "Musculocutaneous nerve (C5–C7)",
       "blood_supply": "Brachial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Biceps"
     },
     {
@@ -170,7 +170,7 @@
       "innervation": "Long head: tibial nerve; short head: common fibular nerve",
       "blood_supply": "Deep femoral artery, perforating arteries; long head of biceps femoris: perforating branches from profunda femoris artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Biceps_femoris_muscle"
     },
     {
@@ -182,7 +182,7 @@
       "innervation": "Musculocutaneous nerve (C5-C7) and radial nerve (C5, C6)",
       "blood_supply": "Radial recurrent artery, brachial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Brachialis_muscle"
     },
     {
@@ -194,7 +194,7 @@
       "innervation": "Radial nerve (C5, C6)",
       "blood_supply": "Radial recurrent artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Brachioradialis"
     },
     {
@@ -206,7 +206,7 @@
       "innervation": "Buccal branch of the facial nerve (VII cranial nerve)",
       "blood_supply": "Buccal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Bucinator_muscle"
     },
     {
@@ -218,7 +218,7 @@
       "innervation": "Musculocutaneous nerve (C5, C6, and C7)",
       "blood_supply": "Brachial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
     },
     {
@@ -230,7 +230,7 @@
       "innervation": "Facial nerve",
       "blood_supply": "Ophthalmic artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Corrugator_supercilii_muscle"
     },
     {
@@ -242,7 +242,7 @@
       "innervation": "External branch of superior laryngeal nerve (branch of the vagus nerve)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Cricothyroid_muscle"
     },
     {
@@ -254,7 +254,7 @@
       "innervation": "Axillary nerve",
       "blood_supply": "Thoracoacromial artery, anterior and posterior humeral circumflex artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Deltoid_muscle"
     },
     {
@@ -266,7 +266,7 @@
       "innervation": "Marginal mandibular branch of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle"
     },
     {
@@ -278,7 +278,7 @@
       "innervation": "Marginal mandibular branch of the facial nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Depressor_labii_inferioris_muscle"
     },
     {
@@ -290,7 +290,7 @@
       "innervation": "Buccal branch of the facial nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Depressor_septi_nasi_muscle"
     },
     {
@@ -302,7 +302,7 @@
       "innervation": "Phrenic nerve (C3-C5); the lower intercostal nerves carry sensation only",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
     },
     {
@@ -314,7 +314,7 @@
       "innervation": "Anterior belly - mandibular division (V3) of the trigeminal (CN V) via the mylohyoid nerve; posterior belly - facial nerve (CN VII)",
       "blood_supply": "Anterior belly - Submental branch of facial artery; posterior belly - occipital artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Digastric_muscle"
     },
     {
@@ -326,7 +326,7 @@
       "innervation": "Deep branch of the radial nerve",
       "blood_supply": "Radial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle"
     },
     {
@@ -338,7 +338,7 @@
       "innervation": "Radial nerve",
       "blood_supply": "Radial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
     },
     {
@@ -350,7 +350,7 @@
       "innervation": "Posterior interosseous nerve",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
     },
     {
@@ -362,7 +362,7 @@
       "innervation": "Posterior interosseous nerve (C7, 8)",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
     },
     {
@@ -374,7 +374,7 @@
       "innervation": "Posterior interosseous nerve",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
     },
     {
@@ -386,7 +386,7 @@
       "innervation": "Deep fibular nerve",
       "blood_supply": "Dorsalis pedis artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle"
     },
     {
@@ -398,7 +398,7 @@
       "innervation": "Deep fibular nerve",
       "blood_supply": "Anterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle"
     },
     {
@@ -410,7 +410,7 @@
       "innervation": "Deep fibular nerve",
       "blood_supply": "Dorsalis pedis artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_hallucis_brevis_muscle"
     },
     {
@@ -422,7 +422,7 @@
       "innervation": "Deep fibular nerve, L5 (L4-S1)",
       "blood_supply": "Anterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle"
     },
     {
@@ -434,7 +434,7 @@
       "innervation": "Posterior interosseous nerve",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
     },
     {
@@ -446,7 +446,7 @@
       "innervation": "Posterior interosseous nerve",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle"
     },
     {
@@ -458,7 +458,7 @@
       "innervation": "Posterior interosseous nerve (branching from the radial nerve)",
       "blood_supply": "Posterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
     },
     {
@@ -470,7 +470,7 @@
       "innervation": "Thoraco-abdominal nerves (T7-11) and subcostal nerve (T12)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
     },
     {
@@ -482,7 +482,7 @@
       "innervation": "Intercostal nerves",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/External_intercostal_muscles"
     },
     {
@@ -494,7 +494,7 @@
       "innervation": "Superficial fibular nerve",
       "blood_supply": "Fibular (peroneal) artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Fibularis_brevis"
     },
     {
@@ -506,7 +506,7 @@
       "innervation": "Superficial fibular nerve",
       "blood_supply": "Fibular (peroneal) artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Fibularis_longus"
     },
     {
@@ -518,7 +518,7 @@
       "innervation": "Deep fibular nerve",
       "blood_supply": "Anterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Fibularis_tertius"
     },
     {
@@ -530,7 +530,7 @@
       "innervation": "Median nerve",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle"
     },
     {
@@ -542,7 +542,7 @@
       "innervation": "Muscular branches of ulnar nerve (from C8 and T1)",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
     },
     {
@@ -554,7 +554,7 @@
       "innervation": "Medial plantar nerve",
       "blood_supply": "Medial and lateral plantar arteries and plantar arch, plantar metatarsal and plantar digital arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle"
     },
     {
@@ -566,7 +566,7 @@
       "innervation": "Tibial nerve",
       "blood_supply": "Posterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle"
     },
     {
@@ -578,7 +578,7 @@
       "innervation": "Lateral part of the muscle by median (anterior interosseous), medial (ulnar) part of the muscle by muscular branches of ulnar",
       "blood_supply": "Anterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
     },
     {
@@ -590,7 +590,7 @@
       "innervation": "Median nerve",
       "blood_supply": "Ulnar and radial arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
     },
     {
@@ -602,7 +602,7 @@
       "innervation": "Medial plantar nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
     },
     {
@@ -614,7 +614,7 @@
       "innervation": "Tibial nerve, S2 and S3",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle"
     },
     {
@@ -626,7 +626,7 @@
       "innervation": "Recurrent branch of the median nerve, deep branch of ulnar nerve (medial head)",
       "blood_supply": "Superficial palmar arch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
     },
     {
@@ -638,7 +638,7 @@
       "innervation": "Anterior interosseous nerve (branch of median nerve) (C8, T1)",
       "blood_supply": "Anterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle"
     },
     {
@@ -650,7 +650,7 @@
       "innervation": "Temporal branches of the facial nerve",
       "blood_supply": "Supraorbital and supratrochlear arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Frontalis_muscle"
     },
     {
@@ -662,7 +662,7 @@
       "innervation": "Tibial nerve from the sciatic, specifically, nerve roots S1–S2",
       "blood_supply": "Sural arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gastrocnemius_muscle"
     },
     {
@@ -674,7 +674,7 @@
       "innervation": "Hypoglossal nerve",
       "blood_supply": "Lingual artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Genioglossus"
     },
     {
@@ -686,7 +686,7 @@
       "innervation": "C1 via the hypoglossal nerve",
       "blood_supply": "Branches of the lingual artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Geniohyoid_muscle"
     },
     {
@@ -698,7 +698,7 @@
       "innervation": "Inferior gluteal nerve (L5, S1 and S2 nerve roots)",
       "blood_supply": "Superior and inferior gluteal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gluteus_maximus"
     },
     {
@@ -710,7 +710,7 @@
       "innervation": "Superior gluteal nerve (L4, L5, S1 nerve roots)",
       "blood_supply": "Superior gluteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gluteus_medius"
     },
     {
@@ -722,7 +722,7 @@
       "innervation": "Superior gluteal nerve (L4, L5, S1 nerve roots)",
       "blood_supply": "Superior gluteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gluteus_minimus"
     },
     {
@@ -734,7 +734,7 @@
       "innervation": "Anterior branch of obturator nerve",
       "blood_supply": "Medial circumflex femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gracilis_muscle"
     },
     {
@@ -746,7 +746,7 @@
       "innervation": "Hypoglossal nerve (CN XII)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Hyoglossus"
     },
     {
@@ -758,7 +758,7 @@
       "innervation": "Femoral nerve",
       "blood_supply": "Medial femoral circumflex artery, iliac branch of iliolumbar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Iliacus_muscle"
     },
     {
@@ -770,7 +770,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Intercostal and lumbar arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Iliocostalis"
     },
     {
@@ -782,7 +782,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Intercostal and lumbar arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Iliocostalis"
     },
     {
@@ -794,7 +794,7 @@
       "innervation": "Nerve to quadratus femoris (L4-S1)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gemelli_muscles"
     },
     {
@@ -806,7 +806,7 @@
       "innervation": "Oculomotor nerve",
       "blood_supply": "Ophthalmic artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Inferior_oblique_muscle"
     },
     {
@@ -818,7 +818,7 @@
       "innervation": "Pharyngeal plexus of vagus nerve, recurrent laryngeal nerve and superior laryngeal nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Inferior_pharyngeal_constrictor_muscle"
     },
     {
@@ -830,7 +830,7 @@
       "innervation": "Inferior branch of oculomotor nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Inferior_rectus_muscle"
     },
     {
@@ -842,7 +842,7 @@
       "innervation": "Suprascapular nerve",
       "blood_supply": "Suprascapular and circumflex scapular arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Infraspinatus_muscle"
     },
     {
@@ -854,7 +854,7 @@
       "innervation": "Intercostal nerves",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Innermost_intercostal_muscle"
     },
     {
@@ -866,7 +866,7 @@
       "innervation": "Thoracoabdominal nn. (T7-T11), subcostal n. (T12), iliohypogastric n. (L1) and ilioinguinal n. (L1)",
       "blood_supply": "Subcostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle"
     },
     {
@@ -878,7 +878,7 @@
       "innervation": "Intercostal nerves",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Internal_intercostal_muscles"
     },
     {
@@ -890,7 +890,7 @@
       "innervation": "Recurrent laryngeal branch of the vagus",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Lateral_cricoarytenoid_muscle"
     },
     {
@@ -902,7 +902,7 @@
       "innervation": "Lateral pterygoid nerve from mandibular nerve",
       "blood_supply": "Pterygoid branches of maxillary artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle"
     },
     {
@@ -914,7 +914,7 @@
       "innervation": "Abducens nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Lateral_rectus_muscle"
     },
     {
@@ -926,7 +926,7 @@
       "innervation": "Thoracodorsal nerve (C6, C7, C8)",
       "blood_supply": "Thoracodorsal branch of the subscapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle"
     },
     {
@@ -938,7 +938,7 @@
       "innervation": "Buccal branches of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Levator_anguli_oris"
     },
     {
@@ -950,7 +950,7 @@
       "innervation": "Buccal branch of the facial nerve (C.N. VII)",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Levator_labii_superioris"
     },
     {
@@ -962,7 +962,7 @@
       "innervation": "Superior division of oculomotor nerve",
       "blood_supply": "Muscular branches of ophthalmic artery and supraorbital artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Levator_palpebrae_superioris_muscle"
     },
     {
@@ -974,7 +974,7 @@
       "innervation": "Cervical nerve (C3, C4) and dorsal scapular nerve (C5)",
       "blood_supply": "Dorsal scapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle"
     },
     {
@@ -986,7 +986,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Vertebral, deep cervical and occipital arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Longissimus"
     },
     {
@@ -998,7 +998,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Posterior intercostal, lumbar and lateral sacral arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Longissimus"
     },
     {
@@ -1010,7 +1010,7 @@
       "innervation": "Anterior rami of spinal nerves C1-C3",
       "blood_supply": "Ascending cervical artery, ascending pharyngeal artery, vertebral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Longus_capitis_muscle"
     },
     {
@@ -1022,7 +1022,7 @@
       "innervation": "Anterior rami of spinal nerves C2-C6",
       "blood_supply": "Ascending pharyngeal artery and vertebral arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Longus_colli_muscle"
     },
     {
@@ -1034,7 +1034,7 @@
       "innervation": "Mandibular nerve (V3)",
       "blood_supply": "Masseteric artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Masseter_muscle"
     },
     {
@@ -1046,7 +1046,7 @@
       "innervation": "Mandibular nerve via nerve to medial pterygoid",
       "blood_supply": "Pterygoid branches of maxillary artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle"
     },
     {
@@ -1058,7 +1058,7 @@
       "innervation": "Inferior division of the oculomotor nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Medial_rectus_muscle"
     },
     {
@@ -1070,7 +1070,7 @@
       "innervation": "Marginal mandibular branch of the facial nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Mentalis"
     },
     {
@@ -1082,7 +1082,7 @@
       "innervation": "Pharyngeal plexus of vagus nerve",
       "blood_supply": "Ascending pharyngeal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle"
     },
     {
@@ -1094,7 +1094,7 @@
       "innervation": "Mylohyoid nerve, from inferior alveolar branch of mandibular nerve",
       "blood_supply": "Mylohyoid branch of inferior alveolar artery and submental artery of facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Mylohyoid_muscle"
     },
     {
@@ -1106,7 +1106,7 @@
       "innervation": "Buccal branch of the facial nerve",
       "blood_supply": "Superior labial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Nasalis_muscle"
     },
     {
@@ -1118,7 +1118,7 @@
       "innervation": "Recurrent laryngeal branch of the vagus",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Oblique_arytenoid"
     },
     {
@@ -1130,7 +1130,7 @@
       "innervation": "Posterior branch of obturator nerve (L3, L4)",
       "blood_supply": "Obturator artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/External_obturator_muscle"
     },
     {
@@ -1142,7 +1142,7 @@
       "innervation": "Nerve to obturator internus (L5, S1, S2)",
       "blood_supply": "Inferior gluteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Internal_obturator_muscle"
     },
     {
@@ -1154,7 +1154,7 @@
       "innervation": "Posterior auricular nerve (a branch of the facial nerve)",
       "blood_supply": "Occipital artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Occipitalis_muscle"
     },
     {
@@ -1166,7 +1166,7 @@
       "innervation": "Ansa cervicalis (C1-C3)",
       "blood_supply": "Branches from the inferior thyroid artery (ITA)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Omohyoid_muscle"
     },
     {
@@ -1178,7 +1178,7 @@
       "innervation": "Deep branch of ulnar nerve (C8 and T1)",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand"
     },
     {
@@ -1190,7 +1190,7 @@
       "innervation": "Recurrent branch of the median nerve",
       "blood_supply": "Superficial palmar arch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle"
     },
     {
@@ -1202,7 +1202,7 @@
       "innervation": "Temporal (orbital, palpebral) and zygomatic (lacrimal) branches of facial nerve",
       "blood_supply": "Ophthalmic, zygomatico-orbital and angular arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle"
     },
     {
@@ -1214,7 +1214,7 @@
       "innervation": "Buccal branches of the facial nerve (CN VII)",
       "blood_supply": "Inferior labial artery and superior labial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle"
     },
     {
@@ -1226,7 +1226,7 @@
       "innervation": "Pharyngeal branch of vagus nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Palatopharyngeus_muscle"
     },
     {
@@ -1238,7 +1238,7 @@
       "innervation": "Deep branch of ulnar nerve",
       "blood_supply": "Palmar metacarpal artery of deep palmar arch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
     },
     {
@@ -1250,7 +1250,7 @@
       "innervation": "Median nerve",
       "blood_supply": "Ulnar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Palmaris_longus_muscle"
     },
     {
@@ -1262,7 +1262,7 @@
       "innervation": "Femoral nerve, sometimes obturator nerve",
       "blood_supply": "Obturator artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pectineus_muscle"
     },
     {
@@ -1274,7 +1274,7 @@
       "innervation": "Lateral pectoral nerve and medial pectoral nerve; Clavicular head: C5 and C6; Sternocostal head: C7, C8 and T1",
       "blood_supply": "Pectoral branch of the thoracoacromial trunk",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pectoralis_major"
     },
     {
@@ -1286,7 +1286,7 @@
       "innervation": "Medial pectoral nerve (C8)",
       "blood_supply": "Pectoral branch of the thoracoacromial trunk",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pectoralis_minor"
     },
     {
@@ -1298,7 +1298,7 @@
       "innervation": "Nerve to the piriformis (L5, S1, and S2)",
       "blood_supply": "Inferior gluteal, lateral sacral and superior gluteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Piriformis_muscle"
     },
     {
@@ -1310,7 +1310,7 @@
       "innervation": "Lateral plantar nerve",
       "blood_supply": "Plantar arch, plantar metatarsal and dorsal metatarsal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
     },
     {
@@ -1322,7 +1322,7 @@
       "innervation": "Tibial nerve from anterior rami of S1-S2",
       "blood_supply": "Sural arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Plantaris_muscle"
     },
     {
@@ -1334,7 +1334,7 @@
       "innervation": "Cervical branch of the facial nerve",
       "blood_supply": "Branches of the submental artery and suprascapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Platysma_muscle"
     },
     {
@@ -1346,7 +1346,7 @@
       "innervation": "Tibial nerve",
       "blood_supply": "Popliteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Popliteus_muscle"
     },
     {
@@ -1358,7 +1358,7 @@
       "innervation": "Recurrent laryngeal nerve branch of the vagus nerve (CN X)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Posterior_cricoarytenoid_muscle"
     },
     {
@@ -1370,7 +1370,7 @@
       "innervation": "Temporal branch of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Procerus_muscle"
     },
     {
@@ -1382,7 +1382,7 @@
       "innervation": "Median nerve (anterior interosseous nerve)",
       "blood_supply": "Anterior interosseous artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle"
     },
     {
@@ -1394,7 +1394,7 @@
       "innervation": "Median nerve",
       "blood_supply": "Ulnar artery and radial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
     },
     {
@@ -1406,7 +1406,7 @@
       "innervation": "Lumbar plexus via anterior branches of L1–L3 nerves",
       "blood_supply": "Lumbar branch of iliolumbar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Psoas_major_muscle"
     },
     {
@@ -1418,7 +1418,7 @@
       "innervation": "Subcostal nerve (T12)",
       "blood_supply": "Inferior and superior epigastric arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Pyramidalis_muscle"
     },
     {
@@ -1430,7 +1430,7 @@
       "innervation": "Nerve to quadratus femoris (L4-S1)",
       "blood_supply": "Inferior gluteal artery, medial circumflex femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle"
     },
     {
@@ -1442,7 +1442,7 @@
       "innervation": "The twelfth thoracic and first through fourth ventral rami of lumbar nerves (T12, L1-L4)",
       "blood_supply": "Lumbar arteries, lumbar branch of iliolumbar artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle"
     },
     {
@@ -1454,7 +1454,7 @@
       "innervation": "Lateral plantar nerve (S1, 2)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
     },
     {
@@ -1466,7 +1466,7 @@
       "innervation": "Segmentally by thoraco-abdominal nerves (T7 to T11) and subcostal (T12)",
       "blood_supply": "Inferior epigastric artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle"
     },
     {
@@ -1478,7 +1478,7 @@
       "innervation": "Femoral nerve",
       "blood_supply": "Descending branch of the lateral femoral circumflex artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Rectus_femoris_muscle"
     },
     {
@@ -1490,7 +1490,7 @@
       "innervation": "Dorsal scapular nerve (C5)",
       "blood_supply": "Dorsal scapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle"
     },
     {
@@ -1502,7 +1502,7 @@
       "innervation": "Dorsal scapular nerve (C4–5)",
       "blood_supply": "Deep branch of transverse cervical artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle"
     },
     {
@@ -1514,7 +1514,7 @@
       "innervation": "Buccal branch of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Risorius"
     },
     {
@@ -1526,7 +1526,7 @@
       "innervation": "Posterior rami of spinal nerves",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Rotatores_muscles"
     },
     {
@@ -1538,7 +1538,7 @@
       "innervation": "Femoral nerve (sometimes from the intermediate cutaneous nerve of thigh)",
       "blood_supply": "Femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Sartorius_muscle"
     },
     {
@@ -1550,7 +1550,7 @@
       "innervation": "Anterior rami of cervical nerves (C4-C6)",
       "blood_supply": "Ascending cervical artery (branch of the inferior thyroid artery)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Scalene_muscles"
     },
     {
@@ -1562,7 +1562,7 @@
       "innervation": "Anterior rami of cervical nerves (C3-C8)",
       "blood_supply": "Ascending cervical artery (branch of the inferior thyroid artery)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Scalene_muscles"
     },
     {
@@ -1574,7 +1574,7 @@
       "innervation": "Anterior rami of cervical nerves (C6-C8)",
       "blood_supply": "Ascending cervical artery (branch of the inferior thyroid artery)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Scalene_muscles"
     },
     {
@@ -1586,7 +1586,7 @@
       "innervation": "Tibial part of sciatic nerve (L5, S1, S2)",
       "blood_supply": "Profunda femoris and gluteal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Semimembranosus_muscle"
     },
     {
@@ -1598,7 +1598,7 @@
       "innervation": "Tibial part of sciatic nerve (L5, S1, S2)",
       "blood_supply": "Inferior gluteal artery, perforating arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Semitendinosus_muscle"
     },
     {
@@ -1610,7 +1610,7 @@
       "innervation": "Long thoracic nerve (from roots of brachial plexus C5-C7)",
       "blood_supply": "Lateral thoracic artery, superior thoracic artery (upper part), thoracodorsal artery (lower part)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
     },
     {
@@ -1622,7 +1622,7 @@
       "innervation": "Intercostal nerves T9 through T12",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle"
     },
     {
@@ -1634,7 +1634,7 @@
       "innervation": "2nd through 5th intercostal nerves",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle"
     },
     {
@@ -1646,7 +1646,7 @@
       "innervation": "Tibial nerve, specifically, nerve roots L5–S2",
       "blood_supply": "Popliteal artery, posterior tibial artery, peroneal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Soleus_muscle"
     },
     {
@@ -1658,7 +1658,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Vertebral, deep cervical and occipital arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Spinalis"
     },
     {
@@ -1670,7 +1670,7 @@
       "innervation": "Posterior branch of spinal nerve",
       "blood_supply": "Posterior intercostal and lumbar arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Spinalis"
     },
     {
@@ -1682,7 +1682,7 @@
       "innervation": "Posterior ramus of spinal nerves C3 and C4",
       "blood_supply": "Muscular branches of the occipital artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
     },
     {
@@ -1694,7 +1694,7 @@
       "innervation": "Motor: spinal accessory nerve; sensory: cervical plexus; Proprioceptive: ventral primary rami of C2 and C3",
       "blood_supply": "Occipital artery and the superior thyroid artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
     },
     {
@@ -1706,7 +1706,7 @@
       "innervation": "C1-C3 by a branch of ansa cervicalis",
       "blood_supply": "Superior thyroid artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Sternohyoid_muscle"
     },
     {
@@ -1718,7 +1718,7 @@
       "innervation": "Ansa cervicalis",
       "blood_supply": "Superior thyroid artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Sternothyroid_muscle"
     },
     {
@@ -1730,7 +1730,7 @@
       "innervation": "Facial nerve (CN VII)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Stylohyoid_muscle"
     },
     {
@@ -1742,7 +1742,7 @@
       "innervation": "Glossopharyngeal nerve (CN IX)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Stylopharyngeus_muscle"
     },
     {
@@ -1754,7 +1754,7 @@
       "innervation": "Subclavian nerve",
       "blood_supply": "Thoracoacromial trunk, clavicular branch",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Subclavius_muscle"
     },
     {
@@ -1766,7 +1766,7 @@
       "innervation": "Upper subscapular nerve, lower subscapular nerve (C5, C6)",
       "blood_supply": "Subscapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Subscapularis_muscle"
     },
     {
@@ -1778,7 +1778,7 @@
       "innervation": "Nerve to obturator internus (L5, S1, S2)",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Gemelli_muscles"
     },
     {
@@ -1790,7 +1790,7 @@
       "innervation": "Trochlear nerve",
       "blood_supply": "Lateral muscular branch of the ophthalmic artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Superior_oblique_muscle"
     },
     {
@@ -1802,7 +1802,7 @@
       "innervation": "Pharyngeal plexus of vagus nerve",
       "blood_supply": "Ascending pharyngeal artery and tonsillar branch of facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Superior_pharyngeal_constrictor_muscle"
     },
     {
@@ -1814,7 +1814,7 @@
       "innervation": "Oculomotor nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Superior_rectus_muscle"
     },
     {
@@ -1826,7 +1826,7 @@
       "innervation": "Deep branch of the radial nerve",
       "blood_supply": "Radial recurrent artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Supinator_muscle"
     },
     {
@@ -1838,7 +1838,7 @@
       "innervation": "Suprascapular nerve",
       "blood_supply": "Suprascapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Supraspinatus_muscle"
     },
     {
@@ -1850,7 +1850,7 @@
       "innervation": "Deep temporal nerves, branches of the anterior division of the mandibular nerve (V3)",
       "blood_supply": "Deep temporal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Temporalis_muscle"
     },
     {
@@ -1862,7 +1862,7 @@
       "innervation": "Temporal branches of the facial nerve",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Temporoparietalis_muscle"
     },
     {
@@ -1874,7 +1874,7 @@
       "innervation": "Superior gluteal nerve (L4, L5, S1)",
       "blood_supply": "Primarily lateral circumflex femoral artery, superior gluteal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
     },
     {
@@ -1886,7 +1886,7 @@
       "innervation": "Lower subscapular nerve (segmental levels C5 and C6)",
       "blood_supply": "Subscapular and circumflex scapular arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Teres_major_muscle"
     },
     {
@@ -1898,7 +1898,7 @@
       "innervation": "Axillary nerve (C5-C6)",
       "blood_supply": "Posterior circumflex humeral artery and the circumflex scapular artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Teres_minor_muscle"
     },
     {
@@ -1910,7 +1910,7 @@
       "innervation": "Recurrent laryngeal branch of the vagus",
       "blood_supply": "",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Thyroarytenoid_muscle"
     },
     {
@@ -1922,7 +1922,7 @@
       "innervation": "First cervical nerve (C1) via hypoglossal nerve",
       "blood_supply": "Superior thyroid artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle"
     },
     {
@@ -1934,7 +1934,7 @@
       "innervation": "Deep fibular (peroneal) nerve (L4, L5)",
       "blood_supply": "Anterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
     },
     {
@@ -1946,7 +1946,7 @@
       "innervation": "Tibial nerve",
       "blood_supply": "Posterior tibial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
     },
     {
@@ -1958,7 +1958,7 @@
       "innervation": "Recurrent laryngeal branch of the vagus",
       "blood_supply": "Superior laryngeal artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Arytenoid_muscle"
     },
     {
@@ -1970,7 +1970,7 @@
       "innervation": "Thoracoabdominal nn. (T6-T11), Subcostal n. (T12), iliohypogastric nerve (L1), and ilioinguinal nerve (L1)",
       "blood_supply": "Subcostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle"
     },
     {
@@ -1982,7 +1982,7 @@
       "innervation": "Intercostal nerves",
       "blood_supply": "Intercostal arteries",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
     },
     {
@@ -1994,7 +1994,7 @@
       "innervation": "Accessory nerve (motor); cervical spinal nerves C3 and C4 (motor and sensation)",
       "blood_supply": "Superficial branch of transverse cervical artery or superficial cervical artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Trapezius"
     },
     {
@@ -2006,7 +2006,7 @@
       "innervation": "Radial nerve",
       "blood_supply": "Deep brachial artery, posterior circumflex humeral artery (long head only)",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Triceps"
     },
     {
@@ -2018,7 +2018,7 @@
       "innervation": "Femoral nerve",
       "blood_supply": "Femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle"
     },
     {
@@ -2030,7 +2030,7 @@
       "innervation": "Femoral nerve",
       "blood_supply": "Lateral circumflex femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle"
     },
     {
@@ -2042,7 +2042,7 @@
       "innervation": "Femoral nerve",
       "blood_supply": "Femoral artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Vastus_medialis"
     },
     {
@@ -2054,7 +2054,7 @@
       "innervation": "Zygomatic and buccal branches of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle"
     },
     {
@@ -2066,7 +2066,7 @@
       "innervation": "Buccal branch of the facial nerve",
       "blood_supply": "Facial artery",
       "practice_url": "https://humanome.co/quiz/muscle-attachments",
-      "atlas_url": "https://humanome.co/muscle-origins-and-insertions",
+      "atlas_url": "https://humanome.co/muscles",
       "source": "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle"
     }
   ]
