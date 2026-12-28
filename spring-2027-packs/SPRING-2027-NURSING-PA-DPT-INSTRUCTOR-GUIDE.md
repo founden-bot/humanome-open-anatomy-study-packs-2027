@@ -5,7 +5,7 @@ Open-licensed (CC BY-SA 4.0) study guides, 172-muscle origin/insertion/action/in
 ## Interactive 3D Practicals & Converters (Free in Browser)
 - **3D Muscle Origins & Insertions Quiz (171 muscles):** https://humanome.co/quiz/muscle-attachments
 - **Clinical & Board-Exam 3D Spotter Practicals (9 tracks):** https://humanome.co/clinical-licensing-anatomy
-  - Nursing (NCLEX-RN): https://humanome.co/nclex-anatomy | TEAS 7: https://humanome.co/teas-anatomy-physiology | HESI A2: https://humanome.co/hesi-a2-anatomy-physiology
+  - Nursing (NCLEX-RN): https://humanome.co/nclex-anatomy | TEAS 7: https://humanome.co/teas-anatomy-physiology-study-guide | HESI A2: https://humanome.co/hesi-a2-anatomy-physiology-study-guide
   - Physician Assistant (PANCE): https://humanome.co/pance-anatomy
   - Physical Therapy (DPT / NPTE): https://humanome.co/npte-anatomy
 - **Spring 2027 Course & Syllabus Practical Mapper:** https://humanome.co/spring-2027
