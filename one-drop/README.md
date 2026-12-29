@@ -4,6 +4,12 @@ How does a red blood cell reach the kidney from a runner’s foot? What can leav
 
 **[Download the student lab guide](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-student.pdf)** or [get the offline activity](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-open.zip). Unzip the activity, then open `index.html` in a browser. All four diagrams, 12 questions, explanations and the final score work offline. Select a picture to enlarge it. Use Tab, Enter and Escape on a keyboard. The questions also work as text.
 
+## First week of A&P II
+
+[Where does the water go? · Download the H5P prelab](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/water-balance.h5p). Import the file into a course with H5P Question Set 1.20 and Multiple Choice 1.16 installed. Ask learners to work through the six questions on antidiuretic hormone (ADH), then predict how the feedback loop changes after water replacement. Every answer has an explanation. The activity uses text alone.
+
+For a visual follow-up, try the [3D endocrine round](https://humanome.co/?quiz=endocrine&utm_source=h5p&utm_medium=lab&utm_campaign=one-drop-2027&utm_content=feedback) and use page 4 of the student guide to point out the source and release site of ADH.
+
 ## Assign it in your syllabus
 
 > Before lab, complete **One Drop**. Follow the red cell through the heart, lungs and kidney. Then follow the water-saving signal from the brain. Bring one sentence explaining where the cell and a water molecule can take different routes. Be ready to point to a structure that supports your answer.
