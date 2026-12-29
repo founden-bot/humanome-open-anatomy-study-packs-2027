@@ -37,3 +37,5 @@ Try the round for the station you found hardest. Turn the model to find a landma
 ## Sources and permissions
 
 The activity aligns with *Anatomy and Physiology 2e* chapters 17, 19, 20, 22, 25 and 26. Humanome adapted and numbered OpenStax College figures 19.9, 20.23 and 25.8 under CC BY 3.0 and the archived OpenStax figure 17.8 under CC BY 4.0. The student handout and interactive edition give the figure sources and license addresses. Original One Drop questions, explanations and activity code © 2026 Humanome, CC BY 4.0. The publisher marks are excluded. Font licenses are included in the interactive edition.
+
+Permanent archive and DOI: [10.5281/zenodo.25740622](https://doi.org/10.5281/zenodo.25740622) (all seven files archived on Zenodo). Also listed on [MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824243036), [itch.io](https://humanome.itch.io/one-drop), and [OER Commons](https://oercommons.org/courses/one-drop-a-p-ii-circulation-and-water-balance-lab-scorm-common-cartridge-moodle-xml-h5p-pdfs).
