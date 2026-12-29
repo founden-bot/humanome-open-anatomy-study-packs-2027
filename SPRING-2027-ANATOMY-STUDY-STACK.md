@@ -4,6 +4,14 @@ Open-licensed (**CC BY-SA 4.0**) January 2027 study-stack guide uniting **Anki**
 
 Interactive web builder: **[humanome.co/anatomy-study-stack](https://humanome.co/anatomy-study-stack?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)**
 
+## Practice without connecting an account to Humanome
+
+[Open five sets of four questions](lab-pairs/anatomy-lab-notes.md). For NotebookLM, [download these notes](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-lab-notes.md) and add them as a source. For Claude with custom skills, [read the skill](skills/humanome-anatomy-lab/SKILL.md) and [download the ZIP](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/humanome-anatomy-lab.zip) for upload in Skills. Here is a prompt for the heart and lung sets.
+
+> Ask me how a red blood cell gets from the right ventricle to the left atrium. Let me answer first. Then tell me which parts of the route I left out. Wait for me to correct the route before we move on.
+
+[Trace blood through the heart in 3D](https://humanome.co/?quiz=heart-lab-practical&exam=nclex&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=study-stack).
+
 ## 1. Program-Specific Spring 2027 Study Stacks
 
 | Program | Syllabus 3D Mapper | Notion CSV Database | Recommended Free Anki Decks (.apkg) | Shared Study Group Starter |
@@ -26,9 +34,9 @@ You can also embed a rotatable 3D human body inside any Notion page by typing `/
 
 Students with existing Quizlet flashcard decks can export any set (**... -> Export -> Copy text**) and paste it at **[humanome.co/quizlet-to-3d-anatomy](https://humanome.co/quizlet-to-3d-anatomy?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)** (or upload PDFs, Word handouts, and lab-sheet photos at **[humanome.co/lab-practical-maker](https://humanome.co/lab-practical-maker)**) to drill those exact structures on a rotatable 3D body, numbered drawings, and real microscope slides.
 
-## 4. Connect to Claude, Gemini CLI, Perplexity, Cursor & VS Code (25 Free MCP Tools)
+## 4. Connect to Claude, Gemini CLI, Perplexity, Cursor & VS Code
 
-Humanome runs a zero-auth, read-only Streamable HTTP MCP server (Official MCP Registry `co.humanome/humanome` v1.2.0):
+Humanome runs a zero-auth, read-only Streamable HTTP MCP server (Official MCP Registry `co.humanome/humanome`):
 - Endpoint: `https://humanome.co/mcp` (alias: `https://humanome.co/api/mcp`)
 - Discovery manifests: `https://humanome.co/.well-known/mcp.json`, `https://humanome.co/.well-known/agent-card.json`, `https://humanome.co/llms.txt`
 - Setup guide & prompts: **[humanome.co/connect](https://humanome.co/connect)**

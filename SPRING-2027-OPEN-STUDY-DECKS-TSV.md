@@ -2,6 +2,12 @@
 
 Open-licensed (**CC BY-SA 4.0**) Spring 2027 study-deck and 3D lab practical ecosystem by **Humanome** (https://humanome.co) for college **A&P I & II**, **Nursing (BSN/ABSN, TEAS 7, NCLEX-RN)**, **Physical Therapy (DPT, NPTE)**, **Pre-Med (MCAT)**, **PA (PA-S1/PANCE)**, and **Medical (USMLE Step 1)** cohorts.
 
+## Try a lab with a partner
+
+[Pause the skeleton video at 4:54](https://www.youtube.com/watch?v=vQHDXHEFGic&t=294s). Name the highlighted bone before the answer appears. Which end is wider? Switch partners for [the muscle at 4:42](https://www.youtube.com/watch?v=Ggm0W1chrhk&t=282s). Where does its tendon attach to that bone?
+
+[Check the picture sheets and answers](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf) or [try a fresh 3D round on the upper limb](https://humanome.co/?quiz=upper-limb-lab-practical&exam=usmle&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=decks).
+
 ## Direct 3D Lab Practicals & Self-Serve Spring 2027 Access
 - **Free 3D Labeling Drills:** https://humanome.co/anatomy-diagrams-to-label
 - **Virtual Histology Microscope Lab:** https://humanome.co/virtual-histology-lab

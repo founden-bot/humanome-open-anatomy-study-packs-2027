@@ -8,6 +8,12 @@ Spring 2027 Semester & Full-Year Pro Pass: https://humanome.co/semester-pass
 
 Every module below includes a zero-login interactive 3D lab practical sample, a Canvas HTML iframe embed, a Notion /embed URL, a printable lab bench checklist (@media print), and a 1-click Study Group quiz launcher.
 
+## An activity for the first lab
+
+Stand in anatomical position with your palms facing forward. Which bone lies farther from the midline, the radius or the ulna? Explain how the thumb helps you decide. Ask your partner to point to the same bone on [the model at 4:54](https://www.youtube.com/watch?v=vQHDXHEFGic&t=294s) before the answer appears.
+
+[Print the worksheet and key](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf) and assign just the first page. For a second station, ask partners to [name structures on a 3D skeleton](https://humanome.co/?quiz=bones-lab-practical&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=syllabus). Accept “radius, on the thumb side” for the first question.
+
 ## Directional Terms, Body Regions & Cavities 3D Lab Module
 - **Course & Pacing:** A&P I · Week 1 (Week 1) · OpenStax A&P 2e Ch. 1
 - **Audience:** A&P I, Nursing BSN/ABSN Week 1, Pre-Med Biology
