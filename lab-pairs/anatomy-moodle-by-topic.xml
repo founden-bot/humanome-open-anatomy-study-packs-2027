@@ -1,0 +1,808 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/Humanome anatomy labs/01 Forearm bones</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Bones | Radius or ulna?: 1. In anatomical position with palms forward, which forearm bone is on the thumb side?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In anatomical position with palms forward, which forearm bone is on the thumb side?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The radius is lateral in this position. The ulna lies on the little-finger side.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Radius</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ulna</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Humerus</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Scaphoid</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Bones | Radius or ulna?: 2. Which bone forms the point of the elbow?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which bone forms the point of the elbow?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The olecranon is the projection at the upper end of the ulna.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Radius</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Humerus</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Ulna</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Scapula</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Bones | Radius or ulna?: 3. Which part of the humerus meets the head of the radius?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which part of the humerus meets the head of the radius?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The rounded capitulum meets the radius. The trochlea meets the ulna.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Trochlea</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Medial epicondyle</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Olecranon fossa</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Capitulum</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Bones | Radius or ulna?: 4. As you turn the palm from up to down with your elbow bent, which bone crosses over its neighbor?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;As you turn the palm from up to down with your elbow bent, which bone crosses over its neighbor?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;During pronation the radius crosses over the ulna. During supination they lie parallel.&lt;/p&gt;&lt;p&gt;Optional practice: &lt;a href="https://humanome.co/?quiz=bones-lab-practical&amp;amp;utm_source=moodle-bank&amp;amp;utm_medium=quiz-feedback&amp;amp;utm_campaign=lab-pairs-2027&amp;amp;utm_content=bones"&gt;Name the two forearm bones on the model&lt;/a&gt;.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Ulna</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Radius</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Humerus</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Lunate</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Humanome anatomy labs/02 Elbow muscles</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Muscles | Two ways to bend an elbow: 1. Which two-headed muscle on the front of the arm flexes the elbow and turns the palm up?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which two-headed muscle on the front of the arm flexes the elbow and turns the palm up?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Biceps brachii both bends the elbow and supinates the forearm.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Brachialis</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Triceps brachii</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Biceps brachii</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pronator teres</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Muscles | Two ways to bend an elbow: 2. Which bony landmark receives the distal tendon of biceps brachii?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which bony landmark receives the distal tendon of biceps brachii?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The tendon attaches to the radius. A pull on that bone can turn the palm up.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Olecranon</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Radial tuberosity</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ulnar tuberosity</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Deltoid tuberosity</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Muscles | Two ways to bend an elbow: 3. Which elbow flexor lies deep to biceps and attaches to the ulna?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which elbow flexor lies deep to biceps and attaches to the ulna?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Brachialis pulls the ulna toward the arm in any forearm rotation.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Brachialis</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brachioradialis</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Triceps brachii</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Deltoid</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>A&amp;P I · Muscles | Two ways to bend an elbow: 4. Which muscle pulls on the olecranon to straighten the elbow?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which muscle pulls on the olecranon to straighten the elbow?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Triceps brachii runs behind the elbow. Pulling on its tendon extends the joint.&lt;/p&gt;&lt;p&gt;Optional practice: &lt;a href="https://humanome.co/?quiz=muscles-lab-practical&amp;amp;utm_source=moodle-bank&amp;amp;utm_medium=quiz-feedback&amp;amp;utm_campaign=lab-pairs-2027&amp;amp;utm_content=muscles"&gt;Practice muscle identification on the 3D body&lt;/a&gt;.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Biceps brachii</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brachialis</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pronator teres</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Triceps brachii</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Humanome anatomy labs/03 Heart chambers and valves</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nursing · A&amp;P II | Through the heart: 1. Which valve separates the right atrium from the right ventricle?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which valve separates the right atrium from the right ventricle?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Blood moves from the right atrium through the tricuspid valve into the right ventricle.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Mitral</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Tricuspid</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pulmonary</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aortic</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nursing · A&amp;P II | Through the heart: 2. Which chamber receives blood directly from the pulmonary veins?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which chamber receives blood directly from the pulmonary veins?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The pulmonary veins bring blood from the lungs to the left atrium.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Left atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Right atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Left ventricle</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Right ventricle</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nursing · A&amp;P II | Through the heart: 3. Which valve must blood cross to enter the left ventricle from the left atrium?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which valve must blood cross to enter the left ventricle from the left atrium?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The mitral or bicuspid valve is the left atrioventricular valve.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Tricuspid</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Aortic</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pulmonary</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Mitral</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Nursing · A&amp;P II | Through the heart: 4. Which chamber ejects blood directly into the aorta?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which chamber ejects blood directly into the aorta?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The left ventricle pumps blood through the aortic valve into the aorta.&lt;/p&gt;&lt;p&gt;Optional practice: &lt;a href="https://humanome.co/?quiz=heart-lab-practical&amp;amp;exam=nclex&amp;amp;utm_source=moodle-bank&amp;amp;utm_medium=quiz-feedback&amp;amp;utm_campaign=lab-pairs-2027&amp;amp;utm_content=heart"&gt;Try a 3D heart practical&lt;/a&gt;.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Right ventricle</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Left atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Left ventricle</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Right atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Humanome anatomy labs/04 Pulmonary circulation</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pre-med · MCAT biology | Follow one red blood cell: 1. Where does blood go immediately after crossing the pulmonary valve?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Where does blood go immediately after crossing the pulmonary valve?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The pulmonary trunk divides into the two pulmonary arteries.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Aorta</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Left atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Superior vena cava</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Pulmonary trunk</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pre-med · MCAT biology | Follow one red blood cell: 2. Why is the vessel carrying blood from the heart toward a lung an artery?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Why is the vessel carrying blood from the heart toward a lung an artery?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Arteries carry blood away from the heart. Blood in the pulmonary arteries is relatively low in oxygen.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>It always carries oxygen-rich blood</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>It carries blood away from the heart</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>It drains into an atrium</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>It contains an air space</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pre-med · MCAT biology | Follow one red blood cell: 3. In which vessels does blood take up oxygen from air in the alveoli?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;In which vessels does blood take up oxygen from air in the alveoli?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;Oxygen diffuses across the thin barrier between an alveolus and its capillaries.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Pulmonary veins</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Bronchial arteries</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Pulmonary capillaries</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Coronary veins</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Pre-med · MCAT biology | Follow one red blood cell: 4. Which vessels complete the return trip from the lungs to the heart?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which vessels complete the return trip from the lungs to the heart?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The pulmonary veins carry oxygenated blood to the left atrium in normal adult circulation.&lt;/p&gt;&lt;p&gt;Optional practice: &lt;a href="https://humanome.co/?quiz=major-organs&amp;amp;exam=mcat&amp;amp;utm_source=moodle-bank&amp;amp;utm_medium=quiz-feedback&amp;amp;utm_campaign=lab-pairs-2027&amp;amp;utm_content=lungs"&gt;Locate the heart and lungs on the model&lt;/a&gt;.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pulmonary veins</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pulmonary arteries</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Coronary arteries</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Venae cavae</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/Humanome anatomy labs/05 Arm nerves</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>USMLE Step 1 · Upper limb | Which nerve carries the signal?: 1. Which nerve supplies the deltoid muscle that raises the arm to the side?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which nerve supplies the deltoid muscle that raises the arm to the side?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The axillary nerve passes around the surgical neck of the humerus to reach the deltoid.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Radial</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Axillary</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Median</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ulnar</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>USMLE Step 1 · Upper limb | Which nerve carries the signal?: 2. Which nerve supplies triceps brachii and gives rise to branches that extend the wrist?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which nerve supplies triceps brachii and gives rise to branches that extend the wrist?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The radial nerve supplies extensors in the arm and forearm.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Musculocutaneous</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Axillary</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ulnar</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Radial</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>USMLE Step 1 · Upper limb | Which nerve carries the signal?: 3. Which nerve travels through the carpal tunnel with the long finger flexor tendons?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which nerve travels through the carpal tunnel with the long finger flexor tendons?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The median nerve passes deep to the flexor retinaculum. The ulnar nerve follows a separate route.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Median</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Radial</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ulnar</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Musculocutaneous</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>USMLE Step 1 · Upper limb | Which nerve carries the signal?: 4. Which nerve supplies both biceps brachii and coracobrachialis?</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Which nerve supplies both biceps brachii and coracobrachialis?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The musculocutaneous nerve passes through coracobrachialis and supplies both muscles.&lt;/p&gt;&lt;p&gt;Optional practice: &lt;a href="https://humanome.co/?quiz=upper-limb-lab-practical&amp;amp;exam=usmle&amp;amp;utm_source=moodle-bank&amp;amp;utm_medium=quiz-feedback&amp;amp;utm_campaign=lab-pairs-2027&amp;amp;utm_content=nerves"&gt;Try a 3D upper limb practical&lt;/a&gt;.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Median</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Radial</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Musculocutaneous</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Axillary</text>
+      <feedback format="html">
+        <text />
+      </feedback>
+    </answer>
+  </question>
+</quiz>

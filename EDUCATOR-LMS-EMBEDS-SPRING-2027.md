@@ -6,9 +6,9 @@ Structured JSON Feed: https://humanome.co/feeds/educator-lms-embeds.json
 
 ## Assign a four-question lab
 
-[Common Cartridge for course import](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-labs.imscc) · [Moodle question bank](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle.xml) · [Picture sheets and answer key](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf)
+[Common Cartridge for course import](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-labs.imscc) · [Moodle questions by topic](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle-by-topic.xml) · [Picture sheets and answer key](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf)
 
-Pick bones, muscles, heart valves, pulmonary circulation or arm nerves. Each topic has four questions and feedback. Import the course file into a practice course, or choose Moodle XML in the question bank. Check the scoring and publish just the topic you need. The last two pages of the PDF contain the answers.
+Pick bones, muscles, heart valves, pulmonary circulation or arm nerves. Each topic has four questions and feedback. Import the course file into a practice course, or choose Moodle XML and “Get category from file” in the question bank. Check the scoring and publish just the topic you need. The last two pages of the PDF contain the answers.
 
 For a nursing group, start with the heart sheet. Ask partners to name the valve between each atrium and ventricle. Have them [find the same structures from a different angle](https://humanome.co/?quiz=heart-lab-practical&exam=nclex&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=educator).
 

@@ -20,7 +20,9 @@ Syllabus text you can copy
 
 > Pick the sheet for this week's lab. Try the picture first. Write one sentence explaining each of your four answers. Check your answers on the last two pages. Bring one pair of structures you still confuse to the next lab.
 
-[Download the Common Cartridge](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-labs.imscc) for five course modules with four automatically scored questions each, unlimited attempts and separate practice pages. For Moodle, [import this XML file](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle.xml) into the question bank instead. Check the points and feedback settings in your course before assigning it. The question files include solutions.
+[Download the Common Cartridge](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-labs.imscc) for five course modules with four automatically scored questions each, unlimited attempts and separate practice pages.
+
+**Moodle** · Choose just one of these two question banks. [Import by topic](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle-by-topic.xml) with “Get category from file” checked to make five groups. The fourth question in each group offers an optional 3D exercise when students review feedback. For a single bank without the links, use the [plain XML file](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle.xml). Check the points and feedback settings in your course before assigning it. The question files include solutions.
 
 ## Study on your own
 
