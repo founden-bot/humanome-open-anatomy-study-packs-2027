@@ -4,6 +4,12 @@ Self-Serve Classroom License Packs: https://humanome.co/for-instructors | Depart
 Student Access Code Entry: https://humanome.co/join | Printable Syllabus Modules: https://humanome.co/syllabus-modules
 Structured JSON Feed: https://humanome.co/feeds/educator-lms-embeds.json
 
+## A&P II · Assign One Drop
+
+Use the [SCORM 1.2 activity](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-scorm.zip) for one percentage score, or the [Common Cartridge](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop.imscc) for four short quizzes. Both work without a Humanome account. For the Moodle question bank, [import the XML file](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-moodle.xml). [Read the syllabus text and grading notes](one-drop/).
+
+To start with hormones, assign station 4 on its own. Ask learners what changes when the collecting ducts become more permeable to water.
+
 ## Assign a four-question lab
 
 [Common Cartridge for course import](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-labs.imscc) · [Moodle questions by topic](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-moodle-by-topic.xml) · [Picture sheets and answer key](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf)

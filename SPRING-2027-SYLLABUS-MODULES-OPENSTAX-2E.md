@@ -110,6 +110,12 @@ Stand in anatomical position with your palms facing forward. Which bone lies far
   - Midsagittal landmarks: corpus callosum arches above the septum pellucidum and fornix; pineal gland sits posterior to the thalamus above the corpora quadrigemina.
   - Spinal cord gray matter: dorsal (posterior) horn receives sensory input; ventral (anterior) horn sends somatic motor output.
 
+## A&P II opening lab · Why does sweating change urine volume?
+
+> Read [page 4 of One Drop](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-student.pdf#page=4). Name the structure that makes ADH, the one that releases it and the site in the kidney where it changes water movement. If you want another view, find one structure in the [3D endocrine round](https://humanome.co/?quiz=endocrine&utm_source=syllabus&utm_medium=lab&utm_campaign=one-drop-2027&utm_content=hormones). Bring your explanation to lab.
+
+The 3D round is optional. The first round is free. Reuse pages 1 and 2 for the heart and lungs, then 3 and 4 for the connection between filtration and water balance. [Get the instructor key and scored course files](one-drop/).
+
 ## Endocrine Glands & Blood Smear Hematology 3D Lab Module
 - **Course & Pacing:** A&P II · Practical 1 (Weeks 1 to 3) · OpenStax A&P 2e Ch. 17 & 18
 - **Audience:** A&P II, Nursing BSN/ABSN, TEAS 7, HESI A2, MCAT

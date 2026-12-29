@@ -4,6 +4,10 @@ Open-licensed (**CC BY-SA 4.0**) January 2027 study-stack guide uniting **Anki**
 
 Interactive web builder: **[humanome.co/anatomy-study-stack](https://humanome.co/anatomy-study-stack?utm_source=github&utm_medium=readme&utm_campaign=spring-2027-study-stack)**
 
+## A&P II · Follow a red blood cell
+
+[Try One Drop offline](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-open.zip) or [print the stations](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-student.pdf). Unzip the activity and open `index.html`. At the kidney, explain why a water molecule can take a path that a healthy red cell cannot. Then [find the urinary organs in 3D](https://humanome.co/?quiz=urinary-system&utm_source=study-stack&utm_medium=lab&utm_campaign=one-drop-2027&utm_content=kidney). The first 3D round is free.
+
 ## Practice without connecting an account to Humanome
 
 [Open five sets of four questions](lab-pairs/anatomy-lab-notes.md). For NotebookLM, [download these notes](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/anatomy-lab-notes.md) and add them as a source. For Claude with custom skills, [read the skill](skills/humanome-anatomy-lab/SKILL.md) and [download the ZIP](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/humanome-anatomy-lab.zip) for upload in Skills. Here is a prompt for the heart and lung sets.

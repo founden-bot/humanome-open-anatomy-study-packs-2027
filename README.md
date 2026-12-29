@@ -4,6 +4,8 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
+**[One Drop · A&P II circulation lab](one-drop/)** · Trace a runner’s red blood cell and the signal that conserves water. [Student sheets](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-student.pdf), [offline game](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-open.zip) and [course imports](one-drop/#choose-a-course-format).
+
 **[Five short anatomy labs](lab-pairs/)** · [Print the picture sheets with answers](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf) or open the 3D rounds. Includes two timed video challenges, course quizzes for import, study notes for NotebookLM and a Claude skill.
 
 **For Claude users** · Download [the two text files as a ZIP](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/humanome-anatomy-lab.zip) and upload in Skills. Ask “Quiz me on blood flow through the heart. Wait for my answer each time.” Read the [instructions](skills/humanome-anatomy-lab/SKILL.md) and [answer key](skills/humanome-anatomy-lab/references/stations.md) first if you like. For agents that support the skills CLI, run `npx skills add founden-bot/humanome-open-anatomy-study-packs-2027 --skill humanome-anatomy-lab`.
