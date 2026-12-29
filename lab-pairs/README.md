@@ -4,9 +4,17 @@
 
 [Print the five picture sheets and answer key](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf). In pairs, give the name, point to a feature that proves it, then switch. Count one point for each numbered answer. Mark anything you guessed even when you got it right. Revisit those on a rotating model.
 
+## Practice together
+
+- **Two partners** · [Pause the two videos and check your answers](https://www.goconqr.com/note/41188373/radius-or-ulna-two-anatomy-lab-videos-on-elbow-flexion-and-supination). One person points to the bone at the wrist. The other traces the muscle to its attachment on that bone.
+- **Small group** · [Take turns with 20 flashcards](https://www.flashcardmachine.com/flashcards/?topic_id=3896154). Say what you see before you flip the card. Let your partner explain how to rule out the closest alternative.
+- **Whole class** · [Play the 25-question review game](https://jeopardylabs.com/play/ap-lab-practical-review-bones-muscles-nerves-and-blood-flow-by-humanome). Pick teams, choose a topic and start with the 100-point clue. Ask the other team to explain a missed answer before moving on.
+- **Heart lab** · [Put a blood cell’s 13 stops in order](https://learningapps.org/59616994). Before checking, mark where the cell gains oxygen and name the next chamber it reaches.
+- **After class** · [Draw the route through the heart from memory](https://knowt.com/note/67213f22-f144-44ff-a57d-a2ec16c357c6). Check your drawing against the five answers.
+
 ## Pick a 3D round
 
-Each round starts free. A subscription is optional for longer practice. You can finish all 20 questions in this packet without an account.
+Each round starts free. On the score screen, pick one structure you missed and ask your partner to find it from another angle. For longer practice, open the offer on that screen to see monthly and yearly Pro plans. You can finish all 20 questions in this packet without an account.
 
 - [A&P I · Bones](https://humanome.co/?quiz=bones-lab-practical&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=bones)
 - [A&P I · Muscles](https://humanome.co/?quiz=muscles-lab-practical&utm_source=github&utm_medium=study-guide&utm_campaign=lab-pairs-2027&utm_content=muscles)
