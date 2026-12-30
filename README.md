@@ -4,6 +4,8 @@ Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashc
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
 
+**[BTEC anatomy revision](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.13-btec-anatomy)** · Choose your UK paper code for Sport, Health and Social Care or Medical Science. [Student sheets](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.13-btec-anatomy/BTEC-anatomy-questions.pdf) and [answer keys](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.13-btec-anatomy/BTEC-anatomy-answers.pdf) cover five units. Scan a sheet to practise on the 3D body.
+
 **[One Drop · A&P II circulation lab](one-drop/)** · Trace a runner’s red blood cell and the signal that conserves water. [Student sheets](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-student.pdf), [offline game](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.12-one-drop/one-drop-open.zip) and [course imports](one-drop/#choose-a-course-format).
 
 **[Five short anatomy labs](lab-pairs/)** · [Print the picture sheets with answers](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/download/v2027.11-lab-pairs/Humanome-five-labs.pdf) or open the 3D rounds. Includes two timed video challenges, course quizzes for import, study notes for NotebookLM and a Claude skill.
