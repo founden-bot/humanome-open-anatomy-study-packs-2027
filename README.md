@@ -227,3 +227,9 @@ Import directly into Anki Desktop, AnkiMobile, or AnkiDroid with one click (ever
   - GitHub direct download: [Humanome-2027-Europe-LatAm-3D-Anatomy-Anki-Deck.apkg](decks/Humanome-2027-Europe-LatAm-3D-Anatomy-Anki-Deck.apkg)
   - Zenodo DOI `10.5281/zenodo.25664946`: https://zenodo.org/records/25664946
   - Internet Archive mirror: https://archive.org/details/humanome-2027-europe-latam-native-3d-anatomy-exam-decks
+
+## Spring 2027 AP Biology, Pre-Med & MCAT + Approved Odyssey ESA (UT, LA, MO)
+
+- **AP Biology, Pre-Med & MCAT 3D Organ Systems Pack (30-card TSV + Study Guide):** [ap-biology-mcat-spring-2027.md](./ap-biology-mcat-spring-2027.md) | [ap-biology-mcat-spring-2027-cards.tsv](./ap-biology-mcat-spring-2027-cards.tsv) | [Knowt Public Deck](https://knowt.com/flashcards/ae8e3f65-518f-4782-b14d-94f96e5b707a) | [Internet Archive Mirror](https://archive.org/details/humanome-spring-2027-ap-biology-mcat-premed-3d-anatomy-pack)
+- **Interactive 3D Practice Hubs:** [MCAT Organ Systems](https://humanome.co/mcat-anatomy) | [Pre-Med Hub](https://humanome.co/pre-med) | [AP Biology Body Systems](https://humanome.co/biology) | [Humanome Pro](https://humanome.co/pro)
+- **Approved Odyssey ESA Homeschool Curriculum (Utah Fits All, Louisiana GATOR, Missouri MOScholars):** [humanome.co/homeschool-esa](https://humanome.co/homeschool-esa) (search "Anatomy and Physiology with Lab" $89 or "Humanome Pro" $59.90/yr in Odyssey Parent Portal)
