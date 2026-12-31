@@ -233,3 +233,14 @@ Import directly into Anki Desktop, AnkiMobile, or AnkiDroid with one click (ever
 - **AP Biology, Pre-Med & MCAT 3D Organ Systems Pack (30-card TSV + Study Guide):** [ap-biology-mcat-spring-2027.md](./ap-biology-mcat-spring-2027.md) | [ap-biology-mcat-spring-2027-cards.tsv](./ap-biology-mcat-spring-2027-cards.tsv) | [Knowt Public Deck](https://knowt.com/flashcards/ae8e3f65-518f-4782-b14d-94f96e5b707a) | [Internet Archive Mirror](https://archive.org/details/humanome-spring-2027-ap-biology-mcat-premed-3d-anatomy-pack) | [Zenodo DOI 10.5281/zenodo.25789440](https://zenodo.org/records/25789440)
 - **Interactive 3D Practice Hubs:** [MCAT Organ Systems](https://humanome.co/mcat-anatomy) | [Pre-Med Hub](https://humanome.co/pre-med) | [AP Biology Body Systems](https://humanome.co/biology) | [Humanome Pro](https://humanome.co/pro)
 - **Approved Odyssey ESA Homeschool Curriculum (Utah Fits All, Louisiana GATOR, Missouri MOScholars):** [humanome.co/homeschool-esa](https://humanome.co/homeschool-esa) (search "Anatomy and Physiology with Lab" $89 or "Humanome Pro" $59.90/yr in Odyssey Parent Portal)
+## Spring 2027 Printable Student Exam & Lab Practical Bundles (PDF)
+
+Students preparing for Spring 2027 College A&P I, A&P II, ATI TEAS 7, and Elsevier HESI A2 can grab complete offline printable PDF bundles (ready for iPad GoodNotes/Notability, laptop, or print) alongside free 3D practice accounts:
+
+- **Complete A&P I & II Spring 2027 Exam & Lab Practical Bundle (354 pages, 2 PDFs, 490 explained questions, 410 flashcards, 86 labeled & blank 3D lab diagrams):**
+  - Direct on Humanome: [humanome.co/final-exam-packs](https://humanome.co/final-exam-packs)
+  - Gumroad ($12.99 one-time): [humanome.gumroad.com/l/spring-2027-ap-complete-bundle](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle)
+- **TEAS 7 & HESI A2 Anatomy & Physiology Study Pack (326 pages, 2 PDFs, 785 explained questions, 721 flashcards, 26 body-system tests):**
+  - Direct on Humanome: [humanome.co/final-exam-packs](https://humanome.co/final-exam-packs)
+  - Gumroad ($9.99 one-time): [humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
+- **Free 3D Anatomy Account (save missed lab pins, diagrams & weak-spot review free):** [humanome.co/login](https://humanome.co/login)
