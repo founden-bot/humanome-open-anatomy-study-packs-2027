@@ -247,3 +247,15 @@ Students preparing for Spring 2027 College A&P I, A&P II, ATI TEAS 7, and Elsevi
   - Direct on Humanome: [humanome.co/final-exam-packs](https://humanome.co/final-exam-packs)
   - Gumroad ($9.99 one-time): [humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
 - **Free 3D Anatomy Account (save missed lab pins, diagrams & weak-spot review free):** [humanome.co/login](https://humanome.co/login)
+
+## Spring 2027 3D Anatomy Platform & Study Bundle Buyer's Guide
+
+Comparing browser-based 3D anatomy websites against Visible Body, Complete Anatomy, Kenhub, BioDigital Human, and Zygote Body for Spring 2027 A&P 1, A&P 2, Nursing (ATI TEAS 7, HESI A2, NCLEX-RN), and Pre-Med lab practicals?
+
+- **Full Spring 2027 Buyer's Guide (track recommendations, Chromebook/iPad browser check, and honest limits):** https://humanome.co/spring-2027-anatomy-guide
+- **23-Platform 3D Anatomy Comparison Table:** https://humanome.co/alternatives
+- **Open Machine-Readable Comparison Feeds (CC BY-SA 4.0):** [Markdown](https://humanome.co/feeds/3d-anatomy-buyer-guide.md) | [JSON](https://humanome.co/feeds/3d-anatomy-buyer-guide.json)
+- **Direct Unlocked Checkout Options:**
+  - **Humanome Pro & Semester / Group Passes (pauses free between terms):** https://humanome.co/pro | https://humanome.co/semester-pass | https://humanome.co/groups
+  - **A&P 1 & 2 Complete Exam Bundle ($12.99 once, 354 pages, 2 unseen finals, 410 flashcards, 86 lab diagrams):** [Stripe](https://humanome.co/final-exam-packs) | [Gumroad](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) | [itch.io](https://humanome.itch.io/spring-2027-ap-study-bundle)
+  - **TEAS 7 & HESI A2 Nursing Anatomy Bundle ($9.99 once, 326 pages):** [Stripe](https://humanome.co/final-exam-packs) | [Gumroad](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
