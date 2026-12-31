@@ -240,6 +240,7 @@ Students preparing for Spring 2027 College A&P I, A&P II, ATI TEAS 7, and Elsevi
 - **Complete A&P I & II Spring 2027 Exam & Lab Practical Bundle (354 pages, 2 PDFs, 490 explained questions, 410 flashcards, 86 labeled & blank 3D lab diagrams):**
   - Direct on Humanome: [humanome.co/final-exam-packs](https://humanome.co/final-exam-packs)
   - Gumroad ($12.99 one-time): [humanome.gumroad.com/l/spring-2027-ap-complete-bundle](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle)
+  - itch.io ($12.99 one-time): [humanome.itch.io/spring-2027-ap-study-bundle](https://humanome.itch.io/spring-2027-ap-study-bundle)
 - **TEAS 7 & HESI A2 Anatomy & Physiology Study Pack (326 pages, 2 PDFs, 785 explained questions, 721 flashcards, 26 body-system tests):**
   - Direct on Humanome: [humanome.co/final-exam-packs](https://humanome.co/final-exam-packs)
   - Gumroad ($9.99 one-time): [humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
