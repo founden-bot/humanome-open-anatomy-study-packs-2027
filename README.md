@@ -1,5 +1,12 @@
 # Humanome Open Anatomy & Physiology Study Packs (Spring 2027 Edition)
 
+
+## Visual 3D Study Walkthroughs (Spring 2027)
+
+- **48-Second Spring 2027 A&P & Nursing 3D Lab Practical Walkthrough + Timed Practice Videos:** [Watch on Humanome](https://humanome.co/anatomy-practice-test-videos) — see how to rotate 2,585 named structures, map your syllabus at [humanome.co/spring-2027](https://humanome.co/spring-2027), drill 12 cranial nerves & 171 muscles, and practice real microscope histology slides free in any browser.
+- **48-Second 3D Clinical Organs & Rigged Anatomy Models Walkthrough ($29/$59 Packs):** [Watch & Inspect Free in 3D](https://humanome.co/anatomy-models/3d-pack) — preview all 12 named clinical organs & joints (437 parts, GLB/OBJ + 36 PNG plates, [$29 on Gumroad](https://humanome.gumroad.com/l/3d-organs-joints-pack) / [itch.io](https://humanome.itch.io/3d-organs-joints-pack)) and the [$59 Complete 5-Pack 3D Bundle](https://humanome.gumroad.com/l/complete-3d-anatomy-bundle).
+- **Direct Spring 2027 Passes:** [Semester & Full-Year Pro](https://humanome.co/semester-pass) | [Printable PDF Exam Packs](https://humanome.co/final-exam-packs) | [Instructor Class Licenses & LMS Embeds](https://humanome.co/for-instructors)
+
 ## New for Spring 2027 Week 1 (January 2027)
 
 - **8-Slide Visual Survival Guide (PDF):** [Humanome-Spring-2027-AP-Nursing-3D-Lab-Practical-Guide.pdf](./Humanome-Spring-2027-AP-Nursing-3D-Lab-Practical-Guide.pdf) (also viewable online on [Speaker Deck](https://speakerdeck.com/humanomeatlas/humanome-spring-2027-ap-nursing-3d-lab-practical-guide)) covering all 12 OpenStax A&P 2e aligned 3D lab modules, 12 cranial nerves with foramina & bedside tests, 206 bones, high-yield muscles OIA, clinical localization Q&As, and zero-login Canvas/Blackboard/Moodle embeds.
