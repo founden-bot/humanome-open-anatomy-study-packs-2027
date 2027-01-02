@@ -1,0 +1,55 @@
+group_id,group_title,division,name,count,location,modelStructure,quizUrl
+cranium,The cranium,Axial skeleton,Frontal bone,1,The forehead and the roofs of the eye sockets,Frontal bone,https://humanome.co/quiz/bones-lab-practical
+cranium,The cranium,Axial skeleton,Parietal bones,2,The top and the upper sides of the skull,Parietal bone,https://humanome.co/quiz/bones-lab-practical
+cranium,The cranium,Axial skeleton,Temporal bones,2,The sides of the skull around the ears,Temporal bone,https://humanome.co/quiz/bones-lab-practical
+cranium,The cranium,Axial skeleton,Occipital bone,1,"The back and the base of the skull, around the foramen magnum",Occipital bone,https://humanome.co/quiz/bones-lab-practical
+cranium,The cranium,Axial skeleton,Sphenoid bone,1,"The middle of the skull base, behind the eyes",Sphenoid bone,https://humanome.co/quiz/bones-lab-practical
+cranium,The cranium,Axial skeleton,Ethmoid bone,1,"Between the eye sockets, the roof of the nasal cavity",Ethmoid bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Nasal bones,2,The bridge of the nose,Nasal bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Maxillae,2,"The upper jaw, holding the upper teeth",Maxilla,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Zygomatic bones,2,The cheekbones,Zygomatic bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Mandible,1,"The lower jaw, the only skull bone with a freely movable joint",Mandible,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Palatine bones,2,The back of the hard palate,Palatine bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Lacrimal bones,2,The inner wall of each eye socket,Lacrimal bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Inferior nasal conchae,2,The side walls of the nasal cavity,Inferior nasal concha bone,https://humanome.co/quiz/bones-lab-practical
+face,The bones of the face,Axial skeleton,Vomer,1,The lower part of the nasal septum,Vomer,https://humanome.co/quiz/bones-lab-practical
+ossicles-hyoid,The ear ossicles and the hyoid,Axial skeleton,Malleus,2,"The middle ear, attached to the eardrum",Malleus,https://humanome.co/quiz/bones-lab-practical
+ossicles-hyoid,The ear ossicles and the hyoid,Axial skeleton,Incus,2,"The middle ear, between the malleus and the stapes",Incus,https://humanome.co/quiz/bones-lab-practical
+ossicles-hyoid,The ear ossicles and the hyoid,Axial skeleton,Stapes,2,"The middle ear, at the oval window: the smallest bone",Stapes,https://humanome.co/quiz/bones-lab-practical
+ossicles-hyoid,The ear ossicles and the hyoid,Axial skeleton,Hyoid bone,1,"The front of the neck, above the larynx, touching no other bone",Hyoid bone,https://humanome.co/quiz/bones-lab-practical
+vertebral-column,The vertebral column,Axial skeleton,Cervical vertebrae,7,"The neck (C1, the atlas, to C7)",Vertebra C4,https://humanome.co/quiz/cervical-vertebrae
+vertebral-column,The vertebral column,Axial skeleton,Thoracic vertebrae,12,"The upper back, one for each pair of ribs (T1 to T12)",Vertebra T6,https://humanome.co/quiz/spine
+vertebral-column,The vertebral column,Axial skeleton,Lumbar vertebrae,5,The lower back (L1 to L5),Vertebra L3,https://humanome.co/quiz/spine
+vertebral-column,The vertebral column,Axial skeleton,Sacrum,1,Five fused vertebrae at the back of the pelvis,Sacrum,https://humanome.co/quiz/bones-lab-practical
+vertebral-column,The vertebral column,Axial skeleton,Coccyx,1,"The tailbone, three to five small fused vertebrae",Coccyx,https://humanome.co/quiz/bones-lab-practical
+thoracic-cage,The thoracic cage,Axial skeleton,Sternum,1,"The breastbone, at the front of the chest",Sternum,https://humanome.co/quiz/bones-lab-practical
+thoracic-cage,The thoracic cage,Axial skeleton,Ribs,24,Twelve pairs around the chest: 7 true and 5 false on each side (the last 2 false ribs float),Sixth rib,https://humanome.co/quiz/thorax-bones
+pectoral-girdle,The pectoral (shoulder) girdle,Appendicular skeleton,Clavicles,2,The collarbones,Clavicle,https://humanome.co/quiz/bones-lab-practical
+pectoral-girdle,The pectoral (shoulder) girdle,Appendicular skeleton,Scapulae,2,The shoulder blades,Scapula,https://humanome.co/quiz/bones-lab-practical
+upper-limbs,The upper limbs,Appendicular skeleton,Humerus,2,The upper arm,Humerus,https://humanome.co/quiz/bones-lab-practical
+upper-limbs,The upper limbs,Appendicular skeleton,Radius,2,"The forearm, on the thumb side",Radius,https://humanome.co/quiz/bones-lab-practical
+upper-limbs,The upper limbs,Appendicular skeleton,Ulna,2,"The forearm, on the little finger side",Ulna,https://humanome.co/quiz/bones-lab-practical
+upper-limbs,The upper limbs,Appendicular skeleton,Scaphoid,2,"The wrist, first row, below the thumb",Scaphoid bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Lunate,2,"The wrist, first row, in the middle",Lunate bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Triquetrum,2,"The wrist, first row, toward the little finger",Triquetrum bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Pisiform,2,"The wrist, on the palm side of the triquetrum",Pisiform bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Trapezium,2,"The wrist, second row, at the base of the thumb",Trapezium bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Trapezoid,2,"The wrist, second row, at the base of the index finger",Trapezoid bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Capitate,2,"The wrist, second row: the largest carpal",Capitate bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Hamate,2,"The wrist, second row, on the little finger side, with a hook that juts into the palm",Hamate bone,https://humanome.co/quiz/carpal-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Metacarpals,10,"The palm, five in each hand",Third metacarpal bone,https://humanome.co/quiz/hand-bones
+upper-limbs,The upper limbs,Appendicular skeleton,Phalanges of the hand,28,"The fingers: three in each finger, two in each thumb",Proximal phalanx of third finger of hand,https://humanome.co/quiz/hand-bones
+pelvic-girdle,The pelvic girdle,Appendicular skeleton,Hip bones (os coxae),2,"The pelvis; each is the ilium, ischium and pubis fused",Hip bone,https://humanome.co/quiz/bones-lab-practical
+lower-limbs,The lower limbs,Appendicular skeleton,Femur,2,The thigh: the longest and strongest bone,Femur,https://humanome.co/quiz/bones-lab-practical
+lower-limbs,The lower limbs,Appendicular skeleton,Patella,2,The kneecap,Patella,https://humanome.co/quiz/bones-lab-practical
+lower-limbs,The lower limbs,Appendicular skeleton,Tibia,2,"The shin, on the big toe side, bearing the weight",Tibia,https://humanome.co/quiz/bones-lab-practical
+lower-limbs,The lower limbs,Appendicular skeleton,Fibula,2,"The leg, on the little toe side",Fibula,https://humanome.co/quiz/bones-lab-practical
+lower-limbs,The lower limbs,Appendicular skeleton,Talus,2,"The ankle, between the leg bones and the heel",Talus,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Calcaneus,2,The heel: the largest tarsal,Calcaneus,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Navicular,2,"The inner side of the foot, in front of the talus",Navicular bone,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Cuboid,2,"The outer side of the foot, in front of the calcaneus",Cuboid bone,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Medial cuneiform,2,"The foot, behind the first metatarsal",Medial cuneiform bone,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Intermediate cuneiform,2,"The foot, behind the second metatarsal",Intermediate cuneiform bone,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Lateral cuneiform,2,"The foot, behind the third metatarsal",Lateral cuneiform bone,https://humanome.co/quiz/tarsal-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Metatarsals,10,"The middle of the foot, five in each",First metatarsal bone,https://humanome.co/quiz/foot-bones
+lower-limbs,The lower limbs,Appendicular skeleton,Phalanges of the foot,28,"The toes: three in each toe, two in each big toe",Proximal phalanx of first finger of foot,https://humanome.co/quiz/foot-bones
