@@ -1,5 +1,14 @@
 # Humanome Open Anatomy & Physiology Study Packs (Spring 2027 Edition)
 
+## New for Spring 2027 Week 1 (January 2027)
+
+- **8-Slide Visual Survival Guide (PDF):** [Humanome-Spring-2027-AP-Nursing-3D-Lab-Practical-Guide.pdf](./Humanome-Spring-2027-AP-Nursing-3D-Lab-Practical-Guide.pdf) (also viewable online on [Speaker Deck](https://speakerdeck.com/humanomeatlas/humanome-spring-2027-ap-nursing-3d-lab-practical-guide)) covering all 12 OpenStax A&P 2e aligned 3D lab modules, 12 cranial nerves with foramina & bedside tests, 206 bones, high-yield muscles OIA, clinical localization Q&As, and zero-login Canvas/Blackboard/Moodle embeds.
+- **183-Card Flashcard Import TSV (Anki / Brainscape / Quizlet):** [spring-2027-flashcards-183-cards-oia-cranial-nerves.tsv](./spring-2027-flashcards-183-cards-oia-cranial-nerves.tsv) (all 12 cranial nerves + 171 skeletal muscles OIA with direct interactive 3D quiz links).
+- **Direct Interactive 3D Lab Practicals & Pro Checkout:** [Free 3D Body Atlas](https://humanome.co) | [Spring 2027 Syllabus Mapper](https://humanome.co/spring-2027) | [Semester Pass & Pro](https://humanome.co/semester-pass) | [Zero-Login Instructor Embeds](https://humanome.co/for-instructors)
+- **Offline Printable Exam Packs & Rigged 3D Anatomy Models:** [Spring 2027 A&P 1 & 2 Bundle ($12.99) on Gumroad](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) & [itch.io](https://humanome.itch.io/spring-2027-ap-study-bundle) | [Complete 5-Pack 3D Anatomy Bundle ($59) on Gumroad](https://humanome.gumroad.com/l/complete-3d-anatomy-bundle)
+- **AI Discovery & MCP Server (Claude, Perplexity, Cursor, Windsurf):** [AI Catalog](https://humanome.co/.well-known/ai-catalog.json) | [MCP Server Card](https://humanome.co/.well-known/mcp/server-card.json) | Remote Streamable HTTP endpoint `https://humanome.co/mcp`
+
+
 Open-licensed (**CC BY-SA 4.0**) structured datasets, Anki-importable TSV flashcard decks, CSV tables, JSON schemas, and Markdown review sheets covering **57 high-yield topics** for College Anatomy & Physiology I & II, Pre-Nursing (TEAS 7, HESI A2), Next-Gen NCLEX-RN, MCAT Biology/Organ Systems, PA/DPT Orthopedic Practicals, and USMLE Step 1.
 
 Published by **[Humanome](https://humanome.co)** (interactive 3D human anatomy explorer, lab practical quizzes, and printable worksheets).
