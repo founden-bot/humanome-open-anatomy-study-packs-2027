@@ -259,3 +259,10 @@ Comparing browser-based 3D anatomy websites against Visible Body, Complete Anato
   - **Humanome Pro & Semester / Group Passes (pauses free between terms):** https://humanome.co/pro | https://humanome.co/semester-pass | https://humanome.co/groups
   - **A&P 1 & 2 Complete Exam Bundle ($12.99 once, 354 pages, 2 unseen finals, 410 flashcards, 86 lab diagrams):** [Stripe](https://humanome.co/final-exam-packs) | [Gumroad](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) | [itch.io](https://humanome.itch.io/spring-2027-ap-study-bundle)
   - **TEAS 7 & HESI A2 Nursing Anatomy Bundle ($9.99 once, 326 pages):** [Stripe](https://humanome.co/final-exam-packs) | [Gumroad](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
+
+## Open 2027 CSV Datasets & 3D Creator/Student Bundles (CC BY-SA 4.0)
+
+- **Open CSV Tables (`open-datasets-2027/`):** 171 human muscles O/I/A (`human_muscles_171_oia.csv`), 54 skeletal bone groups (`human_skeleton_bones.csv`), 12 cranial nerves (`cranial_nerves_12.csv`), 12 Spring 2027 A&P lab practical modules (`spring_2027_ap_lab_practical_modules.csv`), 36 clinical licensing anatomy Q&As (`clinical_localization_anatomy_36.csv`), 10 viscerosomatic autonomic rows (`viscerosomatic_autonomic_map.csv`), and 14 3D clinical organ/joint & rigged figure specs (`3d_clinical_organs_and_rigged_models.csv`).
+- **AI Agent & MCP Discovery:** `https://humanome.co/.well-known/ai-catalog.json` | `https://humanome.co/.well-known/mcp/server-card.json` | `https://humanome.co/mcp` (29 free read-only tools)
+- **Complete 5-Pack 3D Anatomy Bundle ($59, save $68 off $127 separate):** [Gumroad](https://humanome.gumroad.com/l/complete-3d-anatomy-bundle) | [itch.io Bundle](https://itch.io/s/255698/complete-3d-anatomy-creator-educator-bundle-5-packs) | [Preview all 12 3D Organs & Joints Free](https://humanome.co/anatomy-models/3d-pack)
+- **Spring 2027 Anatomy & Nursing Exam Bundle ($14.99 on itch.io, A&P 1 & 2 + TEAS 7 + HESI A2):** [itch.io Bundle](https://itch.io/s/255699/spring-2027-anatomy-nursing-exam-bundle-ap-teas-hesi) | [Spring 2027 Buyer Guide](https://humanome.co/spring-2027-anatomy-guide)
